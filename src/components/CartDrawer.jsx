@@ -63,7 +63,7 @@ export function CartDrawer({ open, onClose, items, onRemove, onClear }) {
                     <div>
                       <p style={{ fontSize: '16px', lineHeight: 1.2 }}>{item.name}</p>
                       <p style={{ fontSize: '14px', color: '#7a7a78', marginTop: '4px' }}>
-                        Qty {item.qty} · {Number(item.price).toFixed(2).replace('.', ',')} €
+                        Qty {item.qty} · ${Number(item.price).toFixed(2)}
                       </p>
                     </div>
                   </div>
@@ -91,7 +91,7 @@ export function CartDrawer({ open, onClose, items, onRemove, onClear }) {
               }}
             >
               <span>Total</span>
-              <span>{total.toFixed(2).replace('.', ',')} €</span>
+              <span>${total.toFixed(2)}</span>
             </div>
             <button
               type="button"

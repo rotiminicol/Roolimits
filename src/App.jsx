@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react';
-import { AwwwardsRibbon } from './components/SvgAssets';
 import { CartDrawer } from './components/CartDrawer';
 import { HomePage } from './pages/HomePage';
 import { WorkPage } from './pages/WorkPage';
@@ -10,6 +9,7 @@ import { PlaygroundEventsPage } from './pages/PlaygroundEventsPage';
 import { StorePage, StoreProductPage } from './pages/StorePage';
 import { BlogPage, BlogPostPage } from './pages/BlogPage';
 import { ContactPage } from './pages/ContactPage';
+import { AdminPage } from './pages/AdminPage';
 import {
   MergeMagPage,
   ProjectDetailPage,
@@ -189,6 +189,9 @@ export default function App() {
         />
       );
     }
+    if (path === '/admin') {
+      return <AdminPage navigate={navigate} />;
+    }
     if (path === '/merge-mag') {
       return (
         <MergeMagPage
@@ -209,7 +212,6 @@ export default function App() {
 
   return (
     <>
-      <AwwwardsRibbon />
       {renderPage()}
       <CartDrawer
         open={cartOpen}

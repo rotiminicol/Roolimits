@@ -4,6 +4,7 @@ import {
   EVENTS_PERKS,
   EVENTS_STYLES,
   EVENTS_VALUES,
+  PAGE_TEXT,
 } from '../data/siteData';
 import { StickyHeader } from '../components/StickyHeader';
 import {
@@ -16,6 +17,7 @@ import {
 import { Footer } from '../components/Footer';
 
 export function PlaygroundEventsPage({ navigate, cartCount, onOpenCart }) {
+  const M = PAGE_TEXT.manUnited;
   const scrollToGuide = () => {
     const el = document.getElementById('events-guide-form');
     if (el) el.scrollIntoView({ behavior: 'smooth' });
@@ -33,42 +35,39 @@ export function PlaygroundEventsPage({ navigate, cartCount, onOpenCart }) {
       {/* 1. Collage Hero */}
       <PlaygroundCollageHero
         media={EVENTS_HERO_MEDIA}
-        eyebrow="Events"
-        title="Host Your Next Big Thing"
-        subtitleLines={[
-          'Stop hosting in boring boxes.',
-          'A living studio ready to be inhabited by your next project.',
-        ]}
-        ctaLabel="Claim Your Space"
+        eyebrow={M.hero.eyebrow}
+        title={M.hero.title}
+        subtitleLines={M.hero.subtitleLines}
+        ctaLabel={M.hero.ctaLabel}
         onCtaClick={scrollToGuide}
       />
 
       {/* 2. Editorial Intro */}
       <PlaygroundEditorialIntro
-        eyebrow="This is where Studio Merge opens its doors to the outside world."
-        lines={[
-          'We’re not another void space rental for events... we provide a creative ecosystem for collision. Whether you are launching a brand, recording a podcast, or hosting a masterclass, our Playground adapts to your vision.',
-          "If you want soul, history, and a curated vibe, you're in the right place.",
-        ]}
+        eyebrow={M.editorial.eyebrow}
+        lines={M.editorial.lines}
       />
 
       {/* 3. Three Hairline-Divided Value Rows + Inline Guide Form */}
       <PlaygroundValueRows
-        kicker="Some things you’ll only find here..."
+        kicker={M.valuesKicker}
         rows={EVENTS_VALUES}
         footerSlot={
           <div className="ev-inline-guide-wrap">
-            <EventsGuideInlineForm buttonLabel="Download the Guide" />
+            <EventsGuideInlineForm buttonLabel="Get Updates" />
           </div>
         }
       />
 
-      {/* 4. Choose your style / TAILORED TAKEOVERS */}
+      {/* 4. Choose your style / THE FILM */}
       <section className="ev-styles-section">
         <p className="ev-styles-kicker">
-          Choose
-          <br />
-          your style
+          {M.stylesKickerLines.map((line, i) => (
+            <React.Fragment key={line}>
+              {i > 0 && <br />}
+              {line}
+            </React.Fragment>
+          ))}
         </p>
 
         <div className="ev-styles-grid">
@@ -81,7 +80,7 @@ export function PlaygroundEventsPage({ navigate, cartCount, onOpenCart }) {
               {style.hasCta && (
                 <div className="ev-style-col__cta">
                   <button type="button" className="btn-solid" onClick={scrollToGuide}>
-                    This Is For Me
+                    {M.styleCta}
                   </button>
                 </div>
               )}
@@ -92,33 +91,39 @@ export function PlaygroundEventsPage({ navigate, cartCount, onOpenCart }) {
 
       {/* 5. A Cherry on Top / THE PERKS */}
       <PlaygroundPerksGallery
-        kickerLines={['A Cherry', 'on Top']}
-        title="THE PERKS"
+        kickerLines={M.perksKickerLines}
+        title={M.perksTitle}
         perks={EVENTS_PERKS}
       />
 
       {/* 6. Center Blueprint CTA Banner */}
       <section className="pg-center-banner">
-        <h4 className="pg-center-banner__eyebrow">Let’s start planning</h4>
+        <h4 className="pg-center-banner__eyebrow">{M.banner.eyebrow}</h4>
         <h1 className="pg-center-banner__title ev-blueprint-title">
-          DOWNLOAD
-          <br />
-          THE BLUEPRINT
+          {M.banner.titleLines.map((line, i) => (
+            <React.Fragment key={line}>
+              {i > 0 && <br />}
+              {line}
+            </React.Fragment>
+          ))}
         </h1>
         <h6 className="pg-center-banner__sub">
-          Get the full Takeover Guide with all the
-          <br />
-          technical specs, and pricing
+          {M.banner.subLines.map((line, i) => (
+            <React.Fragment key={line}>
+              {i > 0 && <br />}
+              {line}
+            </React.Fragment>
+          ))}
         </h6>
         <button type="button" className="btn-solid" onClick={scrollToGuide}>
-          Get the Guide
+          {M.banner.cta}
         </button>
       </section>
 
       {/* 7. Bottom "Get Your Guide" Form */}
       <section id="events-guide-form" className="ev-bottom-form-section">
-        <h4 className="pg-form-heading">Get Your Guide</h4>
-        <EventsGuideInlineForm buttonLabel="Download the Guide" fullWidthLayout />
+        <h4 className="pg-form-heading">{M.formHeading}</h4>
+        <EventsGuideInlineForm buttonLabel="Get Updates" fullWidthLayout />
       </section>
 
       <Footer />

@@ -7,6 +7,7 @@ import {
   ABOUT_STUDIO_GALLERY,
   ABOUT_TEAM,
   CULTURE_PHOTOS,
+  PAGE_TEXT,
 } from '../data/siteData';
 import { StickyHeader } from '../components/StickyHeader';
 import { TestimonialsSection } from '../components/TestimonialsSection';
@@ -66,6 +67,7 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
   const allEthosLines = ABOUT_ETHOS_PARAGRAPHS.flat();
   const activeMember = ABOUT_TEAM.find((m) => m.id === activeCrewId) || null;
   const [bwEstrada, bwConfellows, bwNortada, bwProactive] = ABOUT_BRANDWORLDS;
+  const A = PAGE_TEXT.about;
 
   return (
     <div className="about-page">
@@ -73,7 +75,7 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
       <section className="about-hero-section">
         <img
           src={ABOUT_HERO_IMAGE}
-          alt="Studio Merge team portrait"
+          alt="Roolimits team portrait"
           className="about-hero-bg"
         />
 
@@ -91,15 +93,16 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
         <div className="about-hero-content">
           <div className="about-hero-title-wrap">
             <span className="about-hero-eyebrow">
-              Meet the
-              <br />
-              team
+              {A.heroEyebrowLines.map((line, i) => (
+                <React.Fragment key={line}>
+                  {i > 0 && <br />}
+                  {line}
+                </React.Fragment>
+              ))}
             </span>
-            <h1 className="about-hero-title">THIS IS THE CREW</h1>
+            <h1 className="about-hero-title">{A.heroTitle}</h1>
           </div>
-          <h5 className="about-hero-subtitle">
-            Real people obsessed with creating. No buzzwords, no egos, just collaboration.
-          </h5>
+          <h5 className="about-hero-subtitle">{A.heroSubtitle}</h5>
         </div>
       </section>
 
@@ -113,7 +116,7 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
 
       {/* 3. Studio Ethos ("About") with line-by-line scroll-driven reveal */}
       <section ref={ethosRef} className="about-ethos-section">
-        <div className="about-ethos-label">About</div>
+        <div className="about-ethos-label">{A.ethosLabel}</div>
 
         <div className="about-ethos-copy about-ethos-copy--desktop">
           {ABOUT_ETHOS_PARAGRAPHS.map((paragraph, pIdx) => {
@@ -148,17 +151,9 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
         </div>
 
         <div className="about-ethos-copy--mobile">
-          <p>
-            We are Studio Merge. Existing at the intersection of strategy and chaos (the good kind).
-            Like the name suggests, we merge different disciplines like graphic design, web, art
-            direction, and strategy to create cohesive brandworlds that actually work for you.
-          </p>
-          <p>
-            Based in the iconic Mota Galiza building in Porto, we’re not just simple service
-            providers; we are a hub. We believe that the best work happens when we blend your vision
-            with our craft, turning &quot;vague ideas&quot; into showstopping visuals. We are
-            collaborative by nature, helplessly experimental, and always up for a coffee.
-          </p>
+          {A.ethosMobileParagraphs.map((para, i) => (
+            <p key={i}>{para}</p>
+          ))}
         </div>
       </section>
 
@@ -166,7 +161,7 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
       <section className="about-culture-section">
         <div className="about-culture-left">
           <div>
-            <p className="about-culture-eyebrow">We love our job but also...</p>
+            <p className="about-culture-eyebrow">{A.cultureEyebrow}</p>
             <h2 className="about-culture-list">
               {ABOUT_CULTURE_ITEMS.map((item) => (
                 <React.Fragment key={item}>
@@ -179,7 +174,7 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
 
           <div className="about-culture-cta-wrap">
             <a href="#get-started" className="btn-solid" onClick={scrollToForm}>
-              Let&apos;s Talk
+              {PAGE_TEXT.home.culture.cta}
             </a>
           </div>
         </div>
@@ -196,27 +191,25 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
       {/* 5. Mobile-only WHY NOT? Mantra (rendered above crew on mobile) */}
       <section className="about-mantra-mobile">
         <p className="about-mantra-mobile__eyebrow">
-          Our
-          <br />
-          Mantra
+          {A.mantra.eyebrowLines.map((line, i) => (
+            <React.Fragment key={line}>
+              {i > 0 && <br />}
+              {line}
+            </React.Fragment>
+          ))}
         </p>
-        <h2 className="about-mantra-mobile__title">WHY NOT?</h2>
+        <h2 className="about-mantra-mobile__title">{A.mantra.title}</h2>
         <p className="about-mantra-mobile__body">
-          This simple yet powerful question powers our creativity and drives us to push boundaries.
-          <br />
-          It’s a reminder that innovation starts with curiosity and the courage to explore the
-          unknown.
-          <br />
-          <br />
-          Whether we’re designing a new product, crafting an unforgettable experience, or building
-          lasting relationships with our clients, “Why not?” challenges us to think differently,
-          take risks, and embrace new possibilities.
-          <br />
-          In a world full of conventions, we choose to ask, “Why not break them?”
+          {A.mantra.body.split('\n').map((line, i) => (
+            <React.Fragment key={i}>
+              {i > 0 && <br />}
+              {line}
+            </React.Fragment>
+          ))}
         </p>
         <div className="about-mantra-mobile__cta">
           <a href="/contact" className="btn-outline" onClick={(e) => go(e, '/contact')}>
-            We&apos;re On The Same Page
+            {A.mantra.cta}
           </a>
         </div>
       </section>
@@ -226,37 +219,34 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
         <div className="about-mantra-left">
           <div className="about-mantra-heading-row">
             <span className="about-mantra-eyebrow">
-              Our
-              <br />
-              Mantra
+              {A.mantra.eyebrowLines.map((line, i) => (
+                <React.Fragment key={line}>
+                  {i > 0 && <br />}
+                  {line}
+                </React.Fragment>
+              ))}
             </span>
-            <h2 className="about-mantra-title">WHY NOT?</h2>
+            <h2 className="about-mantra-title">{A.mantra.title}</h2>
           </div>
 
           <p className="about-mantra-body">
-            This simple yet powerful question powers our creativity and drives us to push
-            boundaries.
-            <br />
-            It’s a reminder that innovation starts with curiosity and the courage to explore the
-            unknown.
-            <br />
-            <br />
-            Whether we’re designing a new product, crafting an unforgettable experience, or building
-            lasting relationships with our clients, “Why not?” challenges us to think differently,
-            take risks, and embrace new possibilities.
-            <br />
-            In a world full of conventions, we choose to ask, “Why not break them?”
+            {A.mantra.body.split('\n').map((line, i) => (
+              <React.Fragment key={i}>
+                {i > 0 && <br />}
+                {line}
+              </React.Fragment>
+            ))}
           </p>
 
           <a href="/contact" className="btn-outline" onClick={(e) => go(e, '/contact')}>
-            We&apos;re On The Same Page
+            {A.mantra.cta}
           </a>
         </div>
 
         <div className="about-mantra-right" aria-hidden="true">
           <div className="about-mantra-blur-text">
-            <span>WHY</span>
-            <span>NOT</span>
+            <span>NO</span>
+            <span>LIMITS</span>
           </div>
         </div>
       </section>
@@ -266,18 +256,16 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
         <div className="about-crew-center">
           <div className="about-crew-center__top">
             <span className="about-crew-eyebrow">
-              The
-              <br />
-              extended
-              <br />
-              cut
+              {A.crewEyebrowLines.map((line, i) => (
+                <React.Fragment key={line}>
+                  {i > 0 && <br />}
+                  {line}
+                </React.Fragment>
+              ))}
             </span>
-            <h3 className="about-crew-heading">Guest Starring</h3>
+            <h3 className="about-crew-heading">{A.crewHeading}</h3>
           </div>
-          <h5 className="about-crew-sub">
-            A rotating lineup of our favorite specialists. We scale the squad to fit the project,
-            pulling in the right minds for the right chaos.
-          </h5>
+          <h5 className="about-crew-sub">{A.crewSub}</h5>
         </div>
 
         {activeMember && (
@@ -329,9 +317,12 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
       {/* 9. "A Studio That Feels Like Home" Horizontal Media Carousel */}
       <section className="about-studio-gallery-section">
         <h4 className="about-studio-gallery-title">
-          A Studio That
-          <br />
-          Feels Like Home
+          {A.studioGalleryTitleLines.map((line, i) => (
+            <React.Fragment key={line}>
+              {i > 0 && <br />}
+              {line}
+            </React.Fragment>
+          ))}
         </h4>
 
         <div className="about-studio-carousel-wrap">
@@ -427,9 +418,9 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
         </div>
 
         <div className="about-studio-footer-row">
-          <span className="about-studio-cozy">Looks Cozy?</span>
-          <a href="/playground" className="btn-outline" onClick={(e) => go(e, '/playground')}>
-            You Should Try Our Co-Work
+          <span className="about-studio-cozy">{A.studioFooterText}</span>
+          <a href="/work" className="btn-outline" onClick={(e) => go(e, '/work')}>
+            {A.studioFooterCta}
           </a>
         </div>
       </section>
@@ -438,11 +429,14 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
       <section className="about-brandworlds-section">
         <div className="about-brandworlds-header">
           <p className="about-brandworlds-kicker">
-            Made
-            <br />
-            Here
+            {A.brandworldsKickerLines.map((line, i) => (
+              <React.Fragment key={line}>
+                {i > 0 && <br />}
+                {line}
+              </React.Fragment>
+            ))}
           </p>
-          <h3 className="about-brandworlds-title">Our Brandworlds</h3>
+          <h3 className="about-brandworlds-title">{A.brandworldsTitle}</h3>
         </div>
 
         <div className="about-brandworlds-row-1">
@@ -501,7 +495,7 @@ export function AboutPage({ navigate, cartCount, onOpenCart }) {
 
         <div className="about-brandworlds-cta">
           <a href="/work" className="btn-outline" onClick={(e) => go(e, '/work')}>
-            Okay, Show Me More
+            {A.brandworldsCta}
           </a>
         </div>
       </section>

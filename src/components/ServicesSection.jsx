@@ -1,5 +1,5 @@
 import React from 'react';
-import { SERVICES_GROUPS } from '../data/siteData';
+import { PAGE_TEXT, SERVICES_GROUPS } from '../data/siteData';
 import { BrandworldsUnderline, HandDrawnArrow } from './SvgAssets';
 
 export function ServicesSection({ navigate }) {
@@ -13,31 +13,37 @@ export function ServicesSection({ navigate }) {
       <div className="services-top">
         <div className="services-tag-col">
           <div className="services-tag-text">
-            <p>This is</p>
-            <p>what we do</p>
+            {PAGE_TEXT.services.tagLines.map((line) => (
+              <p key={line}>{line}</p>
+            ))}
           </div>
           <HandDrawnArrow className="services-arrow-svg" />
         </div>
 
         <div className="services-headline-wrap">
           <h2 className="services-headline">
-            We don’t design logos. We build{' '}
+            {PAGE_TEXT.services.headlinePre}
             <span className="brandworlds-underline-wrap">
-              Brandworlds.
+              {PAGE_TEXT.services.headlineUnderline}
               <BrandworldsUnderline className="brandworlds-underline-svg" />
             </span>
           </h2>
 
           <h5 className="services-lead">
-            A logo is great, but it’s lonely on its own. Your brand needs a place to live, a
-            universe where every interaction feels consistent, intentional, and unmistakably you.
-            <br />
-            That’s what we call a Brandworld.
+            {PAGE_TEXT.services.leadParagraphs.map((para, i) => (
+              <React.Fragment key={i}>
+                {para.split('\n').map((line, li) => (
+                  <React.Fragment key={li}>
+                    {li > 0 && <br />}
+                    {line}
+                  </React.Fragment>
+                ))}
+                {i < PAGE_TEXT.services.leadParagraphs.length - 1 && <br />}
+              </React.Fragment>
+            ))}
           </h5>
 
-          <p className="services-bonus">
-            (Bonus Points: You won’t have to juggle five different agencies)
-          </p>
+          <p className="services-bonus">{PAGE_TEXT.services.bonus}</p>
         </div>
       </div>
 
@@ -58,7 +64,7 @@ export function ServicesSection({ navigate }) {
 
       <div className="services-cta-wrap">
         <a href="/contact" className="btn-outline" onClick={(e) => go(e, '/contact')}>
-          Yeah...This feels like a lot. Want to chat?
+          {PAGE_TEXT.services.cta}
         </a>
       </div>
     </section>

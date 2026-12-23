@@ -67,9 +67,9 @@ export function BlogPage({
     BLOG_CATEGORIES.find((cat) => cat.slug === categorySlug) || BLOG_CATEGORIES[0];
 
   const posts =
-    activeCategory.slug === 'creative-business'
-      ? BLOG_POSTS.filter((post) => post.category === 'creative-business')
-      : BLOG_POSTS;
+    activeCategory.slug === 'all'
+      ? BLOG_POSTS
+      : BLOG_POSTS.filter((post) => post.category === activeCategory.slug);
 
   const toggleLike = (slug) => {
     setLikedSlugs((prev) =>

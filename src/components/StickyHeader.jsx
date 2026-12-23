@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { NAV_ITEMS } from '../data/siteData';
+import { NAV_ITEMS, PAGE_TEXT, SITE_SETTINGS } from '../data/siteData';
 
 export function StickyHeader({
   navigate,
@@ -23,7 +23,7 @@ export function StickyHeader({
     <>
       <header className={isOverlay ? 'sticky-header sticky-header--overlay' : 'sticky-header'}>
         <a href="/" className="sticky-header__logo" onClick={(e) => handleNav(e, '/')}>
-          Merge
+          {PAGE_TEXT.header.logo || SITE_SETTINGS.siteName}
         </a>
 
         <nav className="sticky-header__nav" aria-label="Primary navigation">
@@ -49,7 +49,7 @@ export function StickyHeader({
           onClick={onOpenCart}
           aria-label={`Cart with ${cartCount} items`}
         >
-          <span>CART</span>
+          <span>{PAGE_TEXT.header.cartLabel}</span>
           <span className="cart-btn__badge">{cartCount}</span>
         </button>
       </header>
@@ -61,7 +61,7 @@ export function StickyHeader({
           onClick={() => setMobileOpen(true)}
           aria-haspopup="dialog"
         >
-          MENU
+          {PAGE_TEXT.header.menuLabel}
         </button>
       )}
 
@@ -69,14 +69,14 @@ export function StickyHeader({
         <div className="mobile-menu-overlay" role="dialog" aria-label="Mobile menu">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <a href="/" className="top-bar__logo" onClick={(e) => handleNav(e, '/')}>
-              Merge
+              {PAGE_TEXT.header.logo || SITE_SETTINGS.siteName}
             </a>
             <button
               type="button"
               onClick={() => setMobileOpen(false)}
               style={{ fontSize: '18px', border: '1px solid #181818', padding: '8px 14px' }}
             >
-              CLOSE
+              {PAGE_TEXT.header.closeLabel}
             </button>
           </div>
 
@@ -97,8 +97,8 @@ export function StickyHeader({
           </div>
 
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-            <a href="mailto:hello@studio-merge.com" style={{ fontSize: '16px' }}>
-              hello@studio-merge.com
+            <a href={`mailto:${SITE_SETTINGS.email}`} style={{ fontSize: '16px' }}>
+              {SITE_SETTINGS.email}
             </a>
             <button
               type="button"
@@ -108,7 +108,7 @@ export function StickyHeader({
               }}
               style={{ fontSize: '16px', textDecoration: 'underline' }}
             >
-              CART ({cartCount})
+              {PAGE_TEXT.header.cartLabel} ({cartCount})
             </button>
           </div>
         </div>

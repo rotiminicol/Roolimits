@@ -4,6 +4,7 @@ import {
   COWORK_PERKS,
   COWORK_PLANS,
   COWORK_VALUES,
+  PAGE_TEXT,
 } from '../data/siteData';
 import { StickyHeader } from '../components/StickyHeader';
 import {
@@ -24,12 +25,13 @@ const COUNTRY_CODES = [
 ];
 
 export function PlaygroundCoworkPage({ navigate, cartCount, onOpenCart }) {
+  const V = PAGE_TEXT.verseflix;
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [countryCode, setCountryCode] = useState('+351');
   const [phone, setPhone] = useState('');
   const [scheduleVisit, setScheduleVisit] = useState(false);
-  const [lookingFor, setLookingFor] = useState('A Drop-In-Day');
+  const [lookingFor, setLookingFor] = useState('Season 01');
   const [formStatus, setFormStatus] = useState('');
 
   const scrollToForm = (presetPlan = null, checkVisit = false) => {
@@ -42,11 +44,11 @@ export function PlaygroundCoworkPage({ navigate, cartCount, onOpenCart }) {
   const handleSubmit = (e) => {
     e.preventDefault();
     if (!name.trim() || !email.trim()) {
-      setFormStatus('Please fill in your name and email.');
+      setFormStatus(V.form.statusError);
       return;
     }
     setFormStatus(
-      `Thanks ${name}! Your ${lookingFor} request has been noted (${countryCode} ${phone || 'no phone'}).`
+      `Thanks ${name}! You're on the ${lookingFor} list — we'll notify you when Verseflix premieres.`
     );
     setName('');
     setEmail('');
@@ -65,28 +67,22 @@ export function PlaygroundCoworkPage({ navigate, cartCount, onOpenCart }) {
       {/* 1. Collage Hero */}
       <PlaygroundCollageHero
         media={COWORK_HERO_MEDIA}
-        eyebrow="Coworking"
-        title="A Space For The Doers"
-        subtitleLines={[
-          'Everything you need to work hard easily.',
-          'Focus, community, and a desk with a vibe.',
-        ]}
-        ctaLabel="Join The Playground"
+        eyebrow={V.hero.eyebrow}
+        title={V.hero.title}
+        subtitleLines={V.hero.subtitleLines}
+        ctaLabel={V.hero.ctaLabel}
         onCtaClick={() => scrollToForm()}
       />
 
       {/* 2. Editorial Intro */}
       <PlaygroundEditorialIntro
-        eyebrow="This is the physical home of Studio Merge and The Social Magazine."
-        lines={[
-          'We open the floor to designers, coders, artists, writers... It’s a space for collision.',
-          "If you want a silent library, this isn't it. If you want a creative community to bounce ideas off, you found it.",
-        ]}
+        eyebrow={V.editorial.eyebrow}
+        lines={V.editorial.lines}
       />
 
       {/* 3. Three Hairline-Divided Value Rows */}
       <PlaygroundValueRows
-        kicker="Some things you’ll only find here..."
+        kicker={V.valuesKicker}
         rows={COWORK_VALUES}
         footerSlot={
           <div className="pg-values-cta-wrap">
@@ -95,21 +91,24 @@ export function PlaygroundCoworkPage({ navigate, cartCount, onOpenCart }) {
               className="btn-solid"
               onClick={() => scrollToForm(null, true)}
             >
-              Book A Tour
+              {V.valuesCta}
             </button>
           </div>
         }
       />
 
-      {/* 4. THE DESK PLANS */}
+      {/* 4. THE SEASONS */}
       <section className="cw-plans-section">
         <div className="cw-plans-header">
           <p className="cw-plans-kicker">
-            Get your sit
-            <br />
-            at the table
+            {V.plansKickerLines.map((line, i) => (
+              <React.Fragment key={line}>
+                {i > 0 && <br />}
+                {line}
+              </React.Fragment>
+            ))}
           </p>
-          <h2 className="cw-plans-title">THE DESK PLANS</h2>
+          <h2 className="cw-plans-title">{V.plansTitle}</h2>
         </div>
 
         <div className="cw-plans-grid">
@@ -144,46 +143,56 @@ export function PlaygroundCoworkPage({ navigate, cartCount, onOpenCart }) {
 
         <div className="cw-plans-cta-wrap">
           <button type="button" className="btn-solid" onClick={() => scrollToForm()}>
-            This Is For Me
+            {V.plansCta}
           </button>
         </div>
       </section>
 
-      {/* 5. The Perks / WHAT'S INCLUDED */}
+      {/* 5. The Perks / WHAT'S INSIDE */}
       <PlaygroundPerksGallery
-        kickerLines={['The perks']}
-        title="WHAT’S INCLUDED"
+        kickerLines={V.perksKickerLines}
+        title={V.perksTitle}
         perks={COWORK_PERKS}
       />
 
-      {/* 6. Tour CTA Banner ("Come For A Tour And A Coffee") */}
+      {/* 6. Tour CTA Banner */}
       <section className="pg-center-banner">
-        <h4 className="pg-center-banner__eyebrow">Still Unsure?</h4>
+        <h4 className="pg-center-banner__eyebrow">{V.banner.eyebrow}</h4>
         <h1 className="pg-center-banner__title">
-          Come For A Tour
-          <br />
-          And A Coffee
+          {V.banner.titleLines.map((line, i) => (
+            <React.Fragment key={line}>
+              {i > 0 && <br />}
+              {line}
+            </React.Fragment>
+          ))}
         </h1>
-        <h6 className="pg-center-banner__sub">No strings attached, just a vibe check.</h6>
+        <h6 className="pg-center-banner__sub">
+          {V.banner.subLines.map((line, i) => (
+            <React.Fragment key={line}>
+              {i > 0 && <br />}
+              {line}
+            </React.Fragment>
+          ))}
+        </h6>
         <button
           type="button"
           className="btn-solid"
           onClick={() => scrollToForm(null, true)}
         >
-          Say Hello!
+          {V.banner.cta}
         </button>
       </section>
 
-      {/* 7. "Let's Book Your Stay" Cowork Form */}
+      {/* 7. Notify Me Form */}
       <section id="cowork-booking-form" className="cw-form-section">
-        <h4 className="pg-form-heading">Let&apos;s Book Your Stay</h4>
+        <h4 className="pg-form-heading">{V.form.heading}</h4>
 
-        <form className="cw-form" aria-label="CoWork" onSubmit={handleSubmit} noValidate>
+        <form className="cw-form" aria-label="Verseflix Waitlist" onSubmit={handleSubmit} noValidate>
           <div className="cw-form__row-2">
             <input
               type="text"
               className="pg-input-box"
-              placeholder="Name"
+              placeholder={V.form.namePlaceholder}
               aria-label="Nome"
               required
               value={name}
@@ -192,7 +201,7 @@ export function PlaygroundCoworkPage({ navigate, cartCount, onOpenCart }) {
             <input
               type="email"
               className="pg-input-box"
-              placeholder="eMail"
+              placeholder={V.form.emailPlaceholder}
               aria-label="Email"
               required
               value={email}
@@ -226,7 +235,7 @@ export function PlaygroundCoworkPage({ navigate, cartCount, onOpenCart }) {
               <input
                 type="tel"
                 className="cw-phone-input"
-                placeholder="I Prefer That You Call Me"
+                placeholder={V.form.phonePlaceholder}
                 aria-label="Telefone. Phone"
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
@@ -240,13 +249,13 @@ export function PlaygroundCoworkPage({ navigate, cartCount, onOpenCart }) {
                 onChange={(e) => setScheduleVisit(e.target.checked)}
               />
               <span className="cw-visit-check__box" aria-hidden="true" />
-              <span>I Want To Schedule A Visit</span>
+              <span>{V.form.earlyAccessLabel}</span>
             </label>
           </div>
 
           <div className="cw-radio-group" role="radiogroup" aria-label="I'm looking for:">
-            <p className="cw-radio-group__label">I&apos;m looking for: *</p>
-            {['A Drop-In-Day', 'A Monthly Residence'].map((opt) => (
+            <p className="cw-radio-group__label">{V.form.interestLabel} *</p>
+            {V.plansOptions.map((opt) => (
               <label key={opt} className="cw-radio-item">
                 <input
                   type="radio"
@@ -262,7 +271,7 @@ export function PlaygroundCoworkPage({ navigate, cartCount, onOpenCart }) {
           </div>
 
           <button type="submit" className="btn-solid cw-submit-btn">
-            I&apos;m A Doer
+            {V.form.submitLabel}
           </button>
 
           {formStatus && <p className="pg-form-status">{formStatus}</p>}

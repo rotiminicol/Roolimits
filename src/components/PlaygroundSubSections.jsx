@@ -189,7 +189,7 @@ export function EventsGuideInlineForm({ buttonLabel = 'Download the Guide', full
       setStatus('Please enter your name and email.');
       return;
     }
-    setStatus('Thanks! Your Takeover Guide & Blueprint request is ready.');
+    setStatus("You're on the list — we'll send you updates on the film.");
     setName('');
     setEmail('');
   };

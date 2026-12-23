@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { SHOWREEL_MEDIA } from '../data/siteData';
+import { PAGE_TEXT, SHOWREEL_MEDIA } from '../data/siteData';
 
 export function ShowreelSection() {
   const sectionRef = useRef(null);
@@ -39,13 +39,12 @@ export function ShowreelSection() {
     <section ref={sectionRef} className="showreel-section">
       <div className="showreel-stage">
         <div className="showreel-captions" style={{ opacity: captionOpacity }}>
-          <p className="showreel-caption">
-            Fuelled by effusive brainstorming sessions and genuine collaboration.
-          </p>
-          <div />
-          <p className="showreel-caption">
-            Turning your “I have a vague idea” into a complete visual universe you can’t stop staring at.
-          </p>
+          {PAGE_TEXT.showreel.captions.map((caption, i) => (
+            <React.Fragment key={i}>
+              {i > 0 && <div />}
+              <p className="showreel-caption">{caption}</p>
+            </React.Fragment>
+          ))}
         </div>
 
         <div

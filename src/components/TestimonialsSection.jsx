@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { TESTIMONIALS } from '../data/siteData';
+import { PAGE_TEXT, TESTIMONIALS } from '../data/siteData';
 
 export function TestimonialsSection({ navigate }) {
   const [index, setIndex] = useState(0);
@@ -17,15 +17,14 @@ export function TestimonialsSection({ navigate }) {
     <section className="testimonials-section">
       <div>
         <h2 className="testimonials-heading">
-          Love letters
-          <br />
-          from our
-          <br />
-          clients
+          {PAGE_TEXT.testimonials.headingLines.map((line, i) => (
+            <React.Fragment key={line}>
+              {i > 0 && <br />}
+              {line}
+            </React.Fragment>
+          ))}
         </h2>
-        <p className="testimonials-sub">
-          We believe the process should be just as enjoyable as the launch party. Here are some of our favorite notes from recent projects.
-        </p>
+        <p className="testimonials-sub">{PAGE_TEXT.testimonials.sub}</p>
       </div>
 
       <div className="testimonial-stage" aria-live="polite">
@@ -41,7 +40,7 @@ export function TestimonialsSection({ navigate }) {
               navigate(current.href);
             }}
           >
-            Tell Me More
+            {PAGE_TEXT.testimonials.linkLabel}
           </a>
 
           <div className="testimonial-nav">
@@ -50,14 +49,14 @@ export function TestimonialsSection({ navigate }) {
               className={`testimonial-nav__btn ${index === 0 ? 'testimonial-nav__btn--muted' : ''}`}
               onClick={handlePrev}
             >
-              Previous
+              {PAGE_TEXT.testimonials.prevLabel}
             </button>
             <button
               type="button"
               className={`testimonial-nav__btn ${index === TESTIMONIALS.length - 1 ? 'testimonial-nav__btn--muted' : ''}`}
               onClick={handleNext}
             >
-              Next
+              {PAGE_TEXT.testimonials.nextLabel}
             </button>
           </div>
         </div>

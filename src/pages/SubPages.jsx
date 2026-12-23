@@ -42,7 +42,7 @@ export function ProjectDetailPage({ slug, navigate, cartCount, onOpenCart }) {
           year: inventoryMatch.year,
           client: inventoryMatch.title,
           image: inventoryMatch.previewImage || FEATURED_PROJECTS[0].image,
-          summary: `${inventoryMatch.title} (${inventoryMatch.year}) — ${inventoryMatch.disciplines} crafted by Studio Merge.`,
+          summary: `${inventoryMatch.title} (${inventoryMatch.year}) — ${inventoryMatch.disciplines} built by Roolimits.`,
         }
       : mobileMatch
         ? {
@@ -51,7 +51,7 @@ export function ProjectDetailPage({ slug, navigate, cartCount, onOpenCart }) {
             year: '2025',
             client: mobileMatch.title,
             image: mobileMatch.image,
-            summary: `${mobileMatch.title} — tailored visual system and brandworld built by Studio Merge.`,
+            summary: `${mobileMatch.title} — built by Roolimits.`,
           }
         : FEATURED_PROJECTS[0]);
 

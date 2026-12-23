@@ -15,115 +15,110 @@ export const SHOWREEL_MEDIA = {
 
 export const SERVICES_GROUPS = [
   {
-    title: 'Web\nDesign',
+    title: 'Web\nDevelopment',
     items: [
-      'Web Design & Development',
+      'Website Design & Development',
+      'Web Apps & Software',
       'User Experience & Interface',
       'eCommerce',
-      'Content Management System',
     ],
   },
   {
-    title: 'Branding\n+ Strategy',
-    items: ['Brand Design', 'Creative Direction', 'Packaging', 'Brand Strategy'],
+    title: 'Apps\n+ Mobile',
+    items: ['Mobile Apps', 'Web Applications', 'Prototypes', 'App Store Launch'],
   },
   {
-    title: 'Motion\nDesign',
-    items: ['Logo Animation', 'Storytelling', 'Animation', 'Motion for Video'],
-  },
-  {
-    title: 'Communication\n+ Social Media',
+    title: 'Digital\nMarketing',
     items: [
-      'Communication Strategy',
       'Social Media Management',
-      'eMail Marketing',
-      'User Generated Content',
+      'SEO',
+      'Content Strategy',
+      'Email Marketing',
     ],
   },
   {
-    title: 'Event\nDesign',
-    items: ['Event Design', 'Ticket System', 'Environment Design', 'Wayfinding'],
+    title: 'Animation\n+ Film',
+    items: ['Animated Shorts', 'Story Films', 'Motion Graphics', 'Video Editing'],
   },
   {
-    title: 'Photo +\nVideo',
-    items: [
-      'Photo & Video Coverage',
-      'Brand Photoshoot & Video',
-      'Video Editing & Post Production',
-      'Campaign',
-    ],
+    title: 'Testing\n+ QA',
+    items: ['Software Testing', 'Bug Fixing', 'Performance Audits', 'Quality Assurance'],
+  },
+  {
+    title: 'Strategy\n+ Brand',
+    items: ['Brand Strategy', 'Creative Direction', 'Digital Strategy', 'Consulting'],
   },
 ];
 
 export const FEATURED_PROJECTS = [
   {
-    id: 'sao-pedro-2023',
-    slug: 'sao-pedro',
-    title: 'São Pedro 2023',
-    tags: 'Branding, Event Design, Creative Direction',
+    id: 'verseflix',
+    slug: 'verseflix',
+    title: 'Verseflix — Animated Bible Stories',
+    tags: 'Animation, Film, Storytelling',
     image:
       'https://static.wixstatic.com/media/8ae7e3_58096050e7974e108806270c1517fe4e~mv2.png/v1/fill/w_1338,h_1494,fp_0.50_0.50,q_95,usm_0.66_1.00_0.01,enc_avif,quality_auto/01_Winkled-Papers_Posters_ByMocku_DEMO.png',
     slot: 'sao-pedro',
-    year: '2023',
-    client: 'CM Póvoa de Varzim',
+    year: '2026',
+    client: 'Roolimits / Verseflix',
     summary:
-      'A contemporary visual identity and multi-channel campaign reimagining traditional Festas de São Pedro in Póvoa de Varzim.',
+      'Our animated short film series bringing Bible stories to life, launching January 1st with a seasonal premiere.',
   },
   {
-    id: 'europride-lisbon',
-    slug: 'europride',
-    title: 'Europride Lisbon',
-    tags: 'Branding, Event Design, Social Media, Creative Direction',
+    id: 'billstation',
+    slug: 'billstation-payments',
+    title: 'BillStation Payments',
+    tags: 'Website, Web Development, Payments',
     image:
       'https://static.wixstatic.com/media/8ae7e3_5e1a95e0b4e247549fd2f5a436dc5ecf~mv2.jpg/v1/fill/w_1906,h_950,fp_0.98_0.75,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/StudioMerge_EuroPride-2297.jpg',
     slot: 'europride',
     year: '2025',
-    client: 'EuroPride Lisboa',
+    client: 'BillStation',
     summary:
-      'Bold environmental graphics, wayfinding, social direction, and city-wide identity system for EuroPride Lisbon.',
+      'A payments platform website designed and developed end-to-end — from concept to launch.',
   },
   {
-    id: 'tribeca-lisbon',
-    slug: 'tribeca-lisbon',
-    title: 'Tribeca Festival',
-    tags: 'Branding, Event Design, Creative Direction',
+    id: 'tently',
+    slug: 'tently-marketing-site',
+    title: 'Tently',
+    tags: 'Marketing Website, Web App, Admin Dashboard',
     image:
       'https://static.wixstatic.com/media/8ae7e3_b107e648b4874a4c96a62df29828fc61~mv2.webp/v1/fill/w_970,h_960,fp_0.84_0.37,q_85,enc_avif,quality_auto/mw-1440.webp',
     slot: 'tribeca',
-    year: '2024',
-    client: 'Tribeca Festival Lisboa',
+    year: '2025',
+    client: 'Tently',
     summary:
-      'Spatial branding, stage architecture graphics, and creative direction for Tribeca Festival in Lisbon.',
+      'Full digital product — marketing site, web app, and admin dashboard built by Roolimits.',
   },
   {
-    id: 'share',
-    slug: 'share',
-    title: 'SHARE',
-    tags: 'Web Design, Web Development, Creative Direction, Branding',
+    id: 'kicks',
+    slug: 'kicks-sneaker-ecommerce',
+    title: 'Kicks Sneaker E-commerce',
+    tags: 'E-commerce, Website, Web Development',
     image:
       'https://static.wixstatic.com/media/8ae7e3_7a29127078cb46548b7a378554d4c487~mv2.png/v1/fill/w_1338,h_1120,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/SedShopCo_S001_019-Mockup.png',
     slot: 'share',
-    year: '2024',
-    client: 'SHARE Dance Workshops',
+    year: '2025',
+    client: 'Kicks',
     summary:
-      'Complete brandworld, poster series, ticketing experience, and custom web platform made for dancers by dancers.',
+      'A sneaker e-commerce store designed and built to sell — fast, clean, and conversion-focused.',
   },
 ];
 
 export const CULTURE_PHOTOS = [
   {
     src: 'https://static.wixstatic.com/media/337c1e_358c75825d71467b833adcf91f5b17c9~mv2.jpeg/v1/fill/w_1634,h_866,fp_0.53_0.64,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/TEAM_STUDIO_MERGE.jpeg',
-    alt: 'Studio Merge brainstorming session',
+    alt: 'Roolimits team brainstorming session',
     objectPosition: '53% 64%',
   },
   {
     src: 'https://static.wixstatic.com/media/337c1e_e5130b52a7be4664a310967907e0577e~mv2.jpg/v1/fill/w_1634,h_866,fp_0.47_0.39,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/TEAM_STUDIO_MERGE_edited.jpg',
-    alt: 'Studio Merge outdoor barbecue outside the Porto studio',
+    alt: 'Roolimits team collaboration',
     objectPosition: '47% 39%',
   },
   {
     src: 'https://static.wixstatic.com/media/337c1e_fa1e0f387e0243379540b740b6463daa~mv2.jpg/v1/fill/w_1634,h_866,fp_0.40_0.61,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/TEAM_STUDIO_MERGE.jpg',
-    alt: 'Studio Merge team gathering',
+    alt: 'Roolimits team working together',
     objectPosition: '40% 61%',
   },
 ];
@@ -131,37 +126,37 @@ export const CULTURE_PHOTOS = [
 export const TESTIMONIALS = [
   {
     quote:
-      'Through our collaboration with Studio Merge, our brand has seen an incredible 350% growth! Their expertise and creativity have been the driving force behind our success, and we couldn’t be happier!',
-    author: 'Afonso Daltyn · Proactive Brand',
-    href: '/blog',
+      'Roolimits took our vague idea and turned it into a website we are genuinely proud of. Fast, professional, and easy to work with from day one.',
+    author: 'Happy Client · Website Project',
+    href: '/contact',
   },
   {
     quote:
-      'Tagging people is a challenge. Studio Merge didn’t just tag people from Póvoa de Varzim; they redefined the way we communicate, creating a fresh and impactful approach that resonates with everyone.',
-    author: 'Joana Vasconcelos · CMPóvoa de Varzim',
-    href: '/blog',
+      'They handled our entire social media — content, posting, and growth — while we focused on running the business. The results spoke for themselves.',
+    author: 'Happy Client · Social Media Management',
+    href: '/contact',
   },
   {
     quote:
-      'The best option we took was Studio Merge. With a projection of 500 participants, we tripled participation through the work of Studio Merge. We have already signed an agreement for the next editions.',
-    author: 'Paulo Rego · labsummit consortium',
-    href: '/blog',
+      'Our app went from concept to app store with Roolimits handling design, development, and testing. One team, zero headaches.',
+    author: 'Happy Client · App Development',
+    href: '/contact',
   },
   {
     quote:
-      'I was beyond impressed by Studio Merge’s work. They expertly brought my vision to life with patience and dedication. Their designs revitalized my coaching practice, and I can’t wait to work together again!',
-    author: 'Kate Stirling · Club Thrive',
-    href: '/blog',
+      'The SEO work brought us traffic we never thought possible. Roolimits actually understands how the internet works — rare and valuable.',
+    author: 'Happy Client · SEO & Web',
+    href: '/contact',
   },
 ];
 
 export const INQUIRY_SERVICES = [
-  'Branding + Strategy',
-  'Event Design',
-  'Web Design',
-  'Communication + Social Media',
-  'Motion Design',
-  'Photo + Video',
+  'Website Design & Development',
+  'App Development',
+  'Social Media Management',
+  'SEO',
+  'Software Testing',
+  'Animation / Verseflix',
   'Other',
 ];
 
@@ -179,9 +174,9 @@ export const INQUIRY_SOURCES = [
 
 export const STORE_CATEGORIES = [
   { slug: 'all-products', label: 'All Products' },
-  { slug: 'apparel', label: 'Apparel' },
-  { slug: 'editorial', label: 'Editorial' },
-  { slug: 'merch', label: 'Merch' },
+  { slug: 'websites', label: 'Websites' },
+  { slug: 'apps', label: 'Apps' },
+  { slug: 'ui-kits', label: 'UI Kits' },
 ];
 
 export const STORE_COLORS = [
@@ -205,393 +200,223 @@ export const STORE_SORT_OPTIONS = [
 
 export const STORE_PRODUCTS = [
   {
-    id: 'merge-tee',
-    slug: 'merge-tee',
-    name: 'Merge Tee',
+    id: 'business-website-template',
+    slug: 'business-website-template',
+    name: 'Business Website Template',
     badge: '',
-    price: 15,
+    price: 100,
     originalPrice: null,
-    inStock: false,
-    stockLeft: 0,
-    newestOrder: 18,
-    categories: ['all-products', 'merch'],
-    colors: ['Green'],
-    sizes: ['Medium', 'Large', 'Extra-Large'],
+    inStock: true,
+    stockLeft: 99,
+    newestOrder: 10,
+    categories: ['all-products', 'websites'],
+    colors: [],
+    sizes: [],
     images: [
       'https://static.wixstatic.com/media/8ae7e3_c5d09fe999634a11afec2c21ca5dd32f~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_a5b8c0a8f9834368b6d868b0a91aad70~mv2.png',
-    ],
-    description: [
-      'Heavyweight cotton Merge Tee crafted for everyday studio wear with bespoke front and back Studio Merge typographic print.',
-      'Designed in Póvoa de Varzim as part of our limited studio apparel run.',
-    ],
-  },
-  {
-    id: 'merge-hoodie',
-    slug: 'merge-hoodie',
-    name: 'Merge Hoodie',
-    badge: '',
-    price: 25,
-    originalPrice: null,
-    inStock: false,
-    stockLeft: 0,
-    newestOrder: 17,
-    categories: ['all-products', 'merch'],
-    colors: ['Orange'],
-    sizes: ['Medium', 'Large', 'Extra-Large'],
-    images: [
       'https://static.wixstatic.com/media/8ae7e3_8d37bd74d2ff400bbf6f15ca05105370~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_3135b53bfaed417da58acff6b3b09082~mv2.png',
     ],
     description: [
-      'Relaxed-fit brushed fleece hoodie featuring vibrant Studio Merge graphic hits across chest and back.',
-      'Produced in a limited small-batch release.',
+      'A clean, modern business website template — hero, services, about, and contact sections ready to customize.',
+      'Built by Roolimits. Fully responsive and SEO-ready out of the box.',
     ],
   },
   {
-    id: 'merge-crewneck',
-    slug: 'merge-crewneck',
-    name: 'Merge Crewneck',
-    badge: '',
-    price: 25,
-    originalPrice: null,
-    inStock: false,
-    stockLeft: 0,
-    newestOrder: 16,
-    categories: ['all-products', 'merch'],
-    colors: ['Orange'],
-    sizes: ['Medium', 'Large', 'Extra-Large'],
+    id: 'portfolio-website-template',
+    slug: 'portfolio-website-template',
+    name: 'Portfolio Website Template',
+    badge: 'SALE',
+    price: 100,
+    originalPrice: 150,
+    inStock: true,
+    stockLeft: 12,
+    newestOrder: 9,
+    categories: ['all-products', 'websites'],
+    colors: [],
+    sizes: [],
     images: [
       'https://static.wixstatic.com/media/8ae7e3_5b9d4f4a27bf493fa2eb27c3093bcb31~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_d8430bf01af64d49a08939130c358fb7~mv2.png',
-    ],
-    description: [
-      'Midweight organic cotton crewneck sweatshirt with signature orange tone and Merge wordmark detailing.',
-    ],
-  },
-  {
-    id: 'all-the-mergendise',
-    slug: 'all-the-mergendise',
-    name: 'All the Mergendise',
-    badge: 'Bundle',
-    price: 20,
-    originalPrice: null,
-    inStock: false,
-    stockLeft: 0,
-    newestOrder: 15,
-    categories: ['all-products', 'apparel', 'merch'],
-    colors: ['Orange', 'Green', 'White'],
-    sizes: ['Large'],
-    images: [
       'https://static.wixstatic.com/media/337c1e_2ba3c3fd1a1d4006b32e8cc18dee92ae~mv2.png',
-      'https://static.wixstatic.com/media/337c1e_7d1bd1cc0c4d4d5994d738ac23e02fdf~mv2.png',
     ],
     description: [
-      'The complete Studio Merge merchandise bundle bringing together studio apparel, postcards, and limited printed collectibles.',
+      'Showcase your work in style — project grid, case study pages, and an about section.',
+      'Perfect for designers, photographers, and freelancers.',
     ],
   },
   {
-    id: 'printed-issues-collection',
-    slug: 'printed-issues-collection',
-    name: 'Printed Issues Collection',
-    badge: 'PT',
-    price: 20,
+    id: 'restaurant-website-template',
+    slug: 'restaurant-website-template',
+    name: 'Restaurant Website Template',
+    badge: '',
+    price: 120,
     originalPrice: null,
     inStock: false,
     stockLeft: 0,
-    newestOrder: 14,
-    categories: ['all-products', 'editorial'],
+    newestOrder: 8,
+    categories: ['all-products', 'websites'],
     colors: [],
     sizes: [],
     images: [
       'https://static.wixstatic.com/media/337c1e_6a3c95a8d51c45158ca39738a4fa3637~mv2.png',
-      'https://static.wixstatic.com/media/337c1e_6a3c95a8d51c45158ca39738a4fa3637~mv2.png',
-    ],
-    description: [
-      'Curated archival bundle of Merge — The Social Magazine printed editions in Portuguese.',
-    ],
-  },
-  {
-    id: 'impacto-merge-the-social-magazine',
-    slug: 'impacto-merge-the-social-magazine',
-    name: 'IMPACTO, Merge — The Social Magazine',
-    badge: 'PT',
-    price: 0,
-    originalPrice: null,
-    inStock: true,
-    stockLeft: 99,
-    newestOrder: 1,
-    categories: ['all-products', 'editorial'],
-    colors: [],
-    sizes: [],
-    images: [
       'https://static.wixstatic.com/media/8ae7e3_007cbb57a9544724b0886a573f5602d3~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_05743f35648c41e39b4ca361826728dd~mv2.png',
     ],
     description: [
-      'Digital edition of Merge — The Social Magazine exploring social impact, visual activism, and contemporary creative voices.',
-      'Available in Portuguese (PT).',
+      'Menu, reservations, location, and gallery — everything a restaurant website needs.',
+      'Mobile-first design that looks great on any screen.',
     ],
   },
   {
-    id: 'desconforto-merge-the-social-magazine',
-    slug: 'desconforto-merge-the-social-magazine',
-    name: 'DESCONFORTO, Merge — The Social Magazine',
-    badge: 'PT',
-    price: 0,
+    id: 'real-estate-website-template',
+    slug: 'real-estate-website-template',
+    name: 'Real Estate Website Template',
+    badge: '',
+    price: 200,
     originalPrice: null,
     inStock: true,
-    stockLeft: 99,
-    newestOrder: 2,
-    categories: ['all-products', 'editorial'],
+    stockLeft: 7,
+    newestOrder: 7,
+    categories: ['all-products', 'websites'],
     colors: [],
     sizes: [],
     images: [
       'https://static.wixstatic.com/media/8ae7e3_19c93b4213484d138baf418b43cf83f0~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_21545108115c4ddeb71566039a368672~mv2.png',
-    ],
-    description: [
-      'Digital issue dedicated to discomfort as a catalyst for artistic transformation and dialogue.',
-      'Available in Portuguese (PT).',
-    ],
-  },
-  {
-    id: 'equilibrio-merge-the-social-magazine',
-    slug: 'equil%C3%ADbrio-merge-the-social-magazine',
-    name: 'EQUILÍBRIO , Merge — The Social Magazine',
-    badge: 'PT',
-    price: 0,
-    originalPrice: null,
-    inStock: true,
-    stockLeft: 99,
-    newestOrder: 3,
-    categories: ['all-products', 'editorial'],
-    colors: [],
-    sizes: [],
-    images: [
       'https://static.wixstatic.com/media/8ae7e3_5d4849b7d1aa40f6b36ffdbab70e22d8~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_1d86263def8a45f498cf066e42f6ac08~mv2.png',
     ],
     description: [
-      'Editorial exploration on balance between creative discipline, identity, and daily culture.',
-      'Available in Portuguese (PT).',
+      'Property listings, search filters, agent profiles, and inquiry forms built in.',
+      'A complete real estate platform template.',
     ],
   },
   {
-    id: 'ciclo-merge-the-social-magazine',
-    slug: 'ciclo-merge-the-social-magazine',
-    name: 'CICLO , Merge — The Social Magazine',
-    badge: 'PT',
-    price: 0,
-    originalPrice: null,
+    id: 'blog-magazine-template',
+    slug: 'blog-magazine-template',
+    name: 'Blog & Magazine Template',
+    badge: 'SALE',
+    price: 100,
+    originalPrice: 130,
     inStock: true,
-    stockLeft: 99,
-    newestOrder: 4,
-    categories: ['all-products', 'editorial'],
+    stockLeft: 20,
+    newestOrder: 6,
+    categories: ['all-products', 'websites'],
     colors: [],
     sizes: [],
     images: [
       'https://static.wixstatic.com/media/8ae7e3_c331fd01302c4e90a7c402cf7036f7aa~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_d8deaa079f114fbb8390529e789a69f7~mv2.png',
+      'https://static.wixstatic.com/media/8ae7e3_11468e970d8d48789eac9fb126ebe2cf~mv2.png',
     ],
     description: [
-      'A visual and literary journey through recurring cycles in art, photography, and community stories.',
-      'Available in Portuguese (PT).',
+      'Editorial layout for blogs, magazines, and content sites — categories, articles, and newsletter signup.',
+      'Fast, clean, and built for readers.',
     ],
   },
   {
-    id: 'futuro-merge-the-social-magazine',
-    slug: 'futuro-merge-the-social-magazine',
-    name: 'FUTURO, Merge — The Social Magazine',
-    badge: 'PT',
-    price: 12.8,
-    originalPrice: 16,
+    id: 'mobile-app-ui-template',
+    slug: 'mobile-app-ui-template',
+    name: 'Mobile App UI Template',
+    badge: '',
+    price: 300,
+    originalPrice: null,
+    inStock: true,
+    stockLeft: 15,
+    newestOrder: 5,
+    categories: ['all-products', 'apps'],
+    colors: [],
+    sizes: [],
+    images: [
+      'https://static.wixstatic.com/media/8ae7e3_c0d6867c4a7d44bfa81f4f7f5573166a~mv2.png',
+      'https://static.wixstatic.com/media/8ae7e3_bc9605ffa08a4d9ab452e2b7f21c2380~mv2.png',
+    ],
+    description: [
+      'A complete mobile app interface kit — onboarding, home, profile, and settings screens.',
+      'Designed for iOS and Android, ready for development.',
+    ],
+  },
+  {
+    id: 'on-demand-app-template',
+    slug: 'on-demand-app-template',
+    name: 'On-Demand Service App Template',
+    badge: '',
+    price: 350,
+    originalPrice: null,
     inStock: false,
     stockLeft: 0,
-    newestOrder: 5,
-    categories: ['all-products', 'editorial'],
-    colors: [],
-    sizes: [],
-    images: [
-      'https://static.wixstatic.com/media/8ae7e3_11468e970d8d48789eac9fb126ebe2cf~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_708b110b686e485983435612f6518342~mv2.png',
-    ],
-    description: [
-      'Print edition of FUTURO examining speculative futures, emerging designers, and visual culture.',
-      'Available in Portuguese (PT).',
-    ],
-  },
-  {
-    id: 'retrospetiva-merge-the-social-magazine',
-    slug: 'retrospetiva-merge-the-social-magazine',
-    name: 'RETROSPETIVA, Merge — The Social Magazine',
-    badge: 'PT/EN',
-    price: 0,
-    originalPrice: null,
-    inStock: true,
-    stockLeft: 99,
-    newestOrder: 6,
-    categories: ['all-products', 'editorial'],
-    colors: [],
-    sizes: [],
-    images: [
-      'https://static.wixstatic.com/media/8ae7e3_c0d6867c4a7d44bfa81f4f7f5573166a~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_c0d6867c4a7d44bfa81f4f7f5573166a~mv2.png',
-    ],
-    description: [
-      'Bilingual retrospective issue compiling essays, interviews, and visual highlights across Merge editions.',
-      'Bilingual PT / EN.',
-    ],
-  },
-  {
-    id: 'inquieta-o-merge-the-social-magazine',
-    slug: 'inquieta%C3%A7%C3%A3o-merge-the-social-magazine',
-    name: 'INQUIETAÇÃO , Merge — The Social Magazine',
-    badge: 'PT',
-    price: 0,
-    originalPrice: null,
-    inStock: true,
-    stockLeft: 99,
-    newestOrder: 7,
-    categories: ['all-products', 'editorial'],
-    colors: [],
-    sizes: [],
-    images: [
-      'https://static.wixstatic.com/media/8ae7e3_bc9605ffa08a4d9ab452e2b7f21c2380~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_d01d2145a78d4266ad7288cd1fb1e1dd~mv2.png',
-    ],
-    description: [
-      'Digital edition investigating creative restlessness, youth perspective, and independent visual storytelling.',
-      'Available in Portuguese (PT).',
-    ],
-  },
-  {
-    id: 'lugar-merge-the-social-magazine',
-    slug: 'lugar-merge-the-social-magazine',
-    name: 'LUGAR , Merge — The Social Magazine',
-    badge: 'PT',
-    price: 0,
-    originalPrice: null,
-    inStock: true,
-    stockLeft: 99,
-    newestOrder: 8,
-    categories: ['all-products', 'editorial'],
+    newestOrder: 4,
+    categories: ['all-products', 'apps'],
     colors: [],
     sizes: [],
     images: [
       'https://static.wixstatic.com/media/8ae7e3_dce28c43310f4434b394b5e6ab4f9016~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_217f748dc9e94d90b73d7d1afc265512~mv2.png',
+      'https://static.wixstatic.com/media/8ae7e3_bbd801e1ba06478fa879bbbe7a1cb3fe~mv2.png',
     ],
     description: [
-      'An issue centered on sense of place, territory, memory, and contemporary visual identity.',
-      'Available in Portuguese (PT).',
+      'Booking, tracking, payments, and driver/rider dashboards for service apps.',
+      'The full on-demand app starter kit.',
     ],
   },
   {
-    id: 'identidade-merge-the-social-magazine',
-    slug: 'identidade-merge-the-social-magazine',
-    name: 'IDENTIDADE, Merge — The Social Magazine',
+    id: 'ecommerce-store-template',
+    slug: 'ecommerce-store-template',
+    name: 'E-commerce Store Template',
     badge: 'SALE',
-    price: 14.4,
-    originalPrice: 18,
+    price: 250,
+    originalPrice: 300,
     inStock: false,
     stockLeft: 0,
-    newestOrder: 9,
-    categories: ['all-products', 'editorial'],
-    colors: [],
-    sizes: [],
-    images: [
-      'https://static.wixstatic.com/media/8ae7e3_bbd801e1ba06478fa879bbbe7a1cb3fe~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_6fdc7ac644964a9eb0813bbbd4b7da36~mv2.png',
-    ],
-    description: [
-      'Printed edition exploring cultural identity, portrait photography, and graphic experimentation.',
-    ],
-  },
-  {
-    id: 'reencontro-merge-the-social-magazine-editorial-document-rio',
-    slug: 'reencontro-merge-the-social-magazine-editorial-document%C3%A1rio',
-    name: 'REENCONTRO , Merge — The Social Magazine, Editorial + Documentário',
-    badge: 'PT',
-    price: 2,
-    originalPrice: null,
-    inStock: true,
-    stockLeft: 25,
-    newestOrder: 10,
-    categories: ['all-products', 'editorial'],
+    newestOrder: 3,
+    categories: ['all-products', 'websites'],
     colors: [],
     sizes: [],
     images: [
       'https://static.wixstatic.com/media/8ae7e3_cdb21708601b40bd9f1d96ce7faf2f92~mv2.png',
-      'https://static.wixstatic.com/media/8ae7e3_4c4db32c617f4fc88e040e360c040fbb~mv2.png',
+      'https://static.wixstatic.com/media/8ae7e3_88f2b76b55b54a5990edfa9d4c302eb6~mv2.jpg',
     ],
     description: [
-      'Editorial issue accompanied by the documentary REENCONTRO — celebrating reconnection and local creative scenes.',
-      'Available in Portuguese (PT).',
+      'Product grid, cart, checkout, and order tracking — a complete online store.',
+      'Built for selling physical and digital products.',
     ],
   },
   {
-    id: 'merge-postcards-collection',
-    slug: 'merge-postcards-collection',
-    name: 'Merge Postcards Collection',
-    badge: 'SALE',
-    price: 4,
-    originalPrice: 5,
-    inStock: false,
-    stockLeft: 0,
-    newestOrder: 11,
-    categories: ['all-products'],
+    id: 'saas-dashboard-ui-kit',
+    slug: 'saas-dashboard-ui-kit',
+    name: 'SaaS Dashboard UI Kit',
+    badge: '',
+    price: 400,
+    originalPrice: null,
+    inStock: true,
+    stockLeft: 9,
+    newestOrder: 2,
+    categories: ['all-products', 'ui-kits'],
     colors: [],
     sizes: [],
     images: [
-      'https://static.wixstatic.com/media/8ae7e3_88f2b76b55b54a5990edfa9d4c302eb6~mv2.jpg',
-      'https://static.wixstatic.com/media/8ae7e3_c15983ef09164538bf9bd82a98c4d173~mv2.jpg',
+      'https://static.wixstatic.com/media/8ae7e3_a331215b5a1847ac9d6fc13aa2548c5d~mv2.jpg',
+      'https://static.wixstatic.com/media/8ae7e3_a46c5c8c1f354e55b45aa00d2fe74200~mv2.jpg',
     ],
     description: [
-      'Collected series of printed photographic postcards curated by Studio Merge.',
+      'Analytics, charts, tables, and settings screens for SaaS products.',
+      'A full UI kit to speed up your dashboard development.',
     ],
   },
   {
-    id: 'merge-stickers-set',
-    slug: 'merge-stickers-set',
-    name: 'Merge Stickers Set',
+    id: 'admin-dashboard-template',
+    slug: 'admin-dashboard-template',
+    name: 'Admin Dashboard Template',
     badge: 'SALE',
-    price: 2,
-    originalPrice: 3,
+    price: 350,
+    originalPrice: 400,
     inStock: true,
-    stockLeft: 2,
-    newestOrder: 12,
-    categories: ['all-products', 'merch'],
-    colors: ['White', 'Black', 'Yellow'],
+    stockLeft: 6,
+    newestOrder: 1,
+    categories: ['all-products', 'ui-kits', 'apps'],
+    colors: [],
     sizes: [],
     images: [
-      'https://static.wixstatic.com/media/8ae7e3_a331215b5a1847ac9d6fc13aa2548c5d~mv2.jpg',
-      'https://static.wixstatic.com/media/8ae7e3_a934cff3385b4434be3dc257d7e161a9~mv2.jpg',
-    ],
-    description: [
-      'Add a playful touch to your everyday items with the Merge Sticker Set. Featuring iconic phrases like "Be Bold" and "No Compromise," these stickers reflect your fearless and unapologetic mindset.',
-      "Whether it's on your laptop, phone, or favorite accessories, they serve as subtle reminders of your bold identity. Get the set today and let your belongings speak for themselves.",
-    ],
-  },
-  {
-    id: 'merge-the-social-magazine-tee',
-    slug: 'merge-the-social-magazine-tee',
-    name: 'Merge — The Social Magazine Tee',
-    badge: 'SALE',
-    price: 20,
-    originalPrice: 25,
-    inStock: false,
-    stockLeft: 0,
-    newestOrder: 13,
-    categories: ['all-products', 'apparel', 'merch'],
-    colors: ['White'],
-    sizes: ['Medium', 'Large', 'Extra-Large'],
-    images: [
       'https://static.wixstatic.com/media/8ae7e3_a46c5c8c1f354e55b45aa00d2fe74200~mv2.jpg',
-      'https://static.wixstatic.com/media/8ae7e3_31dc20ac253548c4bf66903c7d540e74~mv2.jpg',
+      'https://static.wixstatic.com/media/8ae7e3_c5d09fe999634a11afec2c21ca5dd32f~mv2.png',
     ],
     description: [
-      'White cotton tee celebrating Merge — The Social Magazine with signature editorial back print.',
+      'User management, data tables, and reporting screens for admin panels.',
+      'Ship your admin panel faster with this production-ready template.',
     ],
   },
 ];
@@ -599,610 +424,595 @@ export const STORE_PRODUCTS = [
 export const BLOG_CATEGORIES = [
   { slug: 'all', label: 'All Posts', path: '/blog' },
   {
-    slug: 'creative-business',
-    label: 'Creative Business',
-    path: '/blog/categories/creative-business',
+    slug: 'company',
+    label: 'Company News',
+    path: '/blog/categories/company',
+  },
+  {
+    slug: 'web-apps',
+    label: 'Web & Apps',
+    path: '/blog/categories/web-apps',
+  },
+  {
+    slug: 'film',
+    label: 'Film & Animation',
+    path: '/blog/categories/film',
+  },
+  {
+    slug: 'marketing',
+    label: 'Marketing & SEO',
+    path: '/blog/categories/marketing',
   },
 ];
 
-const SOFIA_AVATAR =
+const ROO_AVATAR =
   'https://static.wixstatic.com/media/8ae7e3_32ba465c809346a982c78700b7443adc~mv2.jpg';
-const ANDRE_AVATAR =
-  'https://images-wixmp-7ef3383b5fd80a9f5a5cc686.wixmp.com/337c1ea1-1010-4554-a04a-6bfe73808fee/1682528232265-Studio%20Merge2.png/v1/fill/w_320,h_320/file.jpg';
 
 export const BLOG_POSTS = [
   {
-    slug: 'branding-an-amphitheatre-dug-straight-into-the-earth',
-    title: 'Branding an amphitheatre dug straight into the earth',
-    author: 'Sofia Coutinho',
-    authorAvatar: SOFIA_AVATAR,
+    slug: 'verseflix-season-one-launching-january-1',
+    title: 'Verseflix Season 01 is launching January 1',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Dec 2',
     readTime: '1 min read',
     views: 4,
     comments: 0,
     likes: 0,
-    category: 'all',
+    category: 'film',
     image:
       'https://static.wixstatic.com/media/8ae7e3_5089f60fd312470380eafcc3af6e954d~mv2.jpg/v1/fill/w_900,h_675,fp_0.50_0.50,q_90,enc_avif,quality_auto/8ae7e3_5089f60fd312470380eafcc3af6e954d~mv2.jpg',
     excerpt:
-      "The story behind TERRA26' Most event design comes with a massive environmental hangover: kilometers of single-use vinyl, temporary structures built from scratch, and dumpsters full of waste the Monday after the gates close. When the TERRA team brought us in for the festival's first edition at Quinta da Melhorada in Azinhaga, they flipped that script completely. Instead of building a venue, they grew and carved it directly into the land using regenerative agriculture, digging",
+      'The Bible, animated — Genesis to Revelation. Season 01 of Verseflix drops January 1, one story at a time.',
     body: [
-      "The story behind TERRA26' Most event design comes with a massive environmental hangover: kilometers of single-use vinyl, temporary structures built from scratch, and dumpsters full of waste the Monday after the gates close.",
-      "When the TERRA team brought us in for the festival's first edition at Quinta da Melhorada in Azinhaga, they flipped that script completely. Instead of building a venue, they grew and carved it directly into the land using regenerative agriculture, digging an open-air amphitheatre right out of the Ribatejo earth.",
-      'Our visual identity System mirrored that physical philosophy: modular structures, reusable typography totems, earthy gradients pulled directly from crops, soil, and limestone, and a signage language meant to coexist with the landscape rather than overpower it.',
+      'Verseflix is our animated film project covering the Bible story by story, from Genesis to Revelation.',
+      'Season 01 launches January 1 with the first stories animated and ready to watch. Every season after that follows the same rhythm — new chapters, new worlds, new drops.',
+      'Follow the project on the Playground page and join the waitlist to get notified the moment Season 01 goes live.',
     ],
   },
   {
-    slug: 'thestorybehindmargi',
-    title: 'From spreadsheet chaos to building our own app',
-    author: 'Sofia Coutinho',
-    authorAvatar: SOFIA_AVATAR,
+    slug: 'how-we-build-websites-that-load-fast',
+    title: 'How we build websites that actually load fast',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Sep 16',
     readTime: '1 min read',
     views: 27,
     comments: 0,
     likes: 1,
-    category: 'all',
+    category: 'web-apps',
     image:
       'https://static.wixstatic.com/media/8ae7e3_4d02cfd0f3c14e83826ee53a26c15725~mv2.jpg/v1/fill/w_900,h_675,fp_0.50_0.50,q_90,enc_avif,quality_auto/8ae7e3_4d02cfd0f3c14e83826ee53a26c15725~mv2.jpg',
     excerpt:
-      'The story behind Margi Running a Studio usually meant drowning in a bunch of different spreadsheets and calling our accountant just to answer one simple question: "Are we doing ok?" When European summer hit and client inboxes froze, we used the quiet studio hours to tackle our back-office chaos. That spreadsheet cleanup spiraled into testing AI tools, which spiraled into building Margi, our custom business workspace designed for creatives who never went to business school. We',
+      'Speed is a feature, not an afterthought. Here is the checklist we run on every site we ship.',
     body: [
-      'The story behind Margi Running a Studio usually meant drowning in a bunch of different spreadsheets and calling our accountant just to answer one simple question: "Are we doing ok?"',
-      'When European summer hit and client inboxes froze, we used the quiet studio hours to tackle our back-office chaos. That spreadsheet cleanup spiraled into testing AI tools, which spiraled into building Margi, our custom business workspace designed for creatives who never went to business school.',
-      'We opened the doors to our Playground community during Playground Sessions #02 to share the honest workflow behind designing internal tooling that actually fits how a design studio operates day to day.',
+      'A beautiful website that takes eight seconds to load is a website nobody visits. Speed is a feature, and we treat it like one.',
+      'On every project we compress assets, lazy-load images, keep bundles lean, and test on real devices before handover.',
+      'Whether it is a marketing site, a web app, or an online store — if it loads fast, it converts better. That is the standard we hold ourselves to.',
     ],
   },
   {
-    slug: 'constraints-don-t-kill-good-design-they-just-filter-out-the-lazy-ideas',
-    title: "Constraints don't kill good design. They just filter out the lazy ideas.",
-    author: 'Sofia Coutinho',
-    authorAvatar: SOFIA_AVATAR,
+    slug: 'why-testing-is-the-most-underrated-service',
+    title: 'Why software testing is the most underrated service',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Jul 17',
     readTime: '1 min read',
     views: 47,
     comments: 0,
     likes: 3,
-    category: 'all',
+    category: 'web-apps',
     image:
       'https://static.wixstatic.com/media/8ae7e3_66808c455ab84b2fb32b097dbb43b874~mv2.jpg/v1/fill/w_900,h_675,fp_0.50_0.50,q_90,enc_avif,quality_auto/8ae7e3_66808c455ab84b2fb32b097dbb43b874~mv2.jpg',
     excerpt:
-      'A case study for labsummit2026 Gathering a bold, award-worthy moodboard on a screen is the easy part. The real test begins the moment you step into a massive physical venue and the production budget hits. Too often, hard financial limits and intense logistical demands mean settling for cheap materials, flat designs, and boring roll-ups that completely dilute the original creative vision. When we started physical production for labsummit 2026, our team was handed an absolute l',
+      'Most teams test at the end. We think testing should start on day one — here is why it saves you money.',
     body: [
-      'A case study for labsummit2026 Gathering a bold, award-worthy moodboard on a screen is the easy part. The real test begins the moment you step into a massive physical venue and the production budget hits.',
-      'Too often, hard financial limits and intense logistical demands mean settling for cheap materials, flat designs, and boring roll-ups that completely dilute the original creative vision. When we started physical production for labsummit 2026, our team treated every logistical boundary as a compositional rule.',
-      'By modularizing panel sizes, stacking geometric colour blocks, and re-thinking standard truss structures, the venue experience stayed unmistakable without exploding fabrication costs.',
+      'Every bug found after launch costs ten times more than the same bug found in development.',
+      'That is why software testing is one of the core services at Roolimits — we test apps and websites through the whole build, not just before release.',
+      'Good testing is invisible when it works. The user never sees the crashes, the broken flows, or the edge cases we caught first.',
     ],
   },
   {
-    slug: 'they-don-t-even-need-our-source-files-anymore',
-    title: "They don't even need our source files anymore",
-    author: 'Sofia Coutinho',
-    authorAvatar: SOFIA_AVATAR,
+    slug: 'ai-is-changing-how-we-build-websites',
+    title: 'AI is changing how we build websites — here is how we use it',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Jul 9',
     readTime: '2 min read',
     views: 21,
     comments: 0,
     likes: 1,
-    category: 'all',
+    category: 'web-apps',
     mediaType: 'carousel',
     image:
       'https://static.wixstatic.com/media/337c1e_46793064885945bc9a07b2254849b3ac~mv2.jpeg/v1/fill/w_900,h_675,fp_0.50_0.50,q_90,enc_avif,quality_auto/337c1e_46793064885945bc9a07b2254849b3ac~mv2.jpeg',
     excerpt:
-      'Notes from Playground Sessions #01: AI vs. Creative Contracts We recently watched a 15k project shrink by a third because a client used Claude AI to build a "good enough" website straight from our pitch deck screenshots. They completely bypassed the rollout phase and our ultimate financial leverage: holding the final deliverables until the invoice is paid. It was a blind spot we had never even considered until it happened to us. Historically, your biggest protection as a desi',
+      'AI tools are everywhere. Here is where they genuinely speed up our work — and where the human touch still wins.',
     body: [
-      'Notes from Playground Sessions #01: AI vs. Creative Contracts We recently watched a 15k project shrink by a third because a client used Claude AI to build a "good enough" website straight from our pitch deck screenshots.',
-      'They completely bypassed the rollout phase and our ultimate financial leverage: holding the final deliverables until the invoice is paid. It was a blind spot we had never even considered until it happened to us.',
-      'During Playground Sessions #01, we unpacked how creative scopes, pitch decks, licensing terms, and milestone structures need to evolve now that visual prototypes are minutes away from runnable code.',
+      'AI tools have changed our workflow fast. Prototyping, copy drafts, image concepts, code scaffolding — all of it is quicker now.',
+      "But speed is not the same as quality. A generated first draft still needs a designer's eye, a developer's judgment, and a human who understands the client.",
+      'At Roolimits we use AI as leverage, not as a replacement. The work still gets built by people who care about the details.',
     ],
   },
   {
-    slug: 'optimisation-is-killing-the-fun',
-    title: 'Optimisation is killing the fun',
-    author: 'André Da Silva',
-    authorAvatar: ANDRE_AVATAR,
+    slug: 'building-apps-people-actually-use',
+    title: 'Building apps people actually use',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Apr 1',
     readTime: '1 min read',
     views: 50,
     comments: 0,
     likes: 1,
-    category: 'all',
+    category: 'web-apps',
     image:
       'https://static.wixstatic.com/media/8ae7e3_c04c5d21e7774334b12d40ef3039077c~mv2.jpg/v1/fill/w_900,h_675,fp_0.50_0.50,q_90,enc_avif,quality_auto/8ae7e3_c04c5d21e7774334b12d40ef3039077c~mv2.jpg',
     excerpt:
-      'On sunny afternoons in Porto, the fast growth trap, and celebrating 5 years of resistance Last Sunday, while walking around downtown Porto, we were hit by something rare. The streets were closed to cars, and what remained was a scene that felt like it belonged to another decade. Adults playing and dancing together, children skipping rope, and giant board games scattered across the pavement. There was no marketing in sight, no end goal other than to enjoy the soft sunny day. I',
+      'From on-demand services to e-commerce, here is what separates an app people download from an app people delete.',
     body: [
-      'On sunny afternoons in Porto, the fast growth trap, and celebrating 5 years of resistance Last Sunday, while walking around downtown Porto, we were hit by something rare.',
-      'The streets were closed to cars, and what remained was a scene that felt like it belonged to another decade. Adults playing and dancing together, children skipping rope, and giant board games scattered across the pavement. There was no marketing in sight, no end goal other than to enjoy the soft sunny day.',
-      'Five years into running Studio Merge, resisting the impulse to optimise every quiet moment into a funnel is what keeps the work honest and alive.',
+      "We have shipped apps for on-demand services, e-commerce, fitness, and more. The pattern is always the same: the apps that survive are the ones that respect the user's time.",
+      'Fast onboarding, obvious navigation, no clutter. Every screen earns its place.',
+      'If your idea needs an app, we would love to hear it — the Playground is where the next one starts.',
     ],
   },
   {
-    slug: 'this-is-where-things-start-to-get-tricky',
-    title: 'This is where things start to get tricky...',
-    author: 'Sofia Coutinho',
-    authorAvatar: SOFIA_AVATAR,
+    slug: 'the-middle-of-every-project-is-where-the-work-happens',
+    title: 'The middle of every project is where the real work happens',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Mar 16',
     readTime: '1 min read',
     views: 89,
     comments: 0,
     likes: 2,
-    category: 'all',
+    category: 'company',
     image:
       'https://static.wixstatic.com/media/8ae7e3_ce981893002d4ca8a737ac5f51115156~mv2.png/v1/fill/w_900,h_675,fp_0.50_0.50,q_95,enc_avif,quality_auto/8ae7e3_ce981893002d4ca8a737ac5f51115156~mv2.png',
     excerpt:
-      'The Studio shares a raw look at the creative struggle, the "strategic slur" trap, and why the "99% perspiration" rule finally felt real.',
+      'The kickoff is exciting. The launch is celebrated. But the unglamorous middle is where projects are actually won.',
     body: [
-      'The Studio shares a raw look at the creative struggle, the "strategic slur" trap, and why the "99% perspiration" rule finally felt real.',
-      'Every project hits an unglamorous middle chapter where the initial spark fades, the easy ideas fail on contact with reality, and only steady iteration pushes the visual world across the finish line.',
+      'Every project has a honeymoon phase — the pitch lands, the moodboard sings, everyone is sure it will be easy.',
+      'Then comes the middle: feedback rounds, edge cases, the tenth revision of a button. This is where most teams cut corners.',
+      'This is where we do not. The middle is where a good project becomes a great one — and where "no limits" stops being a slogan and starts being a standard.',
     ],
   },
   {
-    slug: 'the-art-of-the-moodboard',
-    title: 'The Art of the Moodboard',
-    author: 'Sofia Coutinho',
-    authorAvatar: SOFIA_AVATAR,
+    slug: 'how-we-plan-an-animated-film-season',
+    title: 'How we plan an animated film season',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Mar 2',
     readTime: '1 min read',
     views: 76,
     comments: 0,
     likes: 3,
-    category: 'all',
+    category: 'film',
     image:
       'https://static.wixstatic.com/media/8ae7e3_07527438c5b24fcd95d58b3b077c5515~mv2.png/v1/fill/w_900,h_675,fp_0.50_0.50,q_95,enc_avif,quality_auto/8ae7e3_07527438c5b24fcd95d58b3b077c5515~mv2.png',
     excerpt:
-      'Discover how o Studio Merge uses collaborative moodboarding to build brand trust and eliminate client anxiety. No flashy reveals, just logic-driven design.',
+      'Verseflix covers Genesis to Revelation across seasonal releases. Here is how a season gets made.',
     body: [
-      'Discover how Studio Merge uses collaborative moodboarding to build brand trust and eliminate client anxiety. No flashy reveals, just logic-driven design.',
-      'Instead of vanishing behind closed studio doors for weeks, we bring founders into shared reference boards early so typography, texture, and cultural taste become a shared language.',
+      'An animated season is not one big video — it is a pipeline of stories, each with its own script, boards, animation, and sound.',
+      'For Verseflix we plan season by season: pick the stories, break them into episodes, then produce them one at a time so quality never slips.',
+      'Season 01 starts January 1. Behind-the-scenes updates will live here and on the Playground pages.',
     ],
   },
   {
-    slug: 'why-studio-merge-plays-the-long-game',
-    title: 'Why Studio Merge plays the long game (and why you should too). ⏳',
-    author: 'Sofia Coutinho',
-    authorAvatar: SOFIA_AVATAR,
+    slug: 'why-we-play-the-long-game',
+    title: 'Why Roolimits plays the long game (and why you should too)',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Feb 18',
     readTime: '1 min read',
     views: 46,
     comments: 0,
     likes: 2,
-    category: 'all',
+    category: 'company',
     image:
       'https://static.wixstatic.com/media/8ae7e3_2d25503c1d664fbdafd7f0bd0613ac15~mv2.png/v1/fill/w_900,h_675,fp_0.50_0.50,q_95,enc_avif,quality_auto/8ae7e3_2d25503c1d664fbdafd7f0bd0613ac15~mv2.png',
     excerpt:
-      'In the design world, there’s a toxic obsession with "The Big Reveal." Big agencies love the drama of swooping in, dropping a flashy presentation full of disruptive buzzwords, and pushing a client to change everything overnight. While that works for some, for us at Studio Merge, it often feels like proposing on a first date. 🚩',
+      'Quick wins are easy to sell. We would rather build something that still works — and still looks right — two years later.',
     body: [
-      'In the design world, there’s a toxic obsession with "The Big Reveal." Big agencies love the drama of swooping in, dropping a flashy presentation full of disruptive buzzwords, and pushing a client to change everything overnight. While that works for some, for us at Studio Merge, it often feels like proposing on a first date.',
-      'Playing the long game means building visual systems designed to evolve cleanly across years, teams, and mediums rather than peaking in a single pitch slide.',
+      'Anyone can ship something fast and call it done. The harder question is whether it still works next year.',
+      'At Roolimits we build websites, apps, and brands designed to last — systems that can grow with the business instead of being replaced by it.',
+      'Playing the long game means every project is an investment, not just a deliverable.',
     ],
   },
   {
-    slug: 'transforming-club-thrive-s-brand-identity-with-studio-merge',
-    title: 'Transforming Club Thrive’s Brand Identity with Studio Merge',
-    author: 'André Da Silva',
-    authorAvatar: ANDRE_AVATAR,
+    slug: 'building-kicks-a-sneaker-ecommerce-store',
+    title: 'Building Kicks: a sneaker e-commerce store',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Feb 5',
     readTime: '1 min read',
     views: 27,
     comments: 0,
     likes: 2,
-    category: 'all',
+    category: 'web-apps',
     mediaType: 'video',
     image:
       'https://static.wixstatic.com/media/8ae7e3_9533b20944694b1ca171e547e3fd25ebf000.jpg/v1/fill/w_900,h_675,fp_0.50_0.50,q_90,enc_avif,quality_auto/8ae7e3_9533b20944694b1ca171e547e3fd25ebf000.jpg',
-    excerpt: 'Big Moves Call For Bold Brands',
+    excerpt: 'Sneakers drop fast. The store has to be faster.',
     body: [
-      'Big Moves Call For Bold Brands — working closely with Kate Stirling to shape Club Thrive from an early coaching practice into an unmistakable, editorial brandworld.',
-      'From tactile colour palettes and motion direction to a calm digital home, every detail was built to reflect clarity and human connection.',
+      'Kicks is a sneaker e-commerce project we built around one idea: drops are moments, and the site has to move at the speed of the hype.',
+      'Clean product pages, fast checkout, and a mobile-first layout — because most sneaker buyers are shopping from their phones.',
+      'See more of the project in our Work inventory.',
     ],
   },
   {
-    slug: 'proactive-brand-amplifying-an-event-agency-s-identity',
-    title: "Proactive Brand - Amplifying an Event Agency's Identity",
-    author: 'André Da Silva',
-    authorAvatar: ANDRE_AVATAR,
+    slug: 'billstation-payments-what-we-built',
+    title: 'BillStation Payments: what we built',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Feb 5',
     readTime: '2 min read',
     views: 54,
     comments: 0,
     likes: 2,
-    category: 'all',
+    category: 'web-apps',
     image:
       'https://static.wixstatic.com/media/8ae7e3_9c031378e2ea47caaa73114bb7a324db~mv2.png/v1/fill/w_900,h_675,fp_0.50_0.50,q_95,enc_avif,quality_auto/8ae7e3_9c031378e2ea47caaa73114bb7a324db~mv2.png',
-    excerpt: 'Not Every Agency Is Boring',
+    excerpt: 'A payments platform needs to feel effortless. Here is how we approached it.',
     body: [
-      'Not Every Agency Is Boring — how a unified visual system, playful typography, and digital presence drove 350% brand growth for Proactive Brand.',
+      'BillStation is a payments platform — the kind of product where trust is everything and friction is the enemy.',
+      'We focused on clarity: plain-language flows, secure-feeling checkout, and dashboards that show the numbers people actually care about.',
+      'Payments software is unforgiving, which is exactly why it is the kind of project we love.',
     ],
   },
   {
-    slug: 'labsummit-building-a-brand-for-the-future-of-laboratories-with-studio-merge',
-    title: 'labsummit - Building a Brand for the Future of Laboratories with Studio Merge',
-    author: 'André Da Silva',
-    authorAvatar: ANDRE_AVATAR,
+    slug: 'the-second-film-is-in-production',
+    title: 'Our second film is officially in production',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
     date: 'Feb 3',
     readTime: '3 min read',
     views: 22,
     comments: 0,
     likes: 1,
-    category: 'all',
+    category: 'film',
     image:
       'https://static.wixstatic.com/media/8ae7e3_90a777196a43484797913a0e8a3bf28b~mv2.png/v1/fill/w_900,h_675,fp_0.50_0.50,q_95,enc_avif,quality_auto/8ae7e3_90a777196a43484797913a0e8a3bf28b~mv2.png',
-    excerpt: 'Amazing moments deserve new and powerful visuals',
+    excerpt: 'Verseflix is not our only film. Here is what we are making next.',
     body: [
-      'Amazing moments deserve new and powerful visuals — scaling an international scientific summit from 500 projected attendees to triple participation across spatial signage, stage identity, and digital touchpoints.',
+      'Verseflix is the film everyone is waiting for — but it is not the only thing we are animating.',
+      "Our second project is a film about Manchester United's current season. It was, frankly, bad enough to deserve its own movie.",
+      'Working title is still being decided. Follow along on the Playground pages for updates.',
     ],
   },
   {
-    slug: 'festas-de-s%C3%A3o-pedro-p%C3%B3voa-de-varzim-a-fresh-take-on-tradition',
-    title: 'Festas de São Pedro Póvoa de Varzim - A Fresh Take on Tradition',
-    author: 'André Da Silva',
-    authorAvatar: ANDRE_AVATAR,
-    date: 'Sep 1, 2023',
+    slug: 'why-seo-still-matters-in-2026',
+    title: 'Why SEO still matters more than ever',
+    author: 'Roolimits',
+    authorAvatar: ROO_AVATAR,
+    date: 'Sep 1',
     readTime: '2 min read',
     views: 20,
     comments: 0,
     likes: 1,
-    category: 'all',
+    category: 'marketing',
     image:
       'https://static.wixstatic.com/media/8ae7e3_cf6f7fecb1fa409d900ea0d87bb95288~mv2.jpg/v1/fill/w_900,h_675,fp_0.50_0.50,q_90,enc_avif,quality_auto/8ae7e3_cf6f7fecb1fa409d900ea0d87bb95288~mv2.jpg',
-    excerpt: 'Where traditional meets Design',
+    excerpt: 'Social posts fade in a day. Search traffic compounds for years. Here is how we handle SEO.',
     body: [
-      'Where traditional meets Design — bridging maritime heritage in Póvoa de Varzim with bold contemporary street poster aesthetics and vibrant city-wide illustration.',
+      'A great post on social media dies in 48 hours. A page that ranks on Google keeps working for years.',
+      'SEO is one of our core services because it is the only marketing channel that compounds — every article, every fix, every improvement builds on the last.',
+      'We handle technical SEO, content structure, and on-page optimisation as part of every website we build.',
     ],
   },
 ];
 
 export const CONTACT_FAQS = [
   {
-    id: 'faq-porto',
-    question: 'Do I need to be in Porto to work with you?',
+    id: 'faq-location',
+    question: 'Do I need to be in a specific city to work with Roolimits?',
     answers: [
-      'Not at all. Our physical design studio is in Porto (at the iconic Mota Galiza building), but our work is borderless. We collaborate digitally with clients worldwide. (Though if you are in town looking for a graphic designer, the coffee is on us).',
+      'Not at all. We work with clients remotely — all you need is a clear idea and an internet connection. Discovery calls, reviews, and handovers all happen online, wherever you are.',
     ],
   },
   {
     id: 'faq-size',
-    question: 'I’m not a big brand yet. Can we still work together?',
+    question: 'I\u2019m not a big company yet. Can we still work together?',
     answers: [
-      "Absolutely. We don't judge by size; we judge by attitude. As a branding studio, we have built visual universes for massive heritage brands and niche cultural projects alike. Whether you are scaling a startup or refreshing an established company, if you have a good idea, we want to help you build it.",
+      "Absolutely. We don't judge by size; we judge by the project. We have built websites, apps, and films for startups, creators, and growing businesses alike. If you have something worth building, we want to hear about it.",
     ],
   },
   {
     id: 'faq-brief',
-    question: 'I have a vague idea, but no concrete brief. Can I email you?',
+    question: 'I have a vague idea, but no concrete brief. Can I still reach out?',
     answers: [
-      'That is our favorite place to start. We specialise in creative direction that turns "vague ideas" into showstopping visuals. We exist at the intersection of strategy and chaos, which means we can help you define the brief and the user experience before we design it.',
+      'That is our favorite place to start. Half of what we build begins as a rough idea — "I need a website that does X" or "I want an app for Y". Tell us what you are trying to achieve and we will help shape it into a real plan.',
     ],
   },
   {
-    id: 'faq-logo',
-    question: '"I just need a logo." Can you do that?',
+    id: 'faq-services',
+    question: 'What services do you actually offer?',
     answers: [
-      'We believe a logo works best when it has a home. That’s why we focus on building complete Visual Identity Systems rather than just isolated symbols. However, every universe starts somewhere. If you are ready to build a cohesive brand strategy, we are ready to start with the mark.',
+      'We build websites and web apps, mobile apps, social media management, SEO, software testing, and animated films — including Verseflix, our animated Bible story series launching January 1. If it lives on the internet or on a screen, we can probably build it.',
     ],
   },
   {
     id: 'faq-budget',
-    question: 'How does the budget work?',
+    question: 'How does pricing work?',
     answers: [
-      "We tailor the work to your reality. Because we are a flexible creative agency, we can scale our team up for the giants or streamline it for smaller budgets. We don't believe high-end design strategy should be locked away for a lucky few. Request a quote based on what you have, and we’ll tell you what we can make.",
+      'Every project is different, so we price it that way. Websites and apps are quoted per project based on scope, and our template store starts at $100 for instant downloads. Use the form below with your budget range and we will tell you honestly what is possible.',
     ],
   },
   {
     id: 'faq-payments',
     question: 'How do payments work? Can I pay in instalments?',
     answers: [
-      "We believe the finances shouldn't kill the creative flow. For larger projects, we are happy to structure the investment into instalments. We typically align these payments with key project milestones, keeping the cash flow healthy while we build the universe.",
-      'Every value presented by Studio Merge, in any way, is subjected to VAT.',
+      'For larger projects we are happy to structure payments around milestones — a deposit to start, then payments as key stages are delivered. For store templates, payment is instant and download is immediate.',
+    ],
+  },
+  {
+    id: 'faq-timeline',
+    question: 'How long does a project take?',
+    answers: [
+      'It depends on the scope. A template-based site can be ready in days; a custom web app or animated film takes weeks to months. We give you a realistic timeline in the proposal — no vague promises.',
     ],
   },
   {
     id: 'faq-hiring',
-    question: 'Are you hiring creatives?',
+    question: 'Are you hiring?',
     answers: [
-      'The playground is always open for the right talent. If you are a graphic designer, web developer, or strategist obsessed with creating, send your portfolio to the email below. We might not be looking today, but we are always looking for tomorrow.',
-    ],
-  },
-  {
-    id: 'faq-recording',
-    question: 'Do you record your meetings?',
-    answers: [
-      'Yes. Every meeting that we have, with or without clients is recorded. When you accept a meeting with us, independent of the platform, you agree with us recording and saving the recording, for not only quality assurance but also to protect both parties.',
+      'We are always open to working with talented people. If you are a developer, designer, animator, or marketer who wants to build without limits, send your work through the form below and we will keep you in mind for the right project.',
     ],
   },
 ];
 
 export const WORK_FEATURED_CARDS = [
   {
-    id: 'work-europride',
-    slug: 'europride',
-    title: 'Europride',
-    tags: 'Branding, Event Design, Social Media, Creative Direction',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_6f679f85635945d3b4fa4089b9ff47b3~mv2.jpg/v1/fill/w_1674,h_1010,fp_0.48_0.52,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/StudioMerge_EuroPride-2281.jpg',
-    objectPosition: '48% 52%',
-    year: '2025',
-    client: 'EuroPride Lisboa',
-    summary:
-      'Bold environmental graphics, wayfinding, social direction, and city-wide identity system for EuroPride Lisbon.',
-  },
-  {
-    id: 'work-share',
-    slug: 'share',
-    title: 'SHARE',
-    tags: 'Web Design, Web Development, Creative Direction, Branding',
+    id: 'work-tently',
+    slug: 'tently-marketing-site',
+    title: 'Tently',
+    tags: 'Marketing Website, Web App, Admin Dashboard',
     image:
       'https://static.wixstatic.com/media/8ae7e3_8a699906c0c94c5d8d0e4a4c1e6acaa9~mv2.png/v1/fill/w_1674,h_1010,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Strategy%20deck.png',
     objectPosition: '50% 50%',
     year: '2025',
-    client: 'SHARE Dance Workshops',
+    client: 'Tently',
     summary:
-      'Complete brandworld, poster series, ticketing experience, and custom web platform made for dancers by dancers.',
+      'Full digital product — marketing site, web app, and admin dashboard designed and built by Roolimits.',
   },
   {
-    id: 'work-horizonte',
-    slug: 'horizonte-poster',
-    title: 'Horizonte',
-    tags: 'Poster Design, Infographics',
+    id: 'work-billstation',
+    slug: 'billstation-payments',
+    title: 'BillStation Payments',
+    tags: 'Website, Web Development, Payments',
+    image:
+      'https://static.wixstatic.com/media/8ae7e3_6f679f85635945d3b4fa4089b9ff47b3~mv2.jpg/v1/fill/w_1674,h_1010,fp_0.48_0.52,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/StudioMerge_EuroPride-2281.jpg',
+    objectPosition: '50% 50%',
+    year: '2025',
+    client: 'BillStation',
+    summary:
+      'A payments platform website designed and developed end-to-end — from concept to launch.',
+  },
+  {
+    id: 'work-koutras',
+    slug: 'koutras-the-gym-fitness',
+    title: 'Koutras The Gym & Fitness',
+    tags: 'Website, Fitness Brand, Web Development',
     image:
       'https://static.wixstatic.com/media/8ae7e3_60433f07d0de4d5e834e419cc1585b43~mv2.jpg/v1/fill/w_1674,h_1010,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC09163.jpg',
     objectPosition: '50% 50%',
     year: '2025',
-    client: 'Horizonte',
+    client: 'Koutras',
     summary:
-      'Tactile Swiss-grid editorial posters and infographic systems exploring spatial typography in print.',
+      'A bold fitness brand website built to convert visitors into members.',
   },
   {
-    id: 'work-confellows',
-    slug: 'confellows',
-    title: 'Confellows',
-    tags: 'Branding, Creative Direction, Photo, Video, Campaign Design',
+    id: 'work-airportride',
+    slug: 'airportride247-website',
+    title: 'AirportRide247',
+    tags: 'Website, Mobile App, Backend',
     image:
       'https://static.wixstatic.com/media/8ae7e3_5ea4df6ff96044a0972d581be9e0b540~mv2.jpg/v1/fill/w_1674,h_1010,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%C2%A9mosca_confellows_photo-7882.jpg',
     objectPosition: '50% 50%',
-    year: '2024',
-    client: 'Confellows',
+    year: '2025',
+    client: 'AirportRide247',
     summary:
-      'End-to-end brand identity, campaign photography, film production, and art direction for Confellows.',
+      'Website, mobile app, and backend — a complete ride-booking product built by one team.',
   },
 ];
 
 export const WORK_INVENTORY = [
   {
-    id: 'terra26',
+    id: 'billstation',
+    year: '2025',
+    title: 'BillStation Payments',
+    slug: 'billstation-payments',
+    disciplines: 'Website, Web Development, Payments Platform',
+    previewImage: '/portfolio/projects/billstation-payments/billstation-payments-section-01.webp',
+  },
+  {
+    id: 'tently',
+    year: '2025',
+    title: 'Tently',
+    slug: 'tently-marketing-site',
+    disciplines: 'Marketing Website, Web App, Admin Dashboard',
+    previewImage: '/portfolio/projects/tently-marketing-site/tently-marketing-site-section-01.webp',
+  },
+  {
+    id: 'cyrus-entertainment',
+    year: '2025',
+    title: 'Cyrus Entertainment',
+    slug: 'cyrus-entertainment',
+    disciplines: 'Website, Web Development, Branding',
+    previewImage: '/portfolio/projects/cyrus-entertainment/cyrus-entertainment-section-01.webp',
+  },
+  {
+    id: 'cyruspim',
+    year: '2025',
+    title: 'CyrusPIM Management',
+    slug: 'cyruspim-management',
+    disciplines: 'Web Application, Management Platform, Web Development',
+    previewImage: '/portfolio/projects/cyruspim-management/cyruspim-management-section-01.webp',
+  },
+  {
+    id: 'esecondary',
+    year: '2025',
+    title: 'eSecondary EdTech AI',
+    slug: 'esecondary-edtech-ai',
+    disciplines: 'Website, EdTech Platform, AI',
+    previewImage: '/portfolio/projects/esecondary-edtech-ai/esecondary-edtech-ai-section-01.webp',
+  },
+  {
+    id: 'kicks',
+    year: '2025',
+    title: 'Kicks Sneaker E-commerce',
+    slug: 'kicks-sneaker-ecommerce',
+    disciplines: 'E-commerce Website, Web Development',
+    previewImage: '/portfolio/projects/kicks-sneaker-ecommerce/kicks-sneaker-ecommerce-section-01.webp',
+  },
+  {
+    id: 'koutras',
+    year: '2025',
+    title: 'Koutras The Gym & Fitness',
+    slug: 'koutras-the-gym-fitness',
+    disciplines: 'Website, Fitness Brand, Web Development',
+    previewImage: '/portfolio/projects/koutras-the-gym-fitness/koutras-the-gym-fitness-section-01.webp',
+  },
+  {
+    id: 'loka',
+    year: '2025',
+    title: 'Loka Digital',
+    slug: 'loka-digital-website',
+    disciplines: 'Website, Product Pages, Delivery Platform',
+    previewImage: '/portfolio/projects/loka-digital-website/loka-digital-website-section-01.webp',
+  },
+  {
+    id: 'my-tax-filing',
+    year: '2025',
+    title: 'My Tax Filing',
+    slug: 'my-tax-filing',
+    externalUrl: 'https://www.mytaxfiling.com.ng/',
+    disciplines: 'Website, Fintech, Web Development',
+    previewImage: '/portfolio/projects/my-tax-filing/my-tax-filing-hero.webp',
+  },
+  {
+    id: 'myremsleep',
+    year: '2025',
+    title: 'MyRemSleep Shopify Pro',
+    slug: 'myremsleep-shopify-pro',
+    disciplines: 'Shopify Store, E-commerce, Web Development',
+    previewImage: '/portfolio/projects/myremsleep-shopify-pro/myremsleep-shopify-pro-section-01.webp',
+  },
+  {
+    id: 'workmen',
+    year: '2025',
+    title: 'Workmen Talents Jobs',
+    slug: 'workmen-talents-jobs',
+    disciplines: 'Website, Jobs Platform, Web Development',
+    previewImage: '/portfolio/projects/workmen-talents-jobs/workmen-talents-jobs-section-01.webp',
+  },
+  {
+    id: 'trustcore',
+    year: '2025',
+    title: 'TrustCore Advisory',
+    slug: 'trustcore-advisory-website',
+    disciplines: 'Website, Corporate, Web Development',
+    previewImage: '/portfolio/projects/trustcore-advisory-website/trustcore-advisory-website-section-01.webp',
+  },
+  {
+    id: 'accruesystems',
+    year: '2025',
+    title: 'AccrueSystems',
+    slug: 'accruesystems-website',
+    disciplines: 'Website, Web Application, Backend',
+    previewImage: '/portfolio/projects/accruesystems-website/accruesystems-website-section-01.webp',
+  },
+  {
+    id: 'aes-triplex',
+    year: '2025',
+    title: 'AES Triplex',
+    slug: 'aes-triplex-website',
+    disciplines: 'Website, Backend System, Web Development',
+    previewImage: '/portfolio/projects/aes-triplex-website/aes-triplex-website-section-01.webp',
+  },
+  {
+    id: 'airportride247',
+    year: '2025',
+    title: 'AirportRide247',
+    slug: 'airportride247-website',
+    disciplines: 'Website, Mobile App, Backend',
+    previewImage: '/portfolio/projects/airportride247-website/airportride247-website-booking.webp',
+  },
+  {
+    id: 'aura-trading',
+    year: '2025',
+    title: 'Aura Trading',
+    slug: 'aura-trading-website',
+    disciplines: 'Website, Trading Platform, Web Development',
+    previewImage: '/portfolio/projects/aura-trading-website/aura-trading-website-section-01.webp',
+  },
+  {
+    id: 'badepay',
+    year: '2025',
+    title: 'BadePay',
+    slug: 'badepay-website',
+    disciplines: 'Website, Mobile App, Backend, Fintech',
+    previewImage: '/portfolio/projects/badepay-website/badepay-website-about.webp',
+  },
+  {
+    id: 'gphi',
+    year: '2025',
+    title: 'GPHI',
+    slug: 'gphi-website',
+    disciplines: 'Website, Backend System, Web Development',
+    previewImage: '/portfolio/projects/gphi-website/gphi-website-section-01.webp',
+  },
+  {
+    id: 'rail-logistics',
+    year: '2025',
+    title: 'Rail Logistics',
+    slug: 'rail-logistics-frontend',
+    disciplines: 'Web Application, Logistics Platform, Web Development',
+    previewImage: '/portfolio/projects/rail-logistics-frontend/rail-logistics-frontend-section-01.webp',
+  },
+  {
+    id: 'castleymain',
     year: '2026',
-    title: "Terra'26",
-    slug: 'terra26',
-    disciplines:
-      'Branding, Event Design, Creative Direction, Communication Strategy, Wayfinding and Set Design',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_9cc16dbfebad45a8a609b72d491b5f87~mv2.png/v1/fill/w_970,h_1212,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Terra%20Portfolio-1.png',
-    aspect: '970 / 1212',
+    title: 'Castley Main',
+    slug: null,
+    externalUrl: 'https://castleymain.vercel.app/',
+    disciplines: 'Website, Web Development',
+    previewImage: null,
   },
   {
-    id: 'labsummit-2026',
+    id: 'grade-one-goods',
     year: '2026',
-    title: 'labsummit 2026',
-    slug: 'labsummit-2026',
-    disciplines:
-      'Branding, Event Design, Social Media, Creative Direction, Web Design, Web Development, Communication Strategy',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_ccec3056e5a74136a688937b42281cc9~mv2.jpeg/v1/fill/w_844,h_1120,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhatsApp%20Image%202025-12-17%20at%2017_52_35.jpeg',
-    aspect: '844 / 1120',
+    title: 'Grade One Goods',
+    slug: null,
+    externalUrl: 'https://grade-one-goods.vercel.app/',
+    disciplines: 'Website, E-commerce, Web Development',
+    previewImage: null,
   },
   {
-    id: 'artimanha',
+    id: 'kafedaki',
     year: '2026',
-    title: 'Artimanha',
-    slug: 'artimanha',
-    disciplines:
-      'Branding, Event Desig, Creative Direction, Web Design, Web Development, Communication Strategy',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_99cd6a1c388147d59d92471c6d82a960~mv2.png/v1/fill/w_956,h_638,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/outdoor.png',
-    aspect: '956 / 638',
+    title: 'Kafedaki',
+    slug: null,
+    externalUrl: 'https://kafedaki.vercel.app/',
+    disciplines: 'Website, Web Development',
+    previewImage: null,
   },
   {
-    id: 'share-inv',
-    year: '2025',
-    title: 'SHARE',
-    slug: 'share',
-    disciplines: 'Web Design, Web Development, Creative Direction, Branding',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_4adfaf7df50b4bc68aa22cdc15101153~mv2.png/v1/fill/w_1212,h_910,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202026-02-04%20at%2019_46_15.png',
-    aspect: '1212 / 910',
+    id: 'tandz',
+    year: '2026',
+    title: 'Tandz',
+    slug: null,
+    externalUrl: 'https://tandz.vercel.app/',
+    disciplines: 'Website, Web Development',
+    previewImage: null,
   },
   {
-    id: 'europride-inv',
-    year: '2025',
-    title: 'Europride',
-    slug: 'europride',
-    disciplines: 'Branding, Event Design, Social Media, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_31920fa4adf54edbb830191561ae5503~mv2.jpg/v1/fill/w_798,h_1198,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/StudioMerge_EuroPride-2305.jpg',
-    aspect: '798 / 1198',
-  },
-  {
-    id: 'anni-poppins',
-    year: '2025',
-    title: 'Anni Poppins',
-    slug: 'anni-poppins',
-    disciplines: 'Branding, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_61812a7aec6c43c39929f7c9ae4c372b~mv2.png/v1/fill/w_968,h_1212,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/carrousel1.png',
-    aspect: '968 / 1212',
-  },
-  {
-    id: 'silliss',
-    year: '2025',
-    title: 'SILLISS',
-    slug: 'sillis',
-    disciplines: 'Web Design, Web Development',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_994747720ec945b59e82e73a9988b34e~mv2.png/v1/fill/w_1360,h_852,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202026-02-04%20at%2019_36_25.png',
-    aspect: '1360 / 852',
-  },
-  {
-    id: 'horizonte-inv',
-    year: '2025',
-    title: 'Horizonte',
-    slug: 'horizonte-poster',
-    disciplines: 'Poster Design, Infographics',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_bc7b4faaef3b435889429525e1f62af8~mv2.jpg/v1/fill/w_808,h_1212,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC09207.jpg',
-    aspect: '808 / 1212',
-  },
-  {
-    id: 'ambidata',
-    year: '2025',
-    title: 'Ambidata',
-    slug: 'ambidata',
-    disciplines:
-      'Branding, Creative Direction, Web Design, Web Development, Social Media, Communication Strategy',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_90a777196a43484797913a0e8a3bf28b~mv2.png/v1/fill/w_1212,h_806,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/280.png',
-    aspect: '1212 / 806',
-  },
-  {
-    id: 'labsummit-2024',
-    year: '2024',
-    title: 'labsummit 2024',
-    slug: 'labsummit-2024',
-    disciplines:
-      'Branding, Event Design, Social Media, Creative Direction, Web Design, Web Development, Communication Strategy',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_4b7681f79d8c4d338d340b1f23315091~mv2.png/v1/fill/w_970,h_1212,fp_0.87_0.32,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/13.png',
-    aspect: '970 / 1212',
-  },
-  {
-    id: 'confellows-inv',
-    year: '2024',
-    title: 'Confellows',
-    slug: 'confellows',
-    disciplines: 'Branding, Creative Direction, Photo, Video, Campaign Design',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_5290f3b2609142ef980f3f03015809b2~mv2.jpg/v1/fill/w_808,h_1212,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/RODRIGORODRIGUES2026_ig_barbasdomonte__JX09495.jpg',
-    aspect: '808 / 1212',
-  },
-  {
-    id: 'club-thrive',
-    year: '2024',
-    title: 'Club Thrive',
-    slug: 'club-thrive',
-    disciplines: 'Branding, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_5441761c2b1f4e6f9fba8529bdd3497c~mv2.png/v1/fill/w_968,h_1212,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/CLUBTHRIVE%20TEE.png',
-    aspect: '968 / 1212',
-  },
-  {
-    id: 'tribeca-lisbon-inv',
-    year: '2024',
-    title: 'Tribeca Festival Lisbon',
-    slug: 'tribeca-lisbon',
-    disciplines: 'Branding, Event Design, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_aa6f5e2f5703491c992014ea6509b058~mv2.png/v1/fill/w_1212,h_804,fp_0.32_0.54,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/4%202.png',
-    aspect: '1212 / 804',
-  },
-  {
-    id: 'bam-and-boo',
-    year: '2024',
-    title: 'BAM & BOO',
-    slug: 'bam-and-boo',
-    disciplines: 'Web Design',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_ec4e916f6bb8425390712fd7835f6086~mv2.png/v1/fill/w_1010,h_1004,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202026-02-04%20at%2019_40_20.png',
-    aspect: '1010 / 1004',
-  },
-  {
-    id: 'shortwave',
-    year: '2024',
-    title: 'Shortwave',
-    slug: 'temaplte-work',
-    disciplines: 'Branding, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_32943dd682c146bc9341575f0c91d81c~mv2.png/v1/fill/w_1212,h_990,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/cd%20back_site.png',
-    aspect: '1212 / 990',
-  },
-  {
-    id: 'sao-pedro-inv',
-    year: '2023',
-    title: 'São Pedro Póvoa de Varzim',
-    slug: 'são-pedro-',
-    disciplines: 'Branding, Event Design, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_80453bb832a04e9ca68ec2a0a3e14e70~mv2.jpg/v1/fill/w_1106,h_874,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_5576_1.jpg',
-    aspect: '1106 / 874',
-  },
-  {
-    id: 'mimosa',
-    year: '2023',
-    title: 'Mimosa 50 Anos',
-    slug: 'mimosa',
-    disciplines: 'Branding, Event Design, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_ac10da8c0f22475e81d09fbbefb94f2b~mv2.jpg/v1/fill/w_804,h_1212,fp_0.22_0.76,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_5674.jpg',
-    aspect: '804 / 1212',
-  },
-  {
-    id: 'proactive',
-    year: '2023',
-    title: 'Proactive',
-    slug: 'proactive',
-    disciplines: 'Branding, Creative Direction, Web Design, Web Development',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_9c031378e2ea47caaa73114bb7a324db~mv2.png/v1/fill/w_1166,h_656,fp_0.72_0.26,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/marca%20digital%20%E2%80%93%201.png',
-    aspect: '1166 / 656',
-  },
-  {
-    id: 'pereira-coutinho-advogados',
-    year: '2022',
-    title: 'Pereira Coutinho Advogados',
-    slug: 'pereira-coutinho-advogados',
-    disciplines: 'Branding, Creative Direction, Web Design, Web Development',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_5f6d022dbfe8470eaa084a7db7ddd0a8~mv2.png/v1/fill/w_1172,h_808,fp_0.75_0.45,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/28932040_af_489.png',
-    aspect: '1172 / 808',
-  },
-  {
-    id: 'festival-a-estrada',
-    year: '2021',
-    title: 'Festival A Estrada',
-    slug: 'festival-a-estrada',
-    disciplines: 'Branding, Event Design, Social Media, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_acd330158fb1456e92c945bc440a8137~mv2.png/v1/fill/w_1152,h_808,fp_0.44_0.56,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/mockup1.png',
-    aspect: '1152 / 808',
-  },
-  {
-    id: 'binomium-wines',
-    year: '2021',
-    title: 'BINOMIUM WINES',
-    slug: 'binomium-wines',
-    disciplines: 'Branding, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_0309ae0839eb40ad96fc13afbfec52e0~mv2.png/v1/fill/w_1000,h_1212,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Bottles_Binomium.png',
-    aspect: '1000 / 1212',
-  },
-  {
-    id: 'nortada',
-    year: '2020',
-    title: 'Nortada',
-    slug: 'nortada',
-    disciplines: 'Branding, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_43cbd8a3d61343b085100ee85d99a61a~mv2.jpg/v1/fill/w_730,h_1096,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Nortada_WeeHeavy-4.jpg',
-    aspect: '730 / 1096',
-  },
-  {
-    id: 'ipf',
-    year: '2020',
-    title: 'IPF',
-    slug: 'encontros-do-olhar',
-    disciplines: 'Branding, Event Design, Creative Direction',
-    previewImage:
-      'https://static.wixstatic.com/media/8ae7e3_9069ad1415fe44f1ab039b41b7164326~mv2.png/v1/fill/w_1212,h_690,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mockup_flyer2.png',
-    aspect: '1212 / 690',
+    id: 'fameclean',
+    year: '2026',
+    title: 'Fame Clean',
+    slug: null,
+    externalUrl: 'https://fameclean.vercel.app/',
+    disciplines: 'Website, Web Development',
+    previewImage: null,
   },
   {
     id: 'ongoing',
@@ -1225,174 +1035,49 @@ export const WORK_INVENTORY = [
 ];
 
 export const MOBILE_WORK_CARDS = [
-  {
-    title: "TERRA'26",
-    slug: 'terra26',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_b961aa6ca7e74be493dfe03bddc884cf~mv2.png/v1/fill/w_1080,h_720,al_c,q_90,enc_avif,quality_auto/Terra%20Portfolio-1.png',
-  },
-  {
-    title: 'Artimanha',
-    slug: 'artimanha',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_99cd6a1c388147d59d92471c6d82a960~mv2.png/v1/fill/w_1080,h_720,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/outdoor.png',
-  },
-  {
-    title: 'Encontros do Olhar',
-    slug: 'encontros-do-olhar',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_9069ad1415fe44f1ab039b41b7164326~mv2.png/v1/fill/w_1080,h_720,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mockup_flyer2.png',
-  },
-  {
-    title: 'Nortada',
-    slug: 'nortada',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_43cbd8a3d61343b085100ee85d99a61a~mv2.jpg/v1/fill/w_730,h_1096,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Nortada_WeeHeavy-4.jpg',
-  },
-  {
-    title: 'Binomium Wines',
-    slug: 'binomium-wines',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_0309ae0839eb40ad96fc13afbfec52e0~mv2.png/v1/fill/w_1000,h_1212,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Bottles_Binomium.png',
-  },
-  {
-    title: 'Festival A Estrada',
-    slug: 'festival-a-estrada',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_acd330158fb1456e92c945bc440a8137~mv2.png/v1/fill/w_1152,h_808,fp_0.44_0.56,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/mockup1.png',
-  },
-  {
-    title: 'Pereira Coutinho Advogados',
-    slug: 'pereira-coutinho-advogados',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_5f6d022dbfe8470eaa084a7db7ddd0a8~mv2.png/v1/fill/w_1172,h_808,fp_0.75_0.45,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/28932040_af_489.png',
-  },
-  {
-    title: 'Proactive',
-    slug: 'proactive',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_9c031378e2ea47caaa73114bb7a324db~mv2.png/v1/fill/w_1166,h_656,fp_0.72_0.26,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/marca%20digital%20%E2%80%93%201.png',
-  },
-  {
-    title: 'Mimosa',
-    slug: 'mimosa',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_ac10da8c0f22475e81d09fbbefb94f2b~mv2.jpg/v1/fill/w_804,h_1212,fp_0.22_0.76,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_5674.jpg',
-  },
-  {
-    title: 'São Pedro Póvoa de Varzim',
-    slug: 'são-pedro-',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_80453bb832a04e9ca68ec2a0a3e14e70~mv2.jpg/v1/fill/w_1106,h_874,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_5576_1.jpg',
-  },
-  {
-    title: 'Bam & Boo',
-    slug: 'bam-and-boo',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_ec4e916f6bb8425390712fd7835f6086~mv2.png/v1/fill/w_1010,h_1004,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202026-02-04%20at%2019_40_20.png',
-  },
-  {
-    title: 'Tribeca Lisbon 2024',
-    slug: 'tribeca-lisbon',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_aa6f5e2f5703491c992014ea6509b058~mv2.png/v1/fill/w_1212,h_804,fp_0.32_0.54,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/4%202.png',
-  },
-  {
-    title: 'Club Thrive',
-    slug: 'club-thrive',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_5441761c2b1f4e6f9fba8529bdd3497c~mv2.png/v1/fill/w_968,h_1212,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/CLUBTHRIVE%20TEE.png',
-  },
-  {
-    title: 'Confellows',
-    slug: 'confellows',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_5ea4df6ff96044a0972d581be9e0b540~mv2.jpg/v1/fill/w_1674,h_1010,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%C2%A9mosca_confellows_photo-7882.jpg',
-  },
-  {
-    title: 'labsummit 2026',
-    slug: 'labsummit-2026',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_ccec3056e5a74136a688937b42281cc9~mv2.jpeg/v1/fill/w_844,h_1120,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhatsApp%20Image%202025-12-17%20at%2017_52_35.jpeg',
-  },
-  {
-    title: 'Ambidata',
-    slug: 'ambidata',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_90a777196a43484797913a0e8a3bf28b~mv2.png/v1/fill/w_1212,h_806,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/280.png',
-  },
-  {
-    title: 'Aethos',
-    slug: 'aethos',
-    image:
-      'https://static.wixstatic.com/media/55d98a_3287270d83ef4efabfdd1f52d0dc6ec2~mv2.jpg/v1/fill/w_1080,h_720,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/wolfgang-hasselmann-1ICIhK-ElJs-unsplash-edited.jpg',
-  },
-  {
-    title: 'Vozes da Rádio 35 Anos',
-    slug: 'vozes-da-rádio-35-anos',
-    image:
-      'https://static.wixstatic.com/media/55d98a_3287270d83ef4efabfdd1f52d0dc6ec2~mv2.jpg/v1/fill/w_1080,h_720,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/wolfgang-hasselmann-1ICIhK-ElJs-unsplash-edited.jpg',
-  },
-  {
-    title: 'Silliss',
-    slug: 'sillis',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_994747720ec945b59e82e73a9988b34e~mv2.png/v1/fill/w_1360,h_852,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202026-02-04%20at%2019_36_25.png',
-  },
-  {
-    title: 'Anni Poppins',
-    slug: 'anni-poppins',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_61812a7aec6c43c39929f7c9ae4c372b~mv2.png/v1/fill/w_968,h_1212,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/carrousel1.png',
-  },
-  {
-    title: 'Horizonte Poster',
-    slug: 'horizonte-poster',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_60433f07d0de4d5e834e419cc1585b43~mv2.jpg/v1/fill/w_1674,h_1010,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC09163.jpg',
-  },
-  {
-    title: 'Europride',
-    slug: 'europride',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_6f679f85635945d3b4fa4089b9ff47b3~mv2.jpg/v1/fill/w_1674,h_1010,fp_0.48_0.52,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/StudioMerge_EuroPride-2281.jpg',
-  },
-  {
-    title: 'SHARE',
-    slug: 'share',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_7a29127078cb46548b7a378554d4c487~mv2.png/v1/fill/w_1338,h_1120,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/SedShopCo_S001_019-Mockup.png',
-  },
-  {
-    title: 'labsummit 2024',
-    slug: 'labsummit-2024',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_4b7681f79d8c4d338d340b1f23315091~mv2.png/v1/fill/w_970,h_1212,fp_0.87_0.32,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/13.png',
-  },
-  {
-    title: 'Shortwave',
-    slug: 'temaplte-work',
-    image:
-      'https://static.wixstatic.com/media/8ae7e3_32943dd682c146bc9341575f0c91d81c~mv2.png/v1/fill/w_1212,h_990,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/cd%20back_site.png',
-  },
+  { title: 'BillStation Payments', slug: 'billstation-payments', image: '/portfolio/projects/billstation-payments/billstation-payments-section-01.webp' },
+  { title: 'Tently', slug: 'tently-marketing-site', image: '/portfolio/projects/tently-marketing-site/tently-marketing-site-section-01.webp' },
+  { title: 'Cyrus Entertainment', slug: 'cyrus-entertainment', image: '/portfolio/projects/cyrus-entertainment/cyrus-entertainment-section-01.webp' },
+  { title: 'CyrusPIM Management', slug: 'cyruspim-management', image: '/portfolio/projects/cyruspim-management/cyruspim-management-section-01.webp' },
+  { title: 'eSecondary EdTech AI', slug: 'esecondary-edtech-ai', image: '/portfolio/projects/esecondary-edtech-ai/esecondary-edtech-ai-section-01.webp' },
+  { title: 'Kicks Sneaker E-commerce', slug: 'kicks-sneaker-ecommerce', image: '/portfolio/projects/kicks-sneaker-ecommerce/kicks-sneaker-ecommerce-section-01.webp' },
+  { title: 'Koutras The Gym & Fitness', slug: 'koutras-the-gym-fitness', image: '/portfolio/projects/koutras-the-gym-fitness/koutras-the-gym-fitness-section-01.webp' },
+  { title: 'Loka Digital', slug: 'loka-digital-website', image: '/portfolio/projects/loka-digital-website/loka-digital-website-section-01.webp' },
+  { title: 'My Tax Filing', slug: 'my-tax-filing', image: '/portfolio/projects/my-tax-filing/my-tax-filing-hero.webp' },
+  { title: 'MyRemSleep Shopify Pro', slug: 'myremsleep-shopify-pro', image: '/portfolio/projects/myremsleep-shopify-pro/myremsleep-shopify-pro-section-01.webp' },
+  { title: 'Workmen Talents Jobs', slug: 'workmen-talents-jobs', image: '/portfolio/projects/workmen-talents-jobs/workmen-talents-jobs-section-01.webp' },
+  { title: 'TrustCore Advisory', slug: 'trustcore-advisory-website', image: '/portfolio/projects/trustcore-advisory-website/trustcore-advisory-website-section-01.webp' },
+  { title: 'AccrueSystems', slug: 'accruesystems-website', image: '/portfolio/projects/accruesystems-website/accruesystems-website-section-01.webp' },
+  { title: 'AES Triplex', slug: 'aes-triplex-website', image: '/portfolio/projects/aes-triplex-website/aes-triplex-website-section-01.webp' },
+  { title: 'AirportRide247', slug: 'airportride247-website', image: '/portfolio/projects/airportride247-website/airportride247-website-booking.webp' },
+  { title: 'Aura Trading', slug: 'aura-trading-website', image: '/portfolio/projects/aura-trading-website/aura-trading-website-section-01.webp' },
+  { title: 'BadePay', slug: 'badepay-website', image: '/portfolio/projects/badepay-website/badepay-website-about.webp' },
+  { title: 'GPHI', slug: 'gphi-website', image: '/portfolio/projects/gphi-website/gphi-website-section-01.webp' },
+  { title: 'Rail Logistics', slug: 'rail-logistics-frontend', image: '/portfolio/projects/rail-logistics-frontend/rail-logistics-frontend-section-01.webp' },
+  { title: 'Castley Main', slug: null, externalUrl: 'https://castleymain.vercel.app/', image: null },
+  { title: 'Grade One Goods', slug: null, externalUrl: 'https://grade-one-goods.vercel.app/', image: null },
+  { title: 'Kafedaki', slug: null, externalUrl: 'https://kafedaki.vercel.app/', image: null },
+  { title: 'Tandz', slug: null, externalUrl: 'https://tandz.vercel.app/', image: null },
+  { title: 'Fame Clean', slug: null, externalUrl: 'https://fameclean.vercel.app/', image: null },
 ];
 
-export const ABOUT_HERO_IMAGE =
+export let ABOUT_HERO_IMAGE =
   'https://static.wixstatic.com/media/337c1e_81851dabbc7f4aa9b4621c99ebaf6b29~mv2.jpg/v1/fill/w_1440,h_900,fp_0.48_0.44,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/337c1e_81851dabbc7f4aa9b4621c99ebaf6b29~mv2.jpg';
 
 export const ABOUT_ETHOS_PARAGRAPHS = [
   [
-    'We are Studio Merge. Existing at the intersection',
-    'of strategy and chaos (the good kind). Like the name suggests,',
-    'we merge different disciplines like graphic design, web, art direction ',
-    'and strategy to create cohesive brandworlds that actually work for you.',
+    'We are Roolimits. Like the name suggests,',
+    'there are no limits to what we can build —',
+    'websites, web apps, mobile apps, social media,',
+    'SEO, software testing, and animated films.',
   ],
   [
-    'Based in the iconic Mota Galiza building in Porto, we’re not just',
-    'simple service providers; we are a hub. We believe that the best',
-    'work happens when we blend your vision with our craft,',
-    'turning "vague ideas" into showstopping visuals. We are collaborative',
-    'by nature, helplessly experimental, and always up for a coffee.',
+    'From client websites to Verseflix, our animated',
+    'Bible story series launching January 1st, we',
+    'have shipped 20+ digital products for businesses',
+    'that needed more than a template. We are',
+    'collaborative by nature, fast by default,',
+    'and always up for a challenge.',
   ],
 ];
 
@@ -1491,7 +1176,7 @@ export const ABOUT_STUDIO_GALLERY = [
     poster:
       'https://static.wixstatic.com/media/8ae7e3_30e8dadf612042128728890f4c2880def003.jpg/v1/fit/w_480,h_853,q_90,enc_avif,quality_auto/8ae7e3_30e8dadf612042128728890f4c2880def003.jpg',
     orientation: 'portrait',
-    alt: 'Merge studio window storefront view',
+    alt: 'Roolimits studio workspace',
   },
   {
     id: 'sg-v4',
@@ -1500,7 +1185,7 @@ export const ABOUT_STUDIO_GALLERY = [
     poster:
       'https://static.wixstatic.com/media/8ae7e3_94927b94d1064948883d0d2dc9046669f003.jpg/v1/fit/w_1440,h_811,q_90,enc_avif,quality_auto/8ae7e3_94927b94d1064948883d0d2dc9046669f003.jpg',
     orientation: 'landscape',
-    alt: 'Studio Merge collaborative workspace session',
+    alt: 'Roolimits team collaboration session',
   },
   {
     id: 'sg-v2',
@@ -1509,7 +1194,7 @@ export const ABOUT_STUDIO_GALLERY = [
     poster:
       'https://static.wixstatic.com/media/8ae7e3_3faf71e3938c41d9aebdf3c992d41ae0f003.jpg/v1/fit/w_480,h_853,q_90,enc_avif,quality_auto/8ae7e3_3faf71e3938c41d9aebdf3c992d41ae0f003.jpg',
     orientation: 'portrait',
-    alt: 'Merge studio white curtains and storefront glass',
+    alt: 'Roolimits studio interior detail',
   },
   {
     id: 'sg-v3',
@@ -1518,7 +1203,7 @@ export const ABOUT_STUDIO_GALLERY = [
     poster:
       'https://static.wixstatic.com/media/8ae7e3_41efaac07a754382a9b52fbec7631e6ff003.jpg/v1/fit/w_480,h_853,q_90,enc_avif,quality_auto/8ae7e3_41efaac07a754382a9b52fbec7631e6ff003.jpg',
     orientation: 'portrait',
-    alt: 'Merge rug shadow detail inside studio',
+    alt: 'Roolimits studio texture detail',
   },
   {
     id: 'sg-v5',
@@ -1527,112 +1212,113 @@ export const ABOUT_STUDIO_GALLERY = [
     poster:
       'https://static.wixstatic.com/media/8ae7e3_732130d33af745a6a0bb929ca94526b8f003.jpg/v1/fit/w_1440,h_811,q_90,enc_avif,quality_auto/8ae7e3_732130d33af745a6a0bb929ca94526b8f003.jpg',
     orientation: 'landscape',
-    alt: 'Studio Merge lounge corner with artwork and books',
+    alt: 'Roolimits studio lounge corner',
   },
   {
     id: 'sg-i1',
     type: 'image',
     src: 'https://static.wixstatic.com/media/8ae7e3_b1f125d0bba943c0b725522823e999d1~mv2.png/v1/fit/w_1440,h_960,q_90,enc_avif,quality_auto/8ae7e3_b1f125d0bba943c0b725522823e999d1~mv2.png',
     orientation: 'portrait',
-    alt: 'Studio Merge interior corner with posters',
+    alt: 'Roolimits studio interior with artwork',
   },
   {
     id: 'sg-i2',
     type: 'image',
     src: 'https://static.wixstatic.com/media/8ae7e3_1a8a25ec122a4bffbfbdad4526a8f685~mv2.png/v1/fit/w_1440,h_960,q_90,enc_avif,quality_auto/8ae7e3_1a8a25ec122a4bffbfbdad4526a8f685~mv2.png',
     orientation: 'landscape',
-    alt: 'Studio Merge Porto workspace desk and stairs',
+    alt: 'Roolimits workspace desk and studio stairs',
   },
 ];
 
 export const ABOUT_BRANDWORLDS = [
   {
-    id: 'bw-estrada',
-    slug: 'festival-a-estrada',
-    title: 'Festival A Estrada',
-    tags: 'Branding, Event Design, Social Media, Creative Direction',
+    id: 'bw-tently',
+    slug: 'tently-marketing-site',
+    title: 'Tently',
+    tags: 'Marketing Website, Web App, Admin Dashboard',
     image:
       'https://static.wixstatic.com/media/8ae7e3_fdd3255be7bb45df9b274aecaf24b1e4~mv2.png/v1/fill/w_478,h_342,fp_0.50_0.55,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/241963529_117840730617742_4622848955916700438_n.png',
     slot: 'estrada',
-    year: '2021',
-    client: 'Festival A Estrada',
+    year: '2025',
+    client: 'Tently',
     summary:
-      'Festival identity, outdoor stage visuals, social direction, and merchandising system for Festival A Estrada.',
+      'Full digital product — marketing site, web app, and admin dashboard designed and built by Roolimits.',
   },
   {
-    id: 'bw-confellows',
-    slug: 'confellows',
-    title: 'Confellows',
-    tags: 'Branding, Creative Direction, Photo, Video, Campaign Design',
+    id: 'bw-billstation',
+    slug: 'billstation-payments',
+    title: 'BillStation Payments',
+    tags: 'Website, Web Development, Payments',
     image:
       'https://static.wixstatic.com/media/8ae7e3_74fd92150fa240b6a82e5bf647d6a6c3~mv2.jpg/v1/fill/w_895,h_475,fp_0.50_0.48,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/OUTDOOR.jpg',
     slot: 'confellows',
-    year: '2024',
-    client: 'Confellows',
+    year: '2025',
+    client: 'BillStation',
     summary:
-      'Outdoor campaign billboards, brand system, photography, and creative direction for Confellows.',
+      'A payments platform website designed and developed end-to-end — from concept to launch.',
   },
   {
-    id: 'bw-nortada',
-    slug: 'nortada',
-    title: 'Nortada',
-    tags: 'Branding, Creative Direction',
+    id: 'bw-koutras',
+    slug: 'koutras-the-gym-fitness',
+    title: 'Koutras The Gym & Fitness',
+    tags: 'Website, Fitness Brand, Web Development',
     image:
       'https://static.wixstatic.com/media/8ae7e3_0a47861254ae4dc1ab7a0ebea0b2607a~mv2.jpg/v1/fill/w_478,h_377,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Nortada_WeeHeavy-6.jpg',
     slot: 'nortada',
-    year: '2020',
-    client: 'Fábrica Cerveja Nortada',
+    year: '2025',
+    client: 'Koutras',
     summary:
-      'Craft packaging, heritage Azulejo bottle illustration, and brand direction for Cerveja Nortada.',
+      'A bold fitness brand website built to convert visitors into members.',
   },
   {
-    id: 'bw-proactive',
-    slug: 'proactive',
-    title: 'Proactive',
-    tags: 'Branding, Creative Direction, Web Design, Web Development',
+    id: 'bw-kicks',
+    slug: 'kicks-sneaker-ecommerce',
+    title: 'Kicks Sneaker E-commerce',
+    tags: 'E-commerce, Website, Web Development',
     image:
       'https://static.wixstatic.com/media/8ae7e3_f3a1c96896954a82b1c7754facda7955~mv2.png/v1/fill/w_465,h_377,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202026-02-03%20at%2013_25.png',
     slot: 'proactive',
-    year: '2023',
-    client: 'Proactive Brand',
+    year: '2025',
+    client: 'Kicks',
     summary:
-      'Dynamic 3D visual identity and high-impact web platform that fueled 350% brand growth.',
+      'A sneaker e-commerce store designed and built to sell — fast, clean, and conversion-focused.',
   },
 ];
 
 export const PLAYGROUND_PANELS = [
   {
     id: 'coworking',
-    eyebrow: 'Coworking',
-    title: 'THE DESK',
+    eyebrow: 'Animated Film',
+    title: 'VERSEFLIX',
     subtitleLines: [
-      'Focus, community, and a desk with a vibe. Join our creative ecosystem.',
+      'The Bible, animated.',
+      'Genesis to Revelation — one story at a time.',
     ],
-    ctaLabel: 'I Want A Desk',
+    ctaLabel: 'Enter Verseflix',
     href: '/playground-cowork',
     desktopImage:
       'https://static.wixstatic.com/media/8ae7e3_b306796e39e5408c9ef497be114d518a~mv2.jpg/v1/fill/w_1440,h_1512,fp_0.20_0.49,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08992-HDR.jpg',
     mobileImage:
       'https://static.wixstatic.com/media/8ae7e3_b306796e39e5408c9ef497be114d518a~mv2.jpg/v1/fill/w_780,h_820,fp_0.20_0.49,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08992-HDR.jpg',
     objectPosition: '20% 49%',
-    alt: 'Studio Merge coworking desk inside the Porto space',
+    alt: 'Verseflix animated Bible story film',
   },
   {
     id: 'events',
-    eyebrow: 'Events',
-    title: 'THE TAKEOVER',
+    eyebrow: 'Animated Film',
+    title: 'MAN UNITED',
     subtitleLines: [
-      'From talks to pop-ups.',
-      'Our Playground is yours to inhabit.',
+      'A film about the current season.',
+      'It was so bad it deserved its own movie.',
     ],
-    ctaLabel: 'I Have An Idea',
+    ctaLabel: 'Follow The Project',
     href: '/playground-events',
     desktopImage:
       'https://static.wixstatic.com/media/8ae7e3_92f5f96c58264cba9ddc27cca22c9270~mv2.jpg/v1/fill/w_1230,h_1292,fp_0.22_0.53,q_85,enc_avif,quality_auto/MERGE-11a-025_edited.jpg',
     mobileImage:
       'https://static.wixstatic.com/media/8ae7e3_92f5f96c58264cba9ddc27cca22c9270~mv2.jpg/v1/fill/w_780,h_868,fp_0.22_0.53,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MERGE-11a-025_edited.jpg',
     objectPosition: '22% 53%',
-    alt: 'Creative talk and gathering at Studio Merge Playground',
+    alt: 'Man United animated film project',
   },
 ];
 
@@ -1641,7 +1327,7 @@ export const COWORK_HERO_MEDIA = [
     id: 'cw-top-left',
     type: 'image',
     src: 'https://static.wixstatic.com/media/8ae7e3_baf74a4e54314de7a3df3aad9e0a535e~mv2.jpg/v1/fill/w_830,h_554,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC09055-HDR.jpg',
-    alt: 'Studio Merge interior staircase and bookshelves',
+    alt: 'Verseflix story world concept art',
     slotClass: 'pg-collage__item--cw-tl',
   },
   {
@@ -1650,28 +1336,28 @@ export const COWORK_HERO_MEDIA = [
     src: 'https://video.wixstatic.com/video/8ae7e3_94927b94d1064948883d0d2dc9046669/360p/mp4/file.mp4',
     poster:
       'https://static.wixstatic.com/media/8ae7e3_94927b94d1064948883d0d2dc9046669f000.jpg/v1/fill/w_397,h_219,al_c,q_80,usm_0.33_1.00_0.00,enc_avif,quality_auto/8ae7e3_94927b94d1064948883d0d2dc9046669f000.jpg',
-    alt: 'Coworking clip inside Studio Merge',
+    alt: 'Verseflix animation clip',
     slotClass: 'pg-collage__item--cw-tc',
   },
   {
     id: 'cw-mid-right',
     type: 'image',
     src: 'https://static.wixstatic.com/media/8ae7e3_62f77c71f24849d1b919013582393901~mv2.jpg/v1/fill/w_830,h_554,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08542-HDR.jpg',
-    alt: 'Main coworking desk room at Studio Merge',
+    alt: 'Verseflix character and world design',
     slotClass: 'pg-collage__item--cw-mr',
   },
   {
     id: 'cw-low-left',
     type: 'image',
     src: 'https://static.wixstatic.com/media/8ae7e3_eeffaca405474848acae5b880dc8c499~mv2.jpg/v1/fill/w_830,h_554,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08731-HDR.jpg',
-    alt: 'Studio Merge Porto storefront window',
+    alt: 'Verseflix film still',
     slotClass: 'pg-collage__item--cw-ll',
   },
   {
     id: 'cw-bot-center',
     type: 'image',
     src: 'https://static.wixstatic.com/media/8ae7e3_94a0f0303c2345ef81ad05a4c91ab320~mv2.jpg/v1/fill/w_408,h_554,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08767-HDR.jpg',
-    alt: 'Coffee bar and kitchenette inside Studio Merge',
+    alt: 'Verseflix set and scene detail',
     slotClass: 'pg-collage__item--cw-bc',
   },
   {
@@ -1680,48 +1366,48 @@ export const COWORK_HERO_MEDIA = [
     src: 'https://video.wixstatic.com/video/8ae7e3_732130d33af745a6a0bb929ca94526b8/360p/mp4/file.mp4',
     poster:
       'https://static.wixstatic.com/media/8ae7e3_732130d33af745a6a0bb929ca94526b8f000.jpg/v1/fill/w_397,h_219,al_c,q_80,usm_0.33_1.00_0.00,enc_avif,quality_auto/8ae7e3_732130d33af745a6a0bb929ca94526b8f000.jpg',
-    alt: 'Studio Merge lounge corner with armchair and coffee table',
+    alt: 'Verseflix production workspace',
     slotClass: 'pg-collage__item--cw-br',
   },
 ];
 
 export const COWORK_VALUES = [
   {
-    title: 'ZERO\nBOARDROOM\nFATIGUE',
+    title: 'GENESIS\nTO\nREVELATION',
     description:
-      'No beige walls or stiff chairs. Work in a space that actually looks like a design studio (because it is one).',
+      'The whole Bible, story by story — from the first page of Genesis to the last chapter of Revelation.',
   },
   {
-    title: 'HUMAN\nSCALE',
+    title: 'ANIMATED\nSTORIES',
     description:
-      'We’re not a massive hub. You’re joining a small, curated circle of creatives, not just renting a desk.',
+      'Every story brought to life with animation — characters, worlds, and emotions that make scripture unforgettable.',
   },
   {
-    title: 'ACTIVE\nINSPIRATION',
+    title: 'SEASONAL\nRELEASES',
     description:
-      'Why work in a vacuum? Here, you’re surrounded by real-world projects, launches, and the energy of Studio Merge.',
+      'New films drop every season, starting January 1st. Verseflix is just the beginning of the Roolimits film universe.',
   },
 ];
 
 export const COWORK_PLANS = [
   {
-    id: 'drop-in-day',
-    title: 'Drop-In Day',
-    radioValue: 'A Drop-In-Day',
-    description: 'Perfect for those who just need a productive "one-off" day with a killer vibe.',
-    price: '10,00€ + VAT',
-    footnote: '',
+    id: 'season-01',
+    title: 'Season 01',
+    radioValue: 'Season 01',
+    description: 'The opening chapter — our first animated Bible stories arriving January 1st.',
+    price: 'Launching Jan 1',
+    footnote: '*First film premieres January 1st',
     image:
       'https://static.wixstatic.com/media/8ae7e3_0081fde57d4946f7830d17db05e08a77~mv2.jpg/v1/fill/w_1368,h_704,fp_0.60_0.37,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08983-HDR.jpg',
     objectPosition: '60% 37%',
   },
   {
-    id: 'monthly-resident',
-    title: 'Monthly\nResident',
-    radioValue: 'A Monthly Residence',
-    description: 'Your dedicated spot in our ecosystem. The ultimate commitment to your flow.',
-    price: '120,00€ + VAT',
-    footnote: '*3 months minimal stay',
+    id: 'coming-next',
+    title: 'Coming\nNext',
+    radioValue: 'Coming Next',
+    description: 'More stories, more films — the Verseflix catalogue keeps growing every season.',
+    price: 'Stay Tuned',
+    footnote: '*New chapters announced throughout the year',
     image:
       'https://static.wixstatic.com/media/8ae7e3_461985db3d1f4740a8d4b2eb6db67f62~mv2.jpg/v1/fill/w_1368,h_704,fp_0.50_0.58,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08929-HDR.jpg',
     objectPosition: '50% 58%',
@@ -1730,44 +1416,44 @@ export const COWORK_PLANS = [
 
 export const COWORK_PERKS = [
   {
-    title: 'Fuel',
-    description: 'Access to a fridge, microwave, coffee, tea, water, and fresh snacks everyday.',
+    title: 'Every Story',
+    description: 'From Genesis to Revelation — the entire Bible gets the animated treatment, chapter by chapter.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_d2d08a8511ac4ea194ec749e42424a6d~mv2.jpg/v1/fit/w_1920,h_1440,q_90,enc_avif,quality_auto/8ae7e3_d2d08a8511ac4ea194ec749e42424a6d~mv2.jpg',
   },
   {
-    title: 'Basics',
-    description: 'High-speed Internet, electricity, storage, restrooms, 24/7 access, and 24/7 security.',
+    title: 'Animated Worlds',
+    description: 'Custom characters, landscapes, and animation styles built for each story.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_7fbea994552748279a92de7fb83e1a1e~mv2.jpg/v1/fit/w_1920,h_1440,q_90,enc_avif,quality_auto/8ae7e3_7fbea994552748279a92de7fb83e1a1e~mv2.jpg',
   },
   {
-    title: 'Central Location',
-    description: 'We are 3 minutes away from Palácio de Cristal and 10 from Casa da Música.',
+    title: 'Seasonal Drops',
+    description: 'New films every season — first premiere lands January 1st.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_a70bec94a136491a8fcdaba960d3dc61~mv2.jpg/v1/fill/w_1920,h_1440,fp_0.48_0.32,q_90,enc_avif,quality_auto/8ae7e3_a70bec94a136491a8fcdaba960d3dc61~mv2.jpg',
   },
   {
-    title: 'Sunny Patio',
-    description: 'Your go-to for fresh air or a networking break.',
+    title: 'Behind The Scenes',
+    description: 'Watch the animation process — sketches, storyboards, and work-in-progress drops.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_894224b3ad8f4944a86fc5b226a2ad8b~mv2.jpg/v1/fit/w_1885,h_1413,q_90,enc_avif,quality_auto/8ae7e3_894224b3ad8f4944a86fc5b226a2ad8b~mv2.jpg',
   },
   {
-    title: 'Events',
-    description: 'Priority access to workshops, talks, and community get-togethers.',
+    title: 'Community',
+    description: 'Join the Verseflix community — early access, updates, and a say in what gets animated next.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_d5d36b5dfe7d481aae09f2b48bcab8c3~mv2.jpg/v1/fit/w_1920,h_1440,q_90,enc_avif,quality_auto/8ae7e3_d5d36b5dfe7d481aae09f2b48bcab8c3~mv2.jpg',
   },
   {
-    title: 'Business Plan',
-    description: 'Fiscal address for billing and package reception (Monthly residents only).',
+    title: 'Early Access',
+    description: 'Subscribers get first access to every new film before the public release.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_be342e9c99e143998f7a88aceffde4c1~mv2.jpg/v1/fit/w_1920,h_1440,q_90,enc_avif,quality_auto/8ae7e3_be342e9c99e143998f7a88aceffde4c1~mv2.jpg',
   },
   {
-    title: 'Community',
-    description: 'Surrounded by a curated circle of designers, makers, and multidisciplinary talent.',
+    title: 'Made By Roolimits',
+    description: 'Produced in-house by the same team that builds websites, apps, and digital products.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_93c5c995686b466199784f7b5f0fad18~mv2.jpg/v1/fit/w_1920,h_1440,q_90,enc_avif,quality_auto/8ae7e3_93c5c995686b466199784f7b5f0fad18~mv2.jpg',
   },
@@ -1778,7 +1464,7 @@ export const EVENTS_HERO_MEDIA = [
     id: 'ev-top-left',
     type: 'image',
     src: 'https://static.wixstatic.com/media/8ae7e3_42d9cdf187ad460b92c4254c5058dfc5~mv2.jpg/v1/fill/w_830,h_554,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MERGE-11a-001.jpg',
-    alt: 'Studio Merge storefront during magazine pop-up',
+    alt: 'Man United film concept art',
     slotClass: 'pg-collage__item--cw-tl',
   },
   {
@@ -1787,28 +1473,28 @@ export const EVENTS_HERO_MEDIA = [
     src: 'https://video.wixstatic.com/video/8ae7e3_f346021209bf496db0603c46ba7d25ac/360p/mp4/file.mp4',
     poster:
       'https://static.wixstatic.com/media/8ae7e3_7e463c2ede9b4414a89b4473255b8f6c~mv2.jpg/v1/fill/w_830,h_554,fp_0.50_0.57,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MERGE-11a-037.jpg',
-    alt: 'Outdoor patio networking at Studio Merge',
+    alt: 'Man United film animation clip',
     slotClass: 'pg-collage__item--ev-tc',
   },
   {
     id: 'ev-mid-right',
     type: 'image',
     src: 'https://static.wixstatic.com/media/8ae7e3_7e463c2ede9b4414a89b4473255b8f6c~mv2.jpg/v1/fill/w_830,h_554,fp_0.50_0.57,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MERGE-11a-037.jpg',
-    alt: 'Window exhibition posters and camera filming inside Playground',
+    alt: 'Man United film storyboard frame',
     slotClass: 'pg-collage__item--cw-mr',
   },
   {
     id: 'ev-low-left',
     type: 'image',
     src: 'https://static.wixstatic.com/media/8ae7e3_5824d78f97614fc6a7c91344e04899d4~mv2.jpg/v1/fill/w_830,h_554,fp_0.57_0.61,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MERGE-11a-056.jpg',
-    alt: 'Talk audience gathered on mezzanine and ground floor',
+    alt: 'Man United film crowd scene',
     slotClass: 'pg-collage__item--ev-ll',
   },
   {
     id: 'ev-bot-center',
     type: 'image',
     src: 'https://static.wixstatic.com/media/8ae7e3_a4e5ec3cebb8437c84a2dbd19210655a~mv2.png/v1/crop/x_23,y_555,w_923,h_1225/fill/w_420,h_558,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Screenshot%202026-04-02%20at%2016_22_54.png',
-    alt: 'Visitors browsing print zines and objects under desk lamp',
+    alt: 'Man United film detail shot',
     slotClass: 'pg-collage__item--cw-bc',
   },
   {
@@ -1817,55 +1503,55 @@ export const EVENTS_HERO_MEDIA = [
     src: 'https://video.wixstatic.com/video/8ae7e3_ebb41a0e08764739a3749cb1b0f25a54/360p/mp4/file.mp4',
     poster:
       'https://static.wixstatic.com/media/8ae7e3_f1e47ffd3973435e9426f9ccd76718a9~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85,enc_avif,quality_auto/MERGE-11a-024.jpg',
-    alt: 'Evening gathering and mixer inside Studio Merge Playground',
+    alt: 'Man United film behind the scenes',
     slotClass: 'pg-collage__item--ev-br',
   },
 ];
 
 export const EVENTS_VALUES = [
   {
-    title: 'INDOOR/\nOUTDOOR\nFLOW',
+    title: 'ANIMATED\nHONESTY',
     description:
-      'The secret weapon of the Playground is our patio. It’s the perfect relief valve for networking, coffee breaks, or sunset drinks.',
+      'No press conferences, no excuses — just the season as it actually happened, told through animation.',
   },
   {
-    title: 'PLUG &\nPLAY VIBE',
+    title: 'ALL OR\nNOTHING',
     description:
-      'Forget heavy logistics. Our space is already curated with a raw aesthetic that makes any event feel authentic from the moment you walk in.',
+      'Every match, every collapse, every late miracle — the good, the bad, and the deeply embarrassing.',
   },
   {
-    title: 'INTIMATE\nAND COZY',
+    title: 'SEASON\nBY SEASON',
     description:
-      'We specialize in “human-scale” gatherings. With a capacity for up to 50 people, we ensure your message doesn’t get lost in a crowd.',
+      'This film covers the current season. If it works, the whole story gets the treatment.',
   },
 ];
 
 export const EVENTS_STYLES = [
   {
-    id: 'talk',
-    title: 'The Talk',
+    id: 'matchday',
+    title: 'Matchday',
     description:
-      'For those who have something to say. We set the stage for workshops, brainstorms, or intimate launches where the conversation is the hero.',
+      'The ninety minutes that define a season — animated with the drama, theerrors, and the last-gasp heartbreak.',
     hasCta: true,
     images: [
       'https://static.wixstatic.com/media/8ae7e3_f1e47ffd3973435e9426f9ccd76718a9~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MERGE-11a-024.jpg',
     ],
   },
   {
-    id: 'popup',
-    title: 'The Pop-Up',
+    id: 'training-ground',
+    title: 'The Training Ground',
     description:
-      'Occupy the studio with your brand. A versatile setup designed to showcase products, books, or art in a central Porto location.',
+      'Behind the scenes — the decisions, the signings, and the moments that led to this season.',
     hasCta: false,
     images: [
       'https://static.wixstatic.com/media/8ae7e3_6982616bd91349a6b9b16086dc0bbb89~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MERGE-11a-024_edited.jpg',
     ],
   },
   {
-    id: 'gathering',
-    title: 'The Gathering',
+    id: 'boardroom',
+    title: 'The Boardroom',
     description:
-      'Designed for the social butterflies. Whether it’s a magazine launch, a project wrap-up, or a community mixer, we set the mood for people to connect and celebrate.',
+      'The decisions from above — ownership, transfers, and the chaos that shaped the season.',
     hasCta: false,
     images: [
       'https://static.wixstatic.com/media/8ae7e3_8e1bd7a7ee714f89a3d97f4421a36290~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MERGE-11a-044.jpg',
@@ -1875,33 +1561,432 @@ export const EVENTS_STYLES = [
 
 export const EVENTS_PERKS = [
   {
-    title: 'Coworking',
-    description: 'Creative energy built into every square meter for teams and hosts.',
+    title: 'Weekly Drops',
+    description: 'Follow the project as it happens — animation updates and early scenes.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_eeffaca405474848acae5b880dc8c499~mv2.jpg/v1/fill/w_830,h_554,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC08731-HDR.jpg',
   },
   {
-    title: 'Central Location',
-    description: 'We are 3 minutes away from Palácio de Cristal and 10 from Casa da Música.',
+    title: 'Fan-Made Feel',
+    description: 'Built by fans, for fans — the jokes, the pain, and the passion all included.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_a70bec94a136491a8fcdaba960d3dc61~mv2.jpg/v1/fill/w_1920,h_1440,fp_0.48_0.32,q_90,enc_avif,quality_auto/8ae7e3_a70bec94a136491a8fcdaba960d3dc61~mv2.jpg',
   },
   {
-    title: 'Studio Vibes',
-    description: 'Surrounded by plants, natural light, good books and a creative atmosphere.',
+    title: 'Animated Matches',
+    description: 'Every fixture gets the treatment — key moments, comebacks, and collapses.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_39a7ae4a869044c780c0e7d71632a1a1~mv2.jpg/v1/fill/w_1200,h_900,q_90,enc_avif,quality_auto/8ae7e3_39a7ae4a869044c780c0e7d71632a1a1~mv2.jpg',
   },
   {
-    title: 'Basics',
-    description: 'High-speed fiber, a massive screen for your visuals, and a sound system ready for your playlist.',
+    title: 'Early Access',
+    description: 'Subscribers see scenes and clips before anyone else.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_d5d36b5dfe7d481aae09f2b48bcab8c3~mv2.jpg/v1/fit/w_1920,h_1440,q_90,enc_avif,quality_auto/8ae7e3_d5d36b5dfe7d481aae09f2b48bcab8c3~mv2.jpg',
   },
   {
-    title: 'Sunny Patio',
-    description: 'Your go-to for fresh air or a networking break.',
+    title: 'Season Finale',
+    description: 'The full film drops at the end of the season — however it ends.',
     image:
       'https://static.wixstatic.com/media/8ae7e3_894224b3ad8f4944a86fc5b226a2ad8b~mv2.jpg/v1/fit/w_1885,h_1413,q_90,enc_avif,quality_auto/8ae7e3_894224b3ad8f4944a86fc5b226a2ad8b~mv2.jpg',
   },
 ];
+
+/* ------------------------------------------------------------------ */
+/* CMS: editable site settings & page text                             */
+/* ------------------------------------------------------------------ */
+
+export const SITE_SETTINGS = {
+  siteName: 'Roolimits',
+  email: 'hello@roolimits.com',
+  instagramUrl: 'https://www.instagram.com/roolimits/',
+  tiktokUrl: 'https://www.tiktok.com/@roolimits',
+};
+
+export const PAGE_TEXT = {
+  header: {
+    logo: 'Roolimits',
+    cartLabel: 'CART',
+    menuLabel: 'MENU',
+    closeLabel: 'CLOSE',
+  },
+  footer: {
+    addressLines: ['Digital Agency', '& Film Studio'],
+    addressUrl: 'https://maps.app.goo.gl/SL2zhF5ZDXwK3bxY8',
+    coffeeTitleLines: ['Drop By For A', 'Coffee'],
+    newsletterLabel: 'Keep Up With Roolimits',
+    emailPlaceholder: 'Email',
+    subscribeLabel: 'Submit',
+    subscribeSuccess: 'Subscribed — welcome to Roolimits.',
+    subscribeError: 'Please enter a valid email address.',
+    emailHoverTitle: 'Talk To A Human',
+    socialsHoverTitle: 'Follow Or DM Us',
+  },
+  home: {
+    topBar: {
+      leftPrefix: 'Roolimits — ',
+      leftLinkText: 'Digital Agency & Film Studio',
+      leftLinkUrl: 'https://maps.app.goo.gl/SL2zhF5ZDXwK3bxY8',
+      leftLine2: 'Building For Everyone',
+      rightLine1: 'No Limits.',
+      rightLinkText: 'Just Roolimits',
+      rightLinkPath: '/about',
+    },
+    heroTitleLines: ['WE BUILD BRANDS,', 'WEBSITES & FILMS'],
+    workKickerLines: ['This Is What', 'We Build'],
+    workTitle: 'Work without limits',
+    workCta: 'Show Me The Work',
+    mantra: {
+      kickerLine1: 'The',
+      kickerLine2: 'Roolimits',
+      title: 'NO LIMITS.',
+      paragraphs: [
+        "Just like the name says — there are no limits to what we can build for you. Websites, apps, social media, films, testing — if it lives on the internet, we can make it.\nOne team for everything your brand needs online.",
+        "From first sketch to final launch, we handle the design, the code, the content, and the growth.\nWhy settle for less when there's no limit?",
+      ],
+      cta: "Let's Build Something",
+    },
+    culture: {
+      kicker: 'We love our job but also...',
+      items: [
+        'Coffee,',
+        'Arts+Culture,',
+        'Travelling,',
+        'Nature,',
+        'Food,',
+        'Cinema,',
+        'Looooong',
+        'Conversations,',
+        'Barbecues,',
+        'Early Mornings,',
+        'Late Nights...',
+      ],
+      cta: "Let's Talk",
+    },
+  },
+  work: {
+    heroStatement: [
+      { text: 'We build everything digital.', em: 'everything digital' },
+      'Websites & web apps, mobile apps,',
+      'social media management, SEO,',
+      'software testing, and animated films',
+      '— like Verseflix, our Bible story series.',
+    ],
+    heroCta: 'One team. No limits.',
+    ctaLabel: 'This is what I need!',
+    showreelPoster:
+      'https://static.wixstatic.com/media/337c1e_0390e4d705ac4c9d8f65d918c6ac2d7af000.jpg/v1/fill/w_1392,h_532,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/337c1e_0390e4d705ac4c9d8f65d918c6ac2d7af000.jpg',
+    inventoryKickerLines: ["Everything we've built.", '2025 — 2026'],
+    inventoryTitle: 'Our Inventory',
+  },
+  services: {
+    tagLines: ['This is', 'what we do'],
+    headlinePre: "We don't just build websites. We build ",
+    headlineUnderline: 'digital everything.',
+    leadParagraphs: [
+      'Websites, apps, social media, SEO, testing, and animated films — all under one roof. No juggling five agencies, no broken hand-offs, no limits on what we can do for your brand.\nThat\'s Roolimits.',
+    ],
+    bonus: '(Bonus Points: One team handles it all, start to finish)',
+    cta: 'Tell Us What You Need',
+  },
+  testimonials: {
+    headingLines: ['Love letters', 'from our', 'clients'],
+    sub: "We believe the process should be just as enjoyable as the launch. Here's what clients say about working with Roolimits.",
+    linkLabel: 'Read The Story',
+    prevLabel: 'Previous',
+    nextLabel: 'Next',
+  },
+  showreel: {
+    captions: [
+      'One team for everything your brand needs — websites, apps, social media, and film.',
+      'From first idea to final launch, we build it all. No limits, no hand-offs.',
+    ],
+  },
+  about: {
+    heroEyebrowLines: ['Meet the', 'team'],
+    heroTitle: 'THIS IS THE CREW',
+    heroSubtitle:
+      'Real people obsessed with creating. No buzzwords, no egos, just collaboration.',
+    ethosLabel: 'About',
+    ethosMobileParagraphs: [
+      'We are Roolimits. Like the name suggests, there are no limits to what we can build — websites, web apps, mobile apps, social media, SEO, software testing, and animated films.',
+      'From client websites to Verseflix, our animated Bible story series launching January 1st, we have shipped 20+ digital products for businesses that needed more than a template. We are collaborative by nature, fast by default, and always up for a challenge.',
+    ],
+    cultureEyebrow: 'We love our job but also...',
+    mantra: {
+      eyebrowLines: ['The', 'Roolimits'],
+      title: 'NO LIMITS.',
+      body: 'Roolimits — like "no limits", but with a RO. It\'s the promise behind every project we take on.\nWebsites, apps, social media, SEO, testing, films — if it lives on the internet, we can build it.\n\nOne team for everything your brand needs online. No hand-offs, no excuses, no limits.',
+      cta: "Let's Build Something",
+    },
+    crewEyebrowLines: ['The', 'extended', 'cut'],
+    crewHeading: 'Guest Starring',
+    crewSub:
+      'A rotating lineup of our favorite specialists. We scale the squad to fit the project, pulling in the right minds for the right chaos.',
+    studioGalleryTitleLines: ['Where Ideas', 'Come Alive'],
+    studioFooterText: 'Like What You See?',
+    studioFooterCta: 'See Our Work',
+    brandworldsKickerLines: ['Made', 'Here'],
+    brandworldsTitle: 'Our Work',
+    brandworldsCta: 'Show Me The Work',
+  },
+  contact: {
+    eyebrow: 'Got A Question?',
+    titleLines: ['We Have', 'Answers'],
+  },
+  verseflix: {
+    hero: {
+      eyebrow: 'Animated Film',
+      title: 'VERSEFLIX',
+      subtitleLines: [
+        'The Bible, animated.',
+        'Genesis to Revelation — one story at a time.',
+      ],
+      ctaLabel: 'Join The Waitlist',
+    },
+    editorial: {
+      eyebrow: 'This is where Roolimits brings scripture to life.',
+      lines: [
+        'Verseflix is our animated film series telling the stories of the Bible — from Genesis to Revelation, one chapter at a time.',
+        'Every story gets custom animation, characters, and worlds built to make the Word unforgettable. The first film premieres January 1st.',
+      ],
+    },
+    valuesKicker: 'Some things you’ll only find here...',
+    valuesCta: 'Get Early Access',
+    plansKickerLines: ['Pick your', 'story'],
+    plansTitle: 'THE SEASONS',
+    plansOptions: ['Season 01', 'Coming Next'],
+    plansCta: "I'm In",
+    perksKickerLines: ['The perks'],
+    perksTitle: 'WHAT’S INSIDE',
+    banner: {
+      eyebrow: 'First film drops January 1st',
+      titleLines: ['The First', 'Story Is Coming'],
+      subLines: [
+        'Join the waitlist and be the first',
+        'to watch Verseflix premiere.',
+      ],
+      cta: 'Get Notified',
+    },
+    form: {
+      heading: 'Get Notified',
+      namePlaceholder: 'Name',
+      emailPlaceholder: 'eMail',
+      phonePlaceholder: 'Phone (optional)',
+      earlyAccessLabel: 'I Want Early Access',
+      interestLabel: "I'm interested in:",
+      submitLabel: 'Notify Me',
+      statusError: 'Please fill in your name and email.',
+    },
+  },
+  manUnited: {
+    hero: {
+      eyebrow: 'Animated Film',
+      title: 'MAN UNITED',
+      subtitleLines: [
+        'A film about the current season.',
+        'It was so bad it deserved its own movie.',
+      ],
+      ctaLabel: 'Follow The Project',
+    },
+    editorial: {
+      eyebrow:
+        "This is Roolimits' second animated film — and it's for the fans who lived through it.",
+      lines: [
+        'Man United is an animated film covering the current season — every match, every decision, every moment that made it what it was.',
+        "We're telling it the way it happened. The name isn't decided yet — we're still deciding how to describe a season like this.",
+      ],
+    },
+    valuesKicker: 'What the film covers...',
+    stylesKickerLines: ['Inside', 'the film'],
+    styleCta: 'This Is For Me',
+    perksKickerLines: ['What you', 'get'],
+    perksTitle: 'THE PERKS',
+    banner: {
+      eyebrow: "The season isn't over yet",
+      titleLines: ['FOLLOW', 'THE REBUILD'],
+      subLines: ['Get updates on the film —', 'scenes, clips, and behind-the-scenes drops.'],
+      cta: 'Get Updates',
+    },
+    formHeading: 'Get Updates',
+  },
+};
+
+/* ------------------------------------------------------------------ */
+/* CMS: snapshot / apply / hydrate                                     */
+/* ------------------------------------------------------------------ */
+
+const CMS_STORAGE_KEY = 'roolimits-cms-v1';
+
+const clone = (v) => JSON.parse(JSON.stringify(v));
+
+const replaceArray = (target, source) => {
+  target.splice(0, target.length, ...(Array.isArray(source) ? clone(source) : []));
+};
+
+const replaceObject = (target, source) => {
+  Object.keys(target).forEach((k) => delete target[k]);
+  Object.assign(target, clone(source || {}));
+};
+
+const deepAssign = (target, source) => {
+  if (!source || typeof source !== 'object') return;
+  Object.keys(source).forEach((key) => {
+    const sv = source[key];
+    const tv = target[key];
+    if (Array.isArray(sv)) {
+      if (Array.isArray(tv)) replaceArray(tv, sv);
+      else target[key] = clone(sv);
+    } else if (sv && typeof sv === 'object') {
+      if (tv && typeof tv === 'object' && !Array.isArray(tv)) deepAssign(tv, sv);
+      else target[key] = clone(sv);
+    } else {
+      target[key] = sv;
+    }
+  });
+};
+
+export function snapshotCmsData() {
+  return clone({
+    siteSettings: SITE_SETTINGS,
+    nav: NAV_ITEMS,
+    showreel: SHOWREEL_MEDIA,
+    services: SERVICES_GROUPS,
+    featuredProjects: FEATURED_PROJECTS,
+    culturePhotos: CULTURE_PHOTOS,
+    testimonials: TESTIMONIALS,
+    inquiry: {
+      services: INQUIRY_SERVICES,
+      budgets: INQUIRY_BUDGETS,
+      delivery: INQUIRY_DELIVERY,
+      sources: INQUIRY_SOURCES,
+    },
+    store: {
+      categories: STORE_CATEGORIES,
+      products: STORE_PRODUCTS,
+      sortOptions: STORE_SORT_OPTIONS,
+    },
+    blog: {
+      categories: BLOG_CATEGORIES,
+      posts: BLOG_POSTS,
+    },
+    faq: CONTACT_FAQS,
+    work: {
+      featuredCards: WORK_FEATURED_CARDS,
+      inventory: WORK_INVENTORY,
+      mobileCards: MOBILE_WORK_CARDS,
+    },
+    about: {
+      heroImage: ABOUT_HERO_IMAGE,
+      ethosParagraphs: ABOUT_ETHOS_PARAGRAPHS,
+      cultureItems: ABOUT_CULTURE_ITEMS,
+      team: ABOUT_TEAM,
+      studioGallery: ABOUT_STUDIO_GALLERY,
+      brandworlds: ABOUT_BRANDWORLDS,
+    },
+    playground: { panels: PLAYGROUND_PANELS },
+    verseflix: {
+      heroMedia: COWORK_HERO_MEDIA,
+      values: COWORK_VALUES,
+      plans: COWORK_PLANS,
+      perks: COWORK_PERKS,
+    },
+    manUnited: {
+      heroMedia: EVENTS_HERO_MEDIA,
+      values: EVENTS_VALUES,
+      styles: EVENTS_STYLES,
+      perks: EVENTS_PERKS,
+    },
+    pageText: PAGE_TEXT,
+  });
+}
+
+export function applyCmsOverrides(doc) {
+  if (!doc || typeof doc !== 'object') return;
+  if (doc.siteSettings) replaceObject(SITE_SETTINGS, doc.siteSettings);
+  if (doc.nav) replaceArray(NAV_ITEMS, doc.nav);
+  if (doc.showreel) replaceObject(SHOWREEL_MEDIA, doc.showreel);
+  if (doc.services) replaceArray(SERVICES_GROUPS, doc.services);
+  if (doc.featuredProjects) replaceArray(FEATURED_PROJECTS, doc.featuredProjects);
+  if (doc.culturePhotos) replaceArray(CULTURE_PHOTOS, doc.culturePhotos);
+  if (doc.testimonials) replaceArray(TESTIMONIALS, doc.testimonials);
+  if (doc.inquiry) {
+    if (doc.inquiry.services) replaceArray(INQUIRY_SERVICES, doc.inquiry.services);
+    if (doc.inquiry.budgets) replaceArray(INQUIRY_BUDGETS, doc.inquiry.budgets);
+    if (doc.inquiry.delivery) replaceArray(INQUIRY_DELIVERY, doc.inquiry.delivery);
+    if (doc.inquiry.sources) replaceArray(INQUIRY_SOURCES, doc.inquiry.sources);
+  }
+  if (doc.store) {
+    if (doc.store.categories) replaceArray(STORE_CATEGORIES, doc.store.categories);
+    if (doc.store.products) replaceArray(STORE_PRODUCTS, doc.store.products);
+    if (doc.store.sortOptions) replaceArray(STORE_SORT_OPTIONS, doc.store.sortOptions);
+  }
+  if (doc.blog) {
+    if (doc.blog.categories) replaceArray(BLOG_CATEGORIES, doc.blog.categories);
+    if (doc.blog.posts) replaceArray(BLOG_POSTS, doc.blog.posts);
+  }
+  if (doc.faq) replaceArray(CONTACT_FAQS, doc.faq);
+  if (doc.work) {
+    if (doc.work.featuredCards) replaceArray(WORK_FEATURED_CARDS, doc.work.featuredCards);
+    if (doc.work.inventory) replaceArray(WORK_INVENTORY, doc.work.inventory);
+    if (doc.work.mobileCards) replaceArray(MOBILE_WORK_CARDS, doc.work.mobileCards);
+  }
+  if (doc.about) {
+    if (doc.about.heroImage != null) ABOUT_HERO_IMAGE = doc.about.heroImage;
+    if (doc.about.ethosParagraphs) replaceArray(ABOUT_ETHOS_PARAGRAPHS, doc.about.ethosParagraphs);
+    if (doc.about.cultureItems) replaceArray(ABOUT_CULTURE_ITEMS, doc.about.cultureItems);
+    if (doc.about.team) replaceArray(ABOUT_TEAM, doc.about.team);
+    if (doc.about.studioGallery) replaceArray(ABOUT_STUDIO_GALLERY, doc.about.studioGallery);
+    if (doc.about.brandworlds) replaceArray(ABOUT_BRANDWORLDS, doc.about.brandworlds);
+  }
+  if (doc.playground?.panels) replaceArray(PLAYGROUND_PANELS, doc.playground.panels);
+  if (doc.verseflix) {
+    if (doc.verseflix.heroMedia) replaceObject(COWORK_HERO_MEDIA, doc.verseflix.heroMedia);
+    if (doc.verseflix.values) replaceArray(COWORK_VALUES, doc.verseflix.values);
+    if (doc.verseflix.plans) replaceArray(COWORK_PLANS, doc.verseflix.plans);
+    if (doc.verseflix.perks) replaceArray(COWORK_PERKS, doc.verseflix.perks);
+  }
+  if (doc.manUnited) {
+    if (doc.manUnited.heroMedia) replaceObject(EVENTS_HERO_MEDIA, doc.manUnited.heroMedia);
+    if (doc.manUnited.values) replaceArray(EVENTS_VALUES, doc.manUnited.values);
+    if (doc.manUnited.styles) replaceArray(EVENTS_STYLES, doc.manUnited.styles);
+    if (doc.manUnited.perks) replaceArray(EVENTS_PERKS, doc.manUnited.perks);
+  }
+  if (doc.pageText) deepAssign(PAGE_TEXT, doc.pageText);
+}
+
+export function loadSavedCmsData() {
+  try {
+    const raw = localStorage.getItem(CMS_STORAGE_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
+export function saveCmsData(doc) {
+  try {
+    localStorage.setItem(CMS_STORAGE_KEY, JSON.stringify(doc));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function clearSavedCmsData() {
+  try {
+    localStorage.removeItem(CMS_STORAGE_KEY);
+  } catch {
+    /* ignore */
+  }
+}
+
+export const CMS_STORAGE_KEY_NAME = CMS_STORAGE_KEY;
+
+// Hydrate live site data from saved CMS content on app start.
+try {
+  const saved = loadSavedCmsData();
+  if (saved) applyCmsOverrides(saved);
+} catch {
+  /* corrupted save — keep defaults */
+}

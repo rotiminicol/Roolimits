@@ -3,6 +3,8 @@ import {
   CULTURE_PHOTOS,
   FEATURED_PROJECTS,
   NAV_ITEMS,
+  PAGE_TEXT,
+  SITE_SETTINGS,
 } from '../data/siteData';
 import { ShowreelSection } from '../components/ShowreelSection';
 import { ServicesSection } from '../components/ServicesSection';
@@ -19,6 +21,7 @@ export function HomePage({ navigate, cartCount, onOpenCart }) {
   };
 
   const [saoPedro, europride, tribeca, share] = FEATURED_PROJECTS;
+  const H = PAGE_TEXT.home;
 
   return (
     <div>
@@ -26,32 +29,32 @@ export function HomePage({ navigate, cartCount, onOpenCart }) {
       <div className="top-bar">
         <div className="top-bar__left">
           <p>
-            Based In{' '}
+            {H.topBar.leftPrefix}
             <a
-              href="https://maps.app.goo.gl/SL2zhF5ZDXwK3bxY8"
+              href={H.topBar.leftLinkUrl}
               target="_blank"
               rel="noreferrer"
               className="top-bar__underline"
             >
-              Porto, Portugal
+              {H.topBar.leftLinkText}
             </a>
           </p>
-          <p>Creating For Everyone</p>
+          <p>{H.topBar.leftLine2}</p>
         </div>
 
         <a href="/" className="top-bar__logo" onClick={(e) => go(e, '/')}>
-          Merge
+          {SITE_SETTINGS.siteName}
         </a>
 
         <div className="top-bar__right">
-          <p>It All Started With</p>
+          <p>{H.topBar.rightLine1}</p>
           <p>
             <a
-              href="/merge-mag"
+              href={H.topBar.rightLinkPath}
               className="top-bar__underline"
-              onClick={(e) => go(e, '/merge-mag')}
+              onClick={(e) => go(e, H.topBar.rightLinkPath)}
             >
-              Merge — The Social Magazine
+              {H.topBar.rightLinkText}
             </a>
           </p>
         </div>
@@ -60,9 +63,12 @@ export function HomePage({ navigate, cartCount, onOpenCart }) {
       {/* 2. Hero Headline */}
       <section className="hero-headline-section">
         <h1 className="hero-headline">
-          JUST ANOTHER
-          <br />
-          CREATIVE STUDIO
+          {H.heroTitleLines.map((line, i) => (
+            <React.Fragment key={line}>
+              {i > 0 && <br />}
+              {line}
+            </React.Fragment>
+          ))}
         </h1>
       </section>
 
@@ -96,11 +102,14 @@ export function HomePage({ navigate, cartCount, onOpenCart }) {
       <section className="work-section">
         <div className="work-header">
           <p className="work-header__kicker">
-            This Is What It
-            <br />
-            Looks Like
+            {H.workKickerLines.map((line, i) => (
+              <React.Fragment key={line}>
+                {i > 0 && <br />}
+                {line}
+              </React.Fragment>
+            ))}
           </p>
-          <h3 className="work-header__title">Something for everyone</h3>
+          <h3 className="work-header__title">{H.workTitle}</h3>
         </div>
 
         <div className="work-row-1">
@@ -159,7 +168,7 @@ export function HomePage({ navigate, cartCount, onOpenCart }) {
 
         <div className="work-cta-wrap">
           <a href="/work" className="btn-outline" onClick={(e) => go(e, '/work')}>
-            Okay, Show Me More
+            {H.workCta}
           </a>
         </div>
       </section>
@@ -169,32 +178,28 @@ export function HomePage({ navigate, cartCount, onOpenCart }) {
         <div className="mantra-left">
           <div className="mantra-title-row">
             <div className="mantra-kicker">
-              <p>Our</p>
-              <p>Mantra</p>
+              <p>{H.mantra.kickerLine1}</p>
+              <p>{H.mantra.kickerLine2}</p>
             </div>
-            <h2 className="mantra-heading">WHY NOT?</h2>
+            <h2 className="mantra-heading">{H.mantra.title}</h2>
           </div>
 
           <div className="mantra-copy">
-            <p>
-              This simple yet powerful question powers our creativity and drives us to push
-              boundaries.
-              <br />
-              It’s a reminder that innovation starts with curiosity and the courage to explore the
-              unknown.
-            </p>
-            <p>
-              Whether we’re designing a new product, crafting an unforgettable experience, or
-              building lasting relationships with our clients, “Why not?” challenges us to think
-              differently, take risks, and embrace new possibilities.
-              <br />
-              In a world full of conventions, we choose to ask, “Why not break them?”
-            </p>
+            {H.mantra.paragraphs.map((para, i) => (
+              <p key={i}>
+                {para.split('\n').map((line, li) => (
+                  <React.Fragment key={li}>
+                    {li > 0 && <br />}
+                    {line}
+                  </React.Fragment>
+                ))}
+              </p>
+            ))}
           </div>
 
           <div className="mantra-cta">
             <a href="/contact" className="btn-outline" onClick={(e) => go(e, '/contact')}>
-              We&apos;re On The Same Page
+              {H.mantra.cta}
             </a>
           </div>
         </div>
@@ -206,35 +211,20 @@ export function HomePage({ navigate, cartCount, onOpenCart }) {
       <section className="culture-section">
         <div className="culture-left">
           <div>
-            <p className="culture-kicker">We love our job but also...</p>
+            <p className="culture-kicker">{H.culture.kicker}</p>
             <h2 className="culture-list">
-              Music,
-              <br />
-              Arts+Culture,
-              <br />
-              Travelling,
-              <br />
-              Nature,
-              <br />
-              Food,
-              <br />
-              Cinema,
-              <br />
-              Looooong
-              <br />
-              Conversations,
-              <br />
-              Barbecues,
-              <br />
-              Early Mornings,
-              <br />
-              Late Nights...
+              {H.culture.items.map((item, i) => (
+                <React.Fragment key={item + i}>
+                  {item}
+                  <br />
+                </React.Fragment>
+              ))}
             </h2>
           </div>
 
           <div className="culture-cta">
             <a href="/about" className="btn-solid" onClick={(e) => go(e, '/about')}>
-              Let&apos;s Talk
+              {H.culture.cta}
             </a>
           </div>
         </div>

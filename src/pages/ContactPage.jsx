@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { StickyHeader } from '../components/StickyHeader';
 import { InquirySection } from '../components/InquirySection';
 import { Footer } from '../components/Footer';
-import { CONTACT_FAQS } from '../data/siteData';
+import { CONTACT_FAQS, PAGE_TEXT } from '../data/siteData';
 
 export function ContactPage({ navigate, cartCount, onOpenCart }) {
   const [openIndex, setOpenIndex] = useState(0);
@@ -24,11 +24,14 @@ export function ContactPage({ navigate, cartCount, onOpenCart }) {
       <main className="contact-main">
         {/* Top Hero Header */}
         <section className="contact-hero" aria-label="Questions and answers intro">
-          <p className="contact-hero__eyebrow">Questions + Answers</p>
+          <p className="contact-hero__eyebrow">{PAGE_TEXT.contact.eyebrow}</p>
           <h1 className="contact-hero__title">
-            Instructions
-            <br />
-            Manual
+            {PAGE_TEXT.contact.titleLines.map((line, i) => (
+              <React.Fragment key={line}>
+                {i > 0 && <br />}
+                {line}
+              </React.Fragment>
+            ))}
           </h1>
         </section>
 

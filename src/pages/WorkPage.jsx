@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react';
 import {
   MOBILE_WORK_CARDS,
+  PAGE_TEXT,
   SHOWREEL_MEDIA,
   WORK_FEATURED_CARDS,
   WORK_INVENTORY,
@@ -11,9 +12,6 @@ import { ServicesSection } from '../components/ServicesSection';
 import { TestimonialsSection } from '../components/TestimonialsSection';
 import { InquirySection } from '../components/InquirySection';
 import { Footer } from '../components/Footer';
-
-const WORK_SHOWREEL_POSTER =
-  'https://static.wixstatic.com/media/337c1e_0390e4d705ac4c9d8f65d918c6ac2d7af000.jpg/v1/fill/w_1392,h_532,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/337c1e_0390e4d705ac4c9d8f65d918c6ac2d7af000.jpg';
 
 export function WorkPage({ navigate, cartCount, onOpenCart }) {
   const videoRef = useRef(null);
@@ -59,6 +57,26 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
   };
 
   const activeInventoryItem = WORK_INVENTORY.find((item) => item.id === hoveredId) || null;
+  const W = PAGE_TEXT.work;
+
+  const renderStatementLine = (line, idx) => {
+    if (typeof line === 'string') return line;
+    if (line && typeof line === 'object' && line.text) {
+      const { text, em } = line;
+      if (em && text.includes(em)) {
+        const [before, after] = text.split(em);
+        return (
+          <React.Fragment>
+            {before}
+            <em>{em}</em>
+            {after}
+          </React.Fragment>
+        );
+      }
+      return text;
+    }
+    return String(line ?? '');
+  };
 
   return (
     <div className="work-page">
@@ -75,17 +93,14 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
         <div className="work-hero-grid">
           <div className="work-hero-sticky-col">
             <h6 className="work-hero-statement">
-              We don&apos;t have a <em>house style</em>.<br />
-              We have a <em>house attitude.</em>
-              <br />
-              Whether it’s a massive heritage brand
-              <br />
-              or a niche cultural festival, the goal is
-              <br />
-              always the same: make it memorable.
-              <br />
+              {W.heroStatement.map((line, i) => (
+                <React.Fragment key={i}>
+                  {i > 0 && <br />}
+                  {renderStatementLine(line, i)}
+                </React.Fragment>
+              ))}
               <span className="work-hero-statement__cta-row">
-                <strong>Judge for yourself.</strong>
+                <strong>{W.heroCta}</strong>
                 <RightwardArrow className="work-hero-arrow-svg" />
               </span>
             </h6>
@@ -99,19 +114,30 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
                   <p className="work-hero-item__tags">{card.tags}</p>
                 </div>
 
-                <a
-                  href={`/project/${card.slug}`}
-                  className="work-hero-item__media-link"
-                  aria-label={card.title}
-                  onClick={(e) => go(e, `/project/${card.slug}`)}
-                >
-                  <img
-                    src={card.image}
-                    alt={card.title}
-                    className="work-hero-item__img"
-                    style={{ objectPosition: card.objectPosition }}
-                  />
-                </a>
+                {card.slug ? (
+                  <a
+                    href={`/project/${card.slug}`}
+                    className="work-hero-item__media-link"
+                    aria-label={card.title}
+                    onClick={(e) => go(e, `/project/${card.slug}`)}
+                  >
+                    <img
+                      src={card.image}
+                      alt={card.title}
+                      className="work-hero-item__img"
+                      style={{ objectPosition: card.objectPosition }}
+                    />
+                  </a>
+                ) : (
+                  <div className="work-hero-item__media-link work-hero-item__media-link--placeholder">
+                    <img
+                      src={card.image}
+                      alt={card.title}
+                      className="work-hero-item__img"
+                      style={{ objectPosition: card.objectPosition }}
+                    />
+                  </div>
+                )}
               </div>
             ))}
           </div>
@@ -120,7 +146,7 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
         {/* 3. Centered CTA Button */}
         <div className="work-need-cta-wrap">
           <a href="/contact" className="btn-outline" onClick={(e) => go(e, '/contact')}>
-            This is what I need!
+            {PAGE_TEXT.work.ctaLabel}
           </a>
         </div>
 
@@ -131,7 +157,7 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
               ref={videoRef}
               className="showreel-video"
               src={SHOWREEL_MEDIA.videoUrl}
-              poster={WORK_SHOWREEL_POSTER}
+              poster={PAGE_TEXT.work.showreelPoster}
               autoPlay
               loop
               muted={muted}
@@ -142,7 +168,7 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
               type="button"
               className="work-showreel-play-btn"
               onClick={togglePlay}
-              aria-label={paused ? 'SHOWREEL S_LOGO.mp4 Play video' : 'SHOWREEL S_LOGO.mp4 Pause video'}
+              aria-label={paused ? 'Showreel Play video' : 'Showreel Pause video'}
               title={paused ? 'Play' : 'Pause'}
             >
               {paused ? (
@@ -187,7 +213,7 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
           <video
             className="showreel-video"
             src={SHOWREEL_MEDIA.videoUrl}
-            poster={WORK_SHOWREEL_POSTER}
+            poster={PAGE_TEXT.work.showreelPoster}
             autoPlay
             loop
             muted={muted}
@@ -217,7 +243,7 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
 
         <div className="mobile-work-cta-wrap">
           <a href="/contact" className="btn-outline" onClick={(e) => go(e, '/contact')}>
-            This is what I need!
+            {PAGE_TEXT.work.ctaLabel}
           </a>
         </div>
       </section>
@@ -226,10 +252,11 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
       <section className="inventory-section">
         <div className="inventory-header">
           <div className="inventory-header__kicker">
-            <p>The full log.</p>
-            <p>2020 — 2026</p>
+            {PAGE_TEXT.work.inventoryKickerLines.map((line, i) => (
+              <p key={line}>{line}</p>
+            ))}
           </div>
-          <h3 className="inventory-header__title">Our Inventory</h3>
+          <h3 className="inventory-header__title">{PAGE_TEXT.work.inventoryTitle}</h3>
         </div>
 
         {/* Desktop 25-row typographic list with hover-indent & center-right floating preview */}
@@ -237,7 +264,8 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
           {WORK_INVENTORY.map((item) => {
             const isHovered = hoveredId === item.id;
             const isDimmed = hoveredId !== item.id && visitedIds.includes(item.id);
-            const isClickable = Boolean(item.slug);
+            const href = item.externalUrl || (item.slug ? `/project/${item.slug}` : null);
+            const isClickable = Boolean(href);
 
             return (
               <div
@@ -258,9 +286,13 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
                   ) : isClickable ? (
                     <h4 className="inventory-row__title">
                       <a
-                        href={`/project/${item.slug}`}
+                        href={href}
                         className="inventory-row__link"
-                        onClick={(e) => go(e, `/project/${item.slug}`)}
+                        {...(item.externalUrl
+                          ? { target: '_blank', rel: 'noreferrer' }
+                          : {
+                              onClick: (e) => go(e, href),
+                            })}
                       >
                         {item.title}
                       </a>
@@ -301,30 +333,43 @@ export function WorkPage({ navigate, cartCount, onOpenCart }) {
         {/* Mobile stacked inventory list */}
         <div className="mobile-inventory-list">
           {MOBILE_WORK_CARDS.map((card, idx) => (
-            <div key={`${card.slug}-${idx}`} className="mobile-inventory-card">
-              <a
-                href={`/project/${card.slug}`}
-                className="mobile-inventory-card__img-link"
-                aria-label={card.title}
-                onClick={(e) => go(e, `/project/${card.slug}`)}
-              >
-                <img
-                  src={card.image}
-                  alt={card.title}
-                  className="mobile-inventory-card__img"
-                />
-              </a>
-              <h1 className="mobile-inventory-card__title">
-                <a href={`/project/${card.slug}`} onClick={(e) => go(e, `/project/${card.slug}`)}>
-                  {card.title}
+            <div key={`${card.slug || card.title}-${idx}`} className="mobile-inventory-card">
+              {card.image ? (
+                <a
+                  href={card.externalUrl || `/project/${card.slug}`}
+                  className="mobile-inventory-card__img-link"
+                  aria-label={card.title}
+                  {...(card.externalUrl
+                    ? { target: '_blank', rel: 'noreferrer' }
+                    : { onClick: (e) => go(e, `/project/${card.slug}`) })}
+                >
+                  <img
+                    src={card.image}
+                    alt={card.title}
+                    className="mobile-inventory-card__img"
+                  />
                 </a>
+              ) : null}
+              <h1 className="mobile-inventory-card__title">
+                {card.slug || card.externalUrl ? (
+                  <a
+                    href={card.externalUrl || `/project/${card.slug}`}
+                    {...(card.externalUrl
+                      ? { target: '_blank', rel: 'noreferrer' }
+                      : { onClick: (e) => go(e, `/project/${card.slug}`) })}
+                  >
+                    {card.title}
+                  </a>
+                ) : (
+                  card.title
+                )}
               </h1>
             </div>
           ))}
 
           <div className="mobile-inventory-chat-wrap">
             <a href="/contact" className="btn-outline" onClick={(e) => go(e, '/contact')}>
-              Yeah...This feels like a lot. Want to chat?
+              {PAGE_TEXT.work.ctaLabel}
             </a>
           </div>
         </div>

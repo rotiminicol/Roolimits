@@ -27,21 +27,21 @@ export function MantraParticles() {
       canvas.style.height = `${height}px`;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      // Offscreen rasterization of WHY / NOT in MergeDisplaySemibold
+      // Offscreen rasterization of NO / LIMITS in MergeDisplaySemibold
       const off = document.createElement('canvas');
       off.width = width;
       off.height = height;
       const octx = off.getContext('2d');
 
-      const fontSize = Math.min(width * 0.45, height * 0.56);
+      const fontSize = Math.min(width * 0.28, height * 0.45);
       octx.fillStyle = '#F2F2F0';
       octx.textAlign = 'center';
       octx.textBaseline = 'middle';
       octx.font = `600 ${fontSize}px 'MergeDisplaySemibold', -apple-system, BlinkMacSystemFont, sans-serif`;
 
       const lineOffset = fontSize * 0.42;
-      octx.fillText('WHY', width / 2, height / 2 - lineOffset);
-      octx.fillText('NOT', width / 2, height / 2 + lineOffset);
+      octx.fillText('NO', width / 2, height / 2 - lineOffset);
+      octx.fillText('LIMITS', width / 2, height / 2 + lineOffset);
 
       const img = octx.getImageData(0, 0, width, height).data;
       const step = width < 600 ? 6 : 7;
@@ -156,7 +156,7 @@ export function MantraParticles() {
       className="mantra-right"
       onMouseMove={handleMove}
       onMouseLeave={handleLeave}
-      aria-label="WHY NOT interactive typography"
+      aria-label="NO LIMITS interactive typography"
     >
       <canvas ref={canvasRef} className="mantra-canvas" />
     </div>

@@ -1,19 +1,27 @@
 import React, { useState } from 'react';
+import { PAGE_TEXT, SITE_SETTINGS } from '../data/siteData';
 
 export function Footer() {
   const [hoveredSlot, setHoveredSlot] = useState(null);
   const [newsletterEmail, setNewsletterEmail] = useState('');
   const [subscribed, setSubscribed] = useState('');
 
+  const ft = PAGE_TEXT.footer;
+
   const handleSubscribe = (e) => {
     e.preventDefault();
     if (!newsletterEmail.trim() || !newsletterEmail.includes('@')) {
-      setSubscribed('Please enter a valid email address.');
+      setSubscribed(ft.subscribeError);
       return;
     }
-    setSubscribed('Subscribed — welcome to Merge.');
+    setSubscribed(ft.subscribeSuccess);
     setNewsletterEmail('');
   };
+
+  const socials = [
+    { label: 'Instagram', url: SITE_SETTINGS.instagramUrl },
+    { label: 'TikTok', url: SITE_SETTINGS.tiktokUrl },
+  ];
 
   return (
     <footer className="site-footer">
@@ -21,16 +29,19 @@ export function Footer() {
       <div className="footer-row">
         <div>
           <a
-            href="https://maps.app.goo.gl/SL2zhF5ZDXwK3bxY8"
+            href={ft.addressUrl}
             target="_blank"
             rel="noreferrer"
             className="footer-left__item footer-left__item--shift"
             onMouseEnter={() => setHoveredSlot('address')}
             onMouseLeave={() => setHoveredSlot(null)}
           >
-            Rua Calouste Gulbenkian,
-            <br />
-            Loja 3, Porto, Portugal
+            {ft.addressLines.map((line, i) => (
+              <React.Fragment key={line}>
+                {i > 0 && <br />}
+                {line}
+              </React.Fragment>
+            ))}
           </a>
         </div>
         <div className="footer-hover-slot">
@@ -39,9 +50,12 @@ export function Footer() {
               hoveredSlot === 'address' ? 'footer-hover-title--visible' : ''
             }`}
           >
-            Drop By For A
-            <br />
-            Coffee
+            {ft.coffeeTitleLines.map((line, i) => (
+              <React.Fragment key={line}>
+                {i > 0 && <br />}
+                {line}
+              </React.Fragment>
+            ))}
           </h3>
         </div>
       </div>
@@ -49,21 +63,21 @@ export function Footer() {
       {/* Row 2: Newsletter */}
       <div className="footer-row">
         <div>
-          <p className="footer-left__item">Keep Up With Everything</p>
+          <p className="footer-left__item">{ft.newsletterLabel}</p>
         </div>
         <div>
           <form className="footer-subscribe-form" onSubmit={handleSubscribe}>
             <input
               type="email"
               className="footer-subscribe-input"
-              placeholder="Email"
+              placeholder={ft.emailPlaceholder}
               value={newsletterEmail}
               onChange={(e) => setNewsletterEmail(e.target.value)}
               aria-label="Email"
               required
             />
             <button type="submit" className="footer-subscribe-btn">
-              Submit
+              {ft.subscribeLabel}
             </button>
             {subscribed && <p className="footer-subscribe-feedback">{subscribed}</p>}
           </form>
@@ -74,12 +88,12 @@ export function Footer() {
       <div className="footer-row">
         <div>
           <a
-            href="mailto:hello@studio-merge.com"
+            href={`mailto:${SITE_SETTINGS.email}`}
             className="footer-left__item footer-left__item--shift"
             onMouseEnter={() => setHoveredSlot('email')}
             onMouseLeave={() => setHoveredSlot(null)}
           >
-            hello@studio-merge.com
+            {SITE_SETTINGS.email}
           </a>
         </div>
         <div className="footer-hover-slot">
@@ -88,7 +102,7 @@ export function Footer() {
               hoveredSlot === 'email' ? 'footer-hover-title--visible' : ''
             }`}
           >
-            Talk To A Human
+            {ft.emailHoverTitle}
           </h3>
         </div>
       </div>
@@ -101,19 +115,11 @@ export function Footer() {
             onMouseEnter={() => setHoveredSlot('social')}
             onMouseLeave={() => setHoveredSlot(null)}
           >
-            <a href="https://www.instagram.com/studio.merge/" target="_blank" rel="noreferrer">
-              Instagram
-            </a>
-            <a href="https://www.linkedin.com/company/studiomerge" target="_blank" rel="noreferrer">
-              Linkedin
-            </a>
-            <a
-              href="https://mergingideas.substack.com/?utm_source=global-search"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Substack
-            </a>
+            {socials.map((s) => (
+              <a key={s.label} href={s.url} target="_blank" rel="noreferrer">
+                {s.label}
+              </a>
+            ))}
           </div>
         </div>
         <div className="footer-hover-slot">
@@ -122,7 +128,7 @@ export function Footer() {
               hoveredSlot === 'social' ? 'footer-hover-title--visible' : ''
             }`}
           >
-            Follow Or DM Us
+            {ft.socialsHoverTitle}
           </h3>
         </div>
       </div>

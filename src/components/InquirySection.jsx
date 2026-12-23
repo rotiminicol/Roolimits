@@ -28,7 +28,7 @@ export function InquirySection() {
       setStatusMsg('Please fill in your project details, name, and email.');
       return;
     }
-    setStatusMsg('Thank you! Sofia and the Merge team received your brief and will reply shortly.');
+    setStatusMsg('Thank you! The Roolimits team received your brief and will reply shortly.');
   };
 
   return (
@@ -40,7 +40,7 @@ export function InquirySection() {
 
       <form className="inquiry-form" onSubmit={handleSubmit} noValidate>
         {/* Row 1: Services & Budget */}
-        <p className="inquiry-label">Tell Sofia What You Need</p>
+        <p className="inquiry-label">Tell Us What You Need</p>
         <div className="inquiry-check-list" role="group" aria-label="Our Services">
           {INQUIRY_SERVICES.map((item) => {
             const checked = services.includes(item);

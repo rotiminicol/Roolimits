@@ -3,14 +3,12 @@ import { StickyHeader } from '../components/StickyHeader';
 import { Footer } from '../components/Footer';
 import {
   STORE_CATEGORIES,
-  STORE_COLORS,
   STORE_PRODUCTS,
-  STORE_SIZES,
   STORE_SORT_OPTIONS,
 } from '../data/siteData';
 
 export function formatEuro(value) {
-  return `${Number(value).toFixed(2).replace('.', ',')} €`;
+  return `$${Number(value).toFixed(2)}`;
 }
 
 export function StorePage({
@@ -21,13 +19,9 @@ export function StorePage({
   onAddToCart,
 }) {
   const [priceOpen, setPriceOpen] = useState(true);
-  const [colorOpen, setColorOpen] = useState(false);
-  const [sizeOpen, setSizeOpen] = useState(false);
 
   const [minPrice, setMinPrice] = useState(0);
-  const [maxPrice, setMaxPrice] = useState(25);
-  const [selectedColors, setSelectedColors] = useState([]);
-  const [selectedSizes, setSelectedSizes] = useState([]);
+  const [maxPrice, setMaxPrice] = useState(500);
   const [sortBy, setSortBy] = useState('recommended');
   const [sortMenuOpen, setSortMenuOpen] = useState(false);
   const [hoveredId, setHoveredId] = useState(null);
@@ -35,36 +29,17 @@ export function StorePage({
   const activeCategory =
     STORE_CATEGORIES.find((cat) => cat.slug === categorySlug) || STORE_CATEGORIES[0];
 
-  const toggleSelection = (list, setList, value) => {
-    setList(list.includes(value) ? list.filter((item) => item !== value) : [...list, value]);
-  };
-
-  const hasActiveFilters =
-    minPrice > 0 || maxPrice < 25 || selectedColors.length > 0 || selectedSizes.length > 0;
+  const hasActiveFilters = minPrice > 0 || maxPrice < 500;
 
   const clearFilters = () => {
     setMinPrice(0);
-    setMaxPrice(25);
-    setSelectedColors([]);
-    setSelectedSizes([]);
+    setMaxPrice(500);
   };
 
   const filteredProducts = useMemo(() => {
     const matches = STORE_PRODUCTS.filter((product) => {
       if (!product.categories.includes(activeCategory.slug)) return false;
       if (product.price < minPrice || product.price > maxPrice) return false;
-      if (
-        selectedColors.length > 0 &&
-        !selectedColors.some((color) => product.colors.includes(color))
-      ) {
-        return false;
-      }
-      if (
-        selectedSizes.length > 0 &&
-        !selectedSizes.some((size) => product.sizes.includes(size))
-      ) {
-        return false;
-      }
       return true;
     });
 
@@ -81,7 +56,7 @@ export function StorePage({
       sorted.sort((a, b) => b.name.localeCompare(a.name));
     }
     return sorted;
-  }, [activeCategory.slug, minPrice, maxPrice, selectedColors, selectedSizes, sortBy]);
+  }, [activeCategory.slug, minPrice, maxPrice, sortBy]);
 
   const currentSortLabel =
     STORE_SORT_OPTIONS.find((opt) => opt.value === sortBy)?.label || 'Recommended';
@@ -100,14 +75,14 @@ export function StorePage({
         {/* Hero Title Row */}
         <section className="store-hero" aria-label="Store heading">
           <p className="store-hero__eyebrow">
-            Limited
+            Website &amp;
             <br />
-            Runs &amp; Print
+            App Templates
           </p>
           <h1 className="store-hero__title">
-            The Curated
+            Ready To
             <br />
-            Goods
+            Ship
           </h1>
         </section>
 
@@ -130,7 +105,7 @@ export function StorePage({
         <section className="store-catalog">
           <aside className="store-sidebar" aria-label="Product filters">
             <div className="store-sidebar__section">
-              <h2 className="store-sidebar__heading">Search</h2>
+              <h2 className="store-sidebar__heading">Categories</h2>
               <ul className="store-cat-list">
                 {STORE_CATEGORIES.map((category) => {
                   const isActive = category.slug === activeCategory.slug;
@@ -181,15 +156,15 @@ export function StorePage({
                       <div
                         className="store-price-slider__fill"
                         style={{
-                          left: `${(minPrice / 25) * 100}%`,
-                          right: `${100 - (maxPrice / 25) * 100}%`,
+                          left: `${(minPrice / 500) * 100}%`,
+                          right: `${100 - (maxPrice / 500) * 100}%`,
                         }}
                       />
                       <input
                         type="range"
                         min={0}
-                        max={25}
-                        step={1}
+                        max={500}
+                        step={10}
                         value={minPrice}
                         aria-label="Minimum price"
                         onChange={(e) => {
@@ -200,8 +175,8 @@ export function StorePage({
                       <input
                         type="range"
                         min={0}
-                        max={25}
-                        step={1}
+                        max={500}
+                        step={10}
                         value={maxPrice}
                         aria-label="Maximum price"
                         onChange={(e) => {
@@ -211,81 +186,13 @@ export function StorePage({
                       />
                     </div>
                     <div className="store-price-bounds">
-                      <span>€{minPrice}</span>
-                      <span>€{maxPrice}</span>
+                      <span>${minPrice}</span>
+                      <span>${maxPrice}</span>
                     </div>
                   </div>
                 )}
               </div>
 
-              {/* Color Filter Accordion */}
-              <div className="store-filter-group">
-                <button
-                  type="button"
-                  className="store-filter-trigger"
-                  aria-expanded={colorOpen}
-                  onClick={() => setColorOpen((prev) => !prev)}
-                >
-                  <span>Color</span>
-                  <span aria-hidden="true">{colorOpen ? '−' : '+'}</span>
-                </button>
-                {colorOpen && (
-                  <div className="store-filter-body store-check-list">
-                    {STORE_COLORS.map((color) => {
-                      const checked = selectedColors.includes(color.name);
-                      return (
-                        <label key={color.name} className="store-check-item">
-                          <input
-                            type="checkbox"
-                            checked={checked}
-                            onChange={() =>
-                              toggleSelection(selectedColors, setSelectedColors, color.name)
-                            }
-                          />
-                          <span
-                            className="store-color-dot"
-                            style={{ backgroundColor: color.hex }}
-                            aria-hidden="true"
-                          />
-                          <span>{color.name}</span>
-                        </label>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
-
-              {/* Size Filter Accordion */}
-              <div className="store-filter-group">
-                <button
-                  type="button"
-                  className="store-filter-trigger"
-                  aria-expanded={sizeOpen}
-                  onClick={() => setSizeOpen((prev) => !prev)}
-                >
-                  <span>Size</span>
-                  <span aria-hidden="true">{sizeOpen ? '−' : '+'}</span>
-                </button>
-                {sizeOpen && (
-                  <div className="store-filter-body store-check-list">
-                    {STORE_SIZES.map((size) => {
-                      const checked = selectedSizes.includes(size);
-                      return (
-                        <label key={size} className="store-check-item">
-                          <input
-                            type="checkbox"
-                            checked={checked}
-                            onChange={() =>
-                              toggleSelection(selectedSizes, setSelectedSizes, size)
-                            }
-                          />
-                          <span>{size}</span>
-                        </label>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
             </div>
           </aside>
 
@@ -382,7 +289,7 @@ export function StorePage({
                           <span className="store-card__price">{formatEuro(product.price)}</span>
                         </div>
 
-                        <p className="store-card__vat">VAT Included</p>
+                        <p className="store-card__vat">Digital Download</p>
                       </div>
 
                       {product.inStock && (
@@ -401,7 +308,7 @@ export function StorePage({
                             )
                           }
                         >
-                          Add To Cart
+                          Get Template
                         </button>
                       )}
                     </article>
@@ -429,7 +336,6 @@ export function StoreProductPage({ navigate, slug, cartCount, onOpenCart, onAddT
   const nextProduct = STORE_PRODUCTS[(currentIndex + 1) % STORE_PRODUCTS.length];
 
   const [selectedImage, setSelectedImage] = useState(0);
-  const [quantity, setQuantity] = useState(1);
   const [returnOpen, setReturnOpen] = useState(true);
   const [copiedLink, setCopiedLink] = useState(false);
 
@@ -438,11 +344,8 @@ export function StoreProductPage({ navigate, slug, cartCount, onOpenCart, onAddT
     return imgs.length > 0 ? Array.from(new Set(imgs)) : [];
   }, [product.images]);
 
-  const maxQty = product.stockLeft > 0 ? product.stockLeft : 1;
-
   const handleSelectNav = (targetSlug) => {
     setSelectedImage(0);
-    setQuantity(1);
     navigate(`/product-page/${targetSlug}`);
   };
 
@@ -455,7 +358,7 @@ export function StoreProductPage({ navigate, slug, cartCount, onOpenCart, onAddT
         price: product.price,
         image: product.images[0],
       },
-      quantity
+      1
     );
   };
 
@@ -546,7 +449,7 @@ export function StoreProductPage({ navigate, slug, cartCount, onOpenCart, onAddT
                 )}
                 <span className="pdp-price">{formatEuro(product.price)}</span>
               </div>
-              <p className="pdp-vat">VAT Included</p>
+              <p className="pdp-vat">Digital Download — Instant Access</p>
             </div>
 
             <div className="pdp-description">
@@ -558,45 +461,16 @@ export function StoreProductPage({ navigate, slug, cartCount, onOpenCart, onAddT
             {product.inStock ? (
               <>
                 <div className="pdp-qty-block">
-                  <label htmlFor="pdp-qty-input" className="pdp-qty-label">
-                    Quantity *
-                  </label>
-                  <div className="pdp-qty-row">
-                    <div className="pdp-qty-control">
-                      <button
-                        type="button"
-                        aria-label="Decrease quantity"
-                        disabled={quantity <= 1}
-                        onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                      >
-                        −
-                      </button>
-                      <input
-                        id="pdp-qty-input"
-                        type="number"
-                        min={1}
-                        max={maxQty}
-                        value={quantity}
-                        onChange={(e) => {
-                          const parsed = Number(e.target.value) || 1;
-                          setQuantity(Math.min(maxQty, Math.max(1, parsed)));
-                        }}
-                      />
-                      <button
-                        type="button"
-                        aria-label="Increase quantity"
-                        disabled={quantity >= maxQty}
-                        onClick={() => setQuantity((q) => Math.min(maxQty, q + 1))}
-                      >
-                        +
-                      </button>
-                    </div>
-                    {product.stockLeft > 0 && product.stockLeft <= 5 && (
-                      <span className="pdp-stock-note">
-                        Only {product.stockLeft} left in stock
-                      </span>
-                    )}
-                  </div>
+                  <p className="pdp-qty-label">License</p>
+                  <p className="pdp-license-note">
+                    Single license — use this template for one project, personal or
+                    commercial. Source files included.
+                  </p>
+                  {product.stockLeft > 0 && product.stockLeft <= 5 && (
+                    <span className="pdp-stock-note">
+                      Only {product.stockLeft} licenses left
+                    </span>
+                  )}
                 </div>
 
                 <div className="pdp-actions">
@@ -613,6 +487,10 @@ export function StoreProductPage({ navigate, slug, cartCount, onOpenCart, onAddT
                 <button type="button" className="pdp-btn-disabled" disabled>
                   Sold Out
                 </button>
+                <p className="pdp-license-note">
+                  This template has already been licensed. Check back soon for new
+                  releases.
+                </p>
               </div>
             )}
 
@@ -624,18 +502,22 @@ export function StoreProductPage({ navigate, slug, cartCount, onOpenCart, onAddT
                 aria-expanded={returnOpen}
                 onClick={() => setReturnOpen((prev) => !prev)}
               >
-                <span>Return Policy</span>
+                <span>What's Included</span>
                 <span aria-hidden="true">{returnOpen ? '−' : '+'}</span>
               </button>
               {returnOpen && (
-                <p className="pdp-policy__body">No refunds or returns are accepted.</p>
+                <p className="pdp-policy__body">
+                  Instant download after purchase. Templates include all source files,
+                  documentation, and free updates. Questions before you buy? Contact
+                  the Roolimits team.
+                </p>
               )}
             </div>
 
             {/* Social / Share */}
             <div className="pdp-share">
               <a
-                href="https://www.instagram.com/we.are.merge/"
+                href="https://www.instagram.com/roolimits/"
                 target="_blank"
                 rel="noreferrer"
                 className="pdp-share__item"
