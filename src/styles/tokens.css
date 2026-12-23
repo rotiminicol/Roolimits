@@ -1,0 +1,63 @@
+@font-face {
+  font-family: 'MergeBlazeface';
+  src: url('https://static.wixstatic.com/ufonts/929635_5abef3a2bb544de5babc4bd95d682bee/woff2/file.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MergeDisplayLight';
+  src: url('https://static.wixstatic.com/ufonts/d4e3fc_1e5fbdc3e5bf4a9e88bd5f520528d928/woff2/file.woff2') format('woff2');
+  font-weight: 300 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MergeDisplayLightItalic';
+  src: url('https://static.wixstatic.com/ufonts/f7f54a_0dda4a80f6c243e79c52c08da96d1abb/woff2/file.woff2') format('woff2');
+  font-weight: 300 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MergeDisplayRegular';
+  src: url('https://static.wixstatic.com/ufonts/d4e3fc_65ce7b397d794fe3a05f62d8768cff42/woff2/file.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MergeDisplayMedium';
+  src: url('https://static.wixstatic.com/ufonts/6b7013_d91a01e5a41c40cd92977492e7aa7590/woff2/file.woff2') format('woff2');
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MergeDisplaySemibold';
+  src: url('https://static.wixstatic.com/ufonts/d4e3fc_66289562226943c1b7513f2b40e676d8/woff2/file.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-primary: #F2F2F0;
+  --ink-primary: #181818;
+  --ink-muted: #C8CACB;
+  --ink-error: #DF3131;
+
+  --spx: calc(100vw / 1440);
+
+  --font-blazeface: 'MergeBlazeface', Georgia, serif;
+  --font-light: 'MergeDisplayLight', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  --font-light-italic: 'MergeDisplayLightItalic', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  --font-regular: 'MergeDisplayRegular', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  --font-medium: 'MergeDisplayMedium', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  --font-semibold: 'MergeDisplaySemibold', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+}

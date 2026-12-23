@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Rotimi Nicol monogram</title>
+  <desc id="desc">A crisp interlocking R and N monogram in ivory and warm gold.</desc>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="#3D2F25"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="16.25" fill="none" stroke="#E7C7A5" stroke-opacity=".52" stroke-width="1.5"/>
+  <path d="M12 50V14h15.5C38.2 14 44 19 44 27.3c0 6.2-3.1 10.5-9 12.5L46 50H32.8l-9-9.1V50H12Zm11.8-27v9.4h4.1c3.1 0 4.7-1.5 4.7-4.7 0-3.1-1.6-4.7-4.7-4.7h-4.1Z" fill="#FFFCF7"/>
+  <path d="M35 50V14h8.4l8.2 17.6V14H59v36h-8.2l-8.3-17.8V50H35Z" fill="#E7C7A5"/>
+  <circle cx="51.5" cy="10" r="2" fill="#E7C7A5"/>
+</svg>
